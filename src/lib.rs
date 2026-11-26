@@ -78,7 +78,43 @@ impl Default for Width {
 /// When `kana` is set, dakuten/handakuten pairs are merged first (ｶﾞ -> ガ, ﾊﾟ -> パ, ｳﾞ -> ヴ).
 /// The conversion table is chosen from the `kana` / `ascii` / `digit` flags.
 pub fn h2z(text: &str, ignore: &str, opts: Width) -> String {
-    todo!()
+    let table: &[(char, &str)] = match (opts.ascii, opts.digit, opts.kana) {
+        (true, true, true) => H2Z_ALL,
+        (true, true, false) => H2Z_AD,
+        (true, false, true) => H2Z_AK,
+        (true, false, false) => H2Z_A,
+        (false, true, true) => H2Z_DK,
+        (false, true, false) => H2Z_D,
+        (false, false, true) => H2Z_K,
+        (false, false, false) => &[],
+    };
+    if opts.kana {
+        // Dakuten pairs are merged before `ignore` is consulted, as upstream does.
+        translate(&replace_all(text, HANKAKU_DAKUTEN), ignore, table)
+    } else {
+        translate(text, ignore, table)
+    }
+}
+
+/// Upstream `h2z._conv_dakuten`, in the same order.
+const HANKAKU_DAKUTEN: &[(&str, &str)] = &[
+    ("ｶﾞ", "ガ"), ("ｷﾞ", "ギ"), ("ｸﾞ", "グ"), ("ｹﾞ", "ゲ"), ("ｺﾞ", "ゴ"),
+    ("ｻﾞ", "ザ"), ("ｼﾞ", "ジ"), ("ｽﾞ", "ズ"), ("ｾﾞ", "ゼ"), ("ｿﾞ", "ゾ"),
+    ("ﾀﾞ", "ダ"), ("ﾁﾞ", "ヂ"), ("ﾂﾞ", "ヅ"), ("ﾃﾞ", "デ"), ("ﾄﾞ", "ド"),
+    ("ﾊﾞ", "バ"), ("ﾋﾞ", "ビ"), ("ﾌﾞ", "ブ"), ("ﾍﾞ", "ベ"), ("ﾎﾞ", "ボ"),
+    ("ﾊﾟ", "パ"), ("ﾋﾟ", "ピ"), ("ﾌﾟ", "プ"), ("ﾍﾟ", "ペ"), ("ﾎﾟ", "ポ"),
+    ("ｳﾞ", "ヴ"),
+];
+
+/// Applies `str.replace(from, to)` for each pair, in order (an ordered replace chain).
+fn replace_all(text: &str, pairs: &[(&str, &str)]) -> String {
+    let mut s = text.to_owned();
+    for &(from, to) in pairs {
+        if s.contains(from) {
+            s = s.replace(from, to);
+        }
+    }
+    s
 }
 
 /// Full-width -> half-width.
