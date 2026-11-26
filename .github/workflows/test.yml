@@ -20,3 +20,4 @@ jobs:
       - run: cargo test --test parity -- --exact h2z_parity
       - run: cargo test --test parity -- --exact z2h_parity
       - run: cargo test --test parity -- --exact normalize_parity
+      - run: cargo test --test parity -- --exact kana2alphabet_parity
