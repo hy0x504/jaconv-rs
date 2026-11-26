@@ -24,4 +24,5 @@ jobs:
       - run: cargo test --test parity -- --exact kata2alphabet_parity
       - run: cargo test --test parity -- --exact alphabet2kana_parity
       - run: cargo test --test parity -- --exact alphabet2kata_parity
+      - run: cargo test --test parity -- --exact hiragana2julius_parity
       - run: cargo test --lib

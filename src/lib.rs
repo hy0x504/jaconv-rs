@@ -677,8 +677,342 @@ pub fn alphabet2kata(text: &str) -> String {
 ///
 /// Runs of the same vowel (`( a){2,}`) collapse into a long vowel (" a:").
 pub fn hiragana2julius(text: &str) -> String {
-    todo!()
+    let mut text = replace_all(text, JULIUS_REPLACE);
+    // Upstream JULIUS_LONG_VOWEL: re.sub('( a){2,}', ' a:'), then i, u, e, o.
+    for vowel in ['a', 'i', 'u', 'e', 'o'] {
+        text = collapse_long_vowel(&text, vowel);
+    }
+    let text = replace_all(&text, JULIUS_AFTER_LONG_VOWEL);
+    // Python `str.strip()`; `:+` below is a literal replace upstream, not a regex.
+    text.trim_matches(is_python_space).replace(":+", ":")
 }
+
+/// `re.sub('( v){2,}', ' v:', text)`: each leftmost run of two or more " v"
+/// becomes " v:".
+fn collapse_long_vowel(text: &str, vowel: char) -> String {
+    let unit: String = [' ', vowel].iter().collect();
+    let mut out = String::with_capacity(text.len());
+    let mut rest = text;
+    while let Some(c) = rest.chars().next() {
+        let mut run = 0;
+        while rest[run * unit.len()..].starts_with(unit.as_str()) {
+            run += 1;
+        }
+        if run >= 2 {
+            out.push(' ');
+            out.push(vowel);
+            out.push(':');
+            rest = &rest[run * unit.len()..];
+        } else {
+            out.push(c);
+            rest = &rest[c.len_utf8()..];
+        }
+    }
+    out
+}
+
+/// Python `str.isspace()`: Rust's `char::is_whitespace` plus U+001C..=U+001F,
+/// which Python also treats as whitespace.
+fn is_python_space(c: char) -> bool {
+    c.is_whitespace() || ('\u{1C}'..='\u{1F}').contains(&c)
+}
+
+/// Upstream `hiragana2julius` replacements after the long-vowel step, in order.
+const JULIUS_AFTER_LONG_VOWEL: &[(&str, &str)] = &[
+    ("o u", "o:"),       // おう -> おー
+    ("\u{30FC}", ":"), // ー
+    ("\u{301C}", ":"), // 〜
+    ("\u{2212}", ":"), // −
+    ("-", ":"),
+    ("を", " o"),
+];
+
+/// Upstream `hiragana2julius` replace chain before the long-vowel step, in the
+/// same order (extracted from jaconv 0.5.0 `jaconv.py`).
+const JULIUS_REPLACE: &[(&str, &str)] = &[
+    ("う゛ぁ", " b a"),
+    ("う゛ぃ", " b i"),
+    ("う゛ぇ", " b e"),
+    ("う゛ぉ", " b o"),
+    ("う゛ゅ", " by u"),
+    ("ぅ゛", " b u"),
+    ("あぁ", " a a"),
+    ("いぃ", " i i"),
+    ("いぇ", " i e"),
+    ("いゃ", " y a"),
+    ("うぅ", " u:"),
+    ("えぇ", " e e"),
+    ("おぉ", " o:"),
+    ("かぁ", " k a:"),
+    ("きぃ", " k i:"),
+    ("くぅ", " k u:"),
+    ("くゃ", " ky a"),
+    ("くゅ", " ky u"),
+    ("くょ", " ky o"),
+    ("けぇ", " k e:"),
+    ("こぉ", " k o:"),
+    ("がぁ", " g a:"),
+    ("ぎぃ", " g i:"),
+    ("ぐぅ", " g u:"),
+    ("ぐゃ", " gy a"),
+    ("ぐゅ", " gy u"),
+    ("ぐょ", " gy o"),
+    ("げぇ", " g e:"),
+    ("ごぉ", " g o:"),
+    ("さぁ", " s a:"),
+    ("しぃ", " sh i:"),
+    ("すぅ", " s u:"),
+    ("すゃ", " sh a"),
+    ("すゅ", " sh u"),
+    ("すょ", " sh o"),
+    ("せぇ", " s e:"),
+    ("そぉ", " s o:"),
+    ("ざぁ", " z a:"),
+    ("じぃ", " j i:"),
+    ("ずぅ", " z u:"),
+    ("ずゃ", " zy a"),
+    ("ずゅ", " zy u"),
+    ("ずょ", " zy o"),
+    ("ぜぇ", " z e:"),
+    ("ぞぉ", " z o:"),
+    ("たぁ", " t a:"),
+    ("ちぃ", " ch i:"),
+    ("つぁ", " ts a"),
+    ("つぃ", " ts i"),
+    ("つぅ", " ts u:"),
+    ("つゃ", " ch a"),
+    ("つゅ", " ch u"),
+    ("つょ", " ch o"),
+    ("つぇ", " ts e"),
+    ("つぉ", " ts o"),
+    ("てぇ", " t e:"),
+    ("とぉ", " t o:"),
+    ("だぁ", " d a:"),
+    ("ぢぃ", " j i:"),
+    ("づぅ", " d u:"),
+    ("づゃ", " zy a"),
+    ("づゅ", " zy u"),
+    ("づょ", " zy o"),
+    ("でぇ", " d e:"),
+    ("どぉ", " d o:"),
+    ("なぁ", " n a:"),
+    ("にぃ", " n i:"),
+    ("ぬぅ", " n u:"),
+    ("ぬゃ", " ny a"),
+    ("ぬゅ", " ny u"),
+    ("ぬょ", " ny o"),
+    ("ねぇ", " n e:"),
+    ("のぉ", " n o:"),
+    ("はぁ", " h a:"),
+    ("ひぃ", " h i:"),
+    ("ふぅ", " f u:"),
+    ("ふゃ", " hy a"),
+    ("ふゅ", " hy u"),
+    ("ふょ", " hy o"),
+    ("へぇ", " h e:"),
+    ("ほぉ", " h o:"),
+    ("ばぁ", " b a:"),
+    ("びぃ", " b i:"),
+    ("ぶぅ", " b u:"),
+    ("ふゃ", " hy a"),
+    ("ぶゅ", " by u"),
+    ("ふょ", " hy o"),
+    ("べぇ", " b e:"),
+    ("ぼぉ", " b o:"),
+    ("ぱぁ", " p a:"),
+    ("ぴぃ", " p i:"),
+    ("ぷぅ", " p u:"),
+    ("ぷゃ", " py a"),
+    ("ぷゅ", " py u"),
+    ("ぷょ", " py o"),
+    ("ぺぇ", " p e:"),
+    ("ぽぉ", " p o:"),
+    ("まぁ", " m a:"),
+    ("みぃ", " m i:"),
+    ("むぅ", " m u:"),
+    ("むゃ", " my a"),
+    ("むゅ", " my u"),
+    ("むょ", " my o"),
+    ("めぇ", " m e:"),
+    ("もぉ", " m o:"),
+    ("やぁ", " y a:"),
+    ("ゆぅ", " y u:"),
+    ("ゆゃ", " y a:"),
+    ("ゆゅ", " y u:"),
+    ("ゆょ", " y o:"),
+    ("よぉ", " y o:"),
+    ("らぁ", " r a:"),
+    ("りぃ", " r i:"),
+    ("るぅ", " r u:"),
+    ("るゃ", " ry a"),
+    ("るゅ", " ry u"),
+    ("るょ", " ry o"),
+    ("れぇ", " r e:"),
+    ("ろぉ", " r o:"),
+    ("わぁ", " w a:"),
+    ("をぉ", " o:"),
+    ("う゛", " b u"),
+    ("でぃ", " d i"),
+    ("でぇ", " d e:"),
+    ("でゃ", " dy a"),
+    ("でゅ", " dy u"),
+    ("でょ", " dy o"),
+    ("てぃ", " t i"),
+    ("てぇ", " t e:"),
+    ("てゃ", " ty a"),
+    ("てゅ", " ty u"),
+    ("てょ", " ty o"),
+    ("すぃ", " s i"),
+    ("ずぁ", " z u a"),
+    ("ずぃ", " z i"),
+    ("ずぅ", " z u"),
+    ("ずゃ", " zy a"),
+    ("ずゅ", " zy u"),
+    ("ずょ", " zy o"),
+    ("ずぇ", " z e"),
+    ("ずぉ", " z o"),
+    ("きゃ", " ky a"),
+    ("きゅ", " ky u"),
+    ("きょ", " ky o"),
+    ("しゃ", " sh a"),
+    ("しゅ", " sh u"),
+    ("しぇ", " sh e"),
+    ("しょ", " sh o"),
+    ("ちゃ", " ch a"),
+    ("ちゅ", " ch u"),
+    ("ちぇ", " ch e"),
+    ("ちょ", " ch o"),
+    ("とぅ", " t u"),
+    ("とゃ", " ty a"),
+    ("とゅ", " ty u"),
+    ("とょ", " ty o"),
+    ("どぁ", " d o a"),
+    ("どぅ", " d u"),
+    ("どゃ", " dy a"),
+    ("どゅ", " dy u"),
+    ("どょ", " dy o"),
+    ("どぉ", " d o:"),
+    ("にゃ", " ny a"),
+    ("にゅ", " ny u"),
+    ("にょ", " ny o"),
+    ("ひゃ", " hy a"),
+    ("ひゅ", " hy u"),
+    ("ひょ", " hy o"),
+    ("みゃ", " my a"),
+    ("みゅ", " my u"),
+    ("みょ", " my o"),
+    ("りゃ", " ry a"),
+    ("りゅ", " ry u"),
+    ("りょ", " ry o"),
+    ("ぎゃ", " gy a"),
+    ("ぎゅ", " gy u"),
+    ("ぎょ", " gy o"),
+    ("ぢぇ", " j e"),
+    ("ぢゃ", " j a"),
+    ("ぢゅ", " j u"),
+    ("ぢょ", " j o"),
+    ("じぇ", " j e"),
+    ("じゃ", " j a"),
+    ("じゅ", " j u"),
+    ("じょ", " j o"),
+    ("びゃ", " by a"),
+    ("びゅ", " by u"),
+    ("びょ", " by o"),
+    ("ぴゃ", " py a"),
+    ("ぴゅ", " py u"),
+    ("ぴょ", " py o"),
+    ("うぁ", " u a"),
+    ("うぃ", " w i"),
+    ("うぇ", " w e"),
+    ("うぉ", " w o"),
+    ("ふぁ", " f a"),
+    ("ふぃ", " f i"),
+    ("ふぅ", " f u"),
+    ("ふゃ", " hy a"),
+    ("ふゅ", " hy u"),
+    ("ふょ", " hy o"),
+    ("ふぇ", " f e"),
+    ("ふぉ", " f o"),
+    ("あ", " a"),
+    ("い", " i"),
+    ("う", " u"),
+    ("え", " e"),
+    ("お", " o"),
+    ("か", " k a"),
+    ("き", " k i"),
+    ("く", " k u"),
+    ("け", " k e"),
+    ("こ", " k o"),
+    ("さ", " s a"),
+    ("し", " sh i"),
+    ("す", " s u"),
+    ("せ", " s e"),
+    ("そ", " s o"),
+    ("た", " t a"),
+    ("ち", " ch i"),
+    ("つ", " ts u"),
+    ("て", " t e"),
+    ("と", " t o"),
+    ("な", " n a"),
+    ("に", " n i"),
+    ("ぬ", " n u"),
+    ("ね", " n e"),
+    ("の", " n o"),
+    ("は", " h a"),
+    ("ひ", " h i"),
+    ("ふ", " f u"),
+    ("へ", " h e"),
+    ("ほ", " h o"),
+    ("ま", " m a"),
+    ("み", " m i"),
+    ("む", " m u"),
+    ("め", " m e"),
+    ("も", " m o"),
+    ("ら", " r a"),
+    ("り", " r i"),
+    ("る", " r u"),
+    ("れ", " r e"),
+    ("ろ", " r o"),
+    ("が", " g a"),
+    ("ぎ", " g i"),
+    ("ぐ", " g u"),
+    ("げ", " g e"),
+    ("ご", " g o"),
+    ("ざ", " z a"),
+    ("じ", " j i"),
+    ("ず", " z u"),
+    ("ぜ", " z e"),
+    ("ぞ", " z o"),
+    ("だ", " d a"),
+    ("ぢ", " j i"),
+    ("づ", " z u"),
+    ("で", " d e"),
+    ("ど", " d o"),
+    ("ば", " b a"),
+    ("び", " b i"),
+    ("ぶ", " b u"),
+    ("べ", " b e"),
+    ("ぼ", " b o"),
+    ("ぱ", " p a"),
+    ("ぴ", " p i"),
+    ("ぷ", " p u"),
+    ("ぺ", " p e"),
+    ("ぽ", " p o"),
+    ("や", " y a"),
+    ("ゆ", " y u"),
+    ("よ", " y o"),
+    ("わ", " w a"),
+    ("ゐ", " i"),
+    ("ゑ", " e"),
+    ("ん", " N"),
+    ("っ", " q"),
+    ("ぁ", " a"),
+    ("ぃ", " i"),
+    ("ぅ", " u"),
+    ("ぇ", " e"),
+    ("ぉ", " o"),
+    ("ゎ", " w a"),
+];
 
 // Python-compatible aliases.
 pub use h2z as han2zen;
@@ -705,6 +1039,25 @@ mod tests {
         ];
         for (input, want) in cases {
             assert_eq!(alphabet2kana(input), want, "input={input:?}");
+        }
+    }
+
+    /// Long-vowel runs and Python `strip()` whitespace, not covered by the fixtures.
+    /// Expected values come from upstream jaconv 0.5.0 (Python 3.15).
+    #[test]
+    fn hiragana2julius_edge_cases_match_python() {
+        let cases = [
+            ("\u{1C}あ\u{1F}", "a"),
+            ("\u{3000}か\u{85}", "k a"),
+            ("ああああ", "a:"),
+            ("あ ああ", "a  a:"),
+            ("かあああい", "k a: i"),
+            ("おうおう", "o: o:"),
+            ("ー:", "::"),
+            ("あー-ー", "a:::"),
+        ];
+        for (input, want) in cases {
+            assert_eq!(hiragana2julius(input), want, "input={input:?}");
         }
     }
 }
