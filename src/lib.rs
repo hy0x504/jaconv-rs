@@ -121,7 +121,17 @@ fn replace_all(text: &str, pairs: &[(&str, &str)]) -> String {
 ///
 /// The conversion table is chosen from the `kana` / `ascii` / `digit` flags.
 pub fn z2h(text: &str, ignore: &str, opts: Width) -> String {
-    todo!()
+    let table: &[(char, &str)] = match (opts.ascii, opts.digit, opts.kana) {
+        (true, true, true) => Z2H_ALL,
+        (true, true, false) => Z2H_AD,
+        (true, false, true) => Z2H_AK,
+        (true, false, false) => Z2H_A,
+        (false, true, true) => Z2H_DK,
+        (false, true, false) => Z2H_D,
+        (false, false, true) => Z2H_K,
+        (false, false, false) => &[],
+    };
+    translate(text, ignore, table)
 }
 
 /// Unicode normalization form for [`normalize`].
