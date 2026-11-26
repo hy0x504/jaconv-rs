@@ -333,7 +333,7 @@ const KANA2ALPHABET_REPLACE: &[(&str, &str)] = &[
 
 /// Katakana -> alphabet = kana2alphabet(kata2hira(text)).
 pub fn kata2alphabet(text: &str) -> String {
-    todo!()
+    kana2alphabet(&kata2hira(text, ""))
 }
 
 /// Roman-input alphabet -> Hiragana ("mamisan" -> "まみさん").
