@@ -341,9 +341,9 @@ pub fn kata2alphabet(text: &str) -> String {
 /// Input is lowercased first; a trailing 'h' becomes う (if the input has two or more chars),
 /// and leftover consonants become っ.
 pub fn alphabet2kana(text: &str) -> String {
-    // Python `str.lower()`: per-char full lowercase mapping. Unlike `str::to_lowercase`,
-    // it has no final-sigma rule, so map char by char.
-    let mut text: String = text.chars().flat_map(char::to_lowercase).collect();
+    // `str::to_lowercase` matches Python `str.lower()`: full case mapping plus the
+    // final-sigma rule ("ΑΣ" -> "ας").
+    let mut text = text.to_lowercase();
     // Upstream checks the length in code points.
     if text.ends_with('h') && text.chars().count() >= 2 {
         text.pop();
@@ -685,3 +685,26 @@ pub use h2z as han2zen;
 pub use h2z as hankaku2zenkaku;
 pub use z2h as zen2han;
 pub use z2h as zenkaku2hankaku;
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    /// Case-mapping edge cases not covered by the fixtures.
+    /// Expected values come from upstream jaconv 0.5.0 (Python 3.15).
+    #[test]
+    fn alphabet2kana_lowercase_matches_python() {
+        let cases = [
+            ("ΑΣ", "ας"),
+            ("ΣΑ", "σα"),
+            ("ΑΣ Β", "ας β"),
+            ("ΑΣa", "ασあ"),
+            ("İh", "い\u{307}う"),
+            ("KAΣ", "かς"),
+            ("ΣH", "σう"),
+        ];
+        for (input, want) in cases {
+            assert_eq!(alphabet2kana(input), want, "input={input:?}");
+        }
+    }
+}
