@@ -670,7 +670,7 @@ const ALPHABET2KANA_REPLACE: &[(&str, &str)] = &[
 
 /// Alphabet -> Katakana = hira2kata(alphabet2kana(text)).
 pub fn alphabet2kata(text: &str) -> String {
-    todo!()
+    hira2kata(&alphabet2kana(text), "")
 }
 
 /// Hiragana -> Julius phoneme notation ("てんき" -> "t e N k i").
