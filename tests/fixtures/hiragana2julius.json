@@ -2823,5 +2823,465 @@
 "input": "ぉだもるむゃこ、っ",
 "args": {},
 "expected": "o d a m o r u my a k o、 q"
+},
+{
+"input": "ああ",
+"args": {},
+"expected": "a:"
+},
+{
+"input": "あああ",
+"args": {},
+"expected": "a:"
+},
+{
+"input": "ああああ",
+"args": {},
+"expected": "a:"
+},
+{
+"input": "あああああ",
+"args": {},
+"expected": "a:"
+},
+{
+"input": "ああああああ",
+"args": {},
+"expected": "a:"
+},
+{
+"input": "いい",
+"args": {},
+"expected": "i:"
+},
+{
+"input": "いいい",
+"args": {},
+"expected": "i:"
+},
+{
+"input": "いいいい",
+"args": {},
+"expected": "i:"
+},
+{
+"input": "いいいいい",
+"args": {},
+"expected": "i:"
+},
+{
+"input": "いいいいいい",
+"args": {},
+"expected": "i:"
+},
+{
+"input": "うう",
+"args": {},
+"expected": "u:"
+},
+{
+"input": "ううう",
+"args": {},
+"expected": "u:"
+},
+{
+"input": "うううう",
+"args": {},
+"expected": "u:"
+},
+{
+"input": "ううううう",
+"args": {},
+"expected": "u:"
+},
+{
+"input": "うううううう",
+"args": {},
+"expected": "u:"
+},
+{
+"input": "ええ",
+"args": {},
+"expected": "e:"
+},
+{
+"input": "えええ",
+"args": {},
+"expected": "e:"
+},
+{
+"input": "ええええ",
+"args": {},
+"expected": "e:"
+},
+{
+"input": "えええええ",
+"args": {},
+"expected": "e:"
+},
+{
+"input": "ええええええ",
+"args": {},
+"expected": "e:"
+},
+{
+"input": "おお",
+"args": {},
+"expected": "o:"
+},
+{
+"input": "おおお",
+"args": {},
+"expected": "o:"
+},
+{
+"input": "おおおお",
+"args": {},
+"expected": "o:"
+},
+{
+"input": "おおおおお",
+"args": {},
+"expected": "o:"
+},
+{
+"input": "おおおおおお",
+"args": {},
+"expected": "o:"
+},
+{
+"input": "かああ",
+"args": {},
+"expected": "k a:"
+},
+{
+"input": "かあああ",
+"args": {},
+"expected": "k a:"
+},
+{
+"input": "かああああ",
+"args": {},
+"expected": "k a:"
+},
+{
+"input": "かあああああ",
+"args": {},
+"expected": "k a:"
+},
+{
+"input": "かああああああ",
+"args": {},
+"expected": "k a:"
+},
+{
+"input": "かいい",
+"args": {},
+"expected": "k a i:"
+},
+{
+"input": "かいいい",
+"args": {},
+"expected": "k a i:"
+},
+{
+"input": "かいいいい",
+"args": {},
+"expected": "k a i:"
+},
+{
+"input": "かいいいいい",
+"args": {},
+"expected": "k a i:"
+},
+{
+"input": "かいいいいいい",
+"args": {},
+"expected": "k a i:"
+},
+{
+"input": "かうう",
+"args": {},
+"expected": "k a u:"
+},
+{
+"input": "かううう",
+"args": {},
+"expected": "k a u:"
+},
+{
+"input": "かうううう",
+"args": {},
+"expected": "k a u:"
+},
+{
+"input": "かううううう",
+"args": {},
+"expected": "k a u:"
+},
+{
+"input": "かうううううう",
+"args": {},
+"expected": "k a u:"
+},
+{
+"input": "かええ",
+"args": {},
+"expected": "k a e:"
+},
+{
+"input": "かえええ",
+"args": {},
+"expected": "k a e:"
+},
+{
+"input": "かええええ",
+"args": {},
+"expected": "k a e:"
+},
+{
+"input": "かえええええ",
+"args": {},
+"expected": "k a e:"
+},
+{
+"input": "かええええええ",
+"args": {},
+"expected": "k a e:"
+},
+{
+"input": "かおお",
+"args": {},
+"expected": "k a o:"
+},
+{
+"input": "かおおお",
+"args": {},
+"expected": "k a o:"
+},
+{
+"input": "かおおおお",
+"args": {},
+"expected": "k a o:"
+},
+{
+"input": "かおおおおお",
+"args": {},
+"expected": "k a o:"
+},
+{
+"input": "かおおおおおお",
+"args": {},
+"expected": "k a o:"
+},
+{
+"input": "\u001cあ",
+"args": {},
+"expected": "a"
+},
+{
+"input": "\u001cてんき",
+"args": {},
+"expected": "t e N k i"
+},
+{
+"input": "\u001cああああ",
+"args": {},
+"expected": "a:"
+},
+{
+"input": "\u001cあ ああ",
+"args": {},
+"expected": "a  a:"
+},
+{
+"input": "\u001dあ",
+"args": {},
+"expected": "a"
+},
+{
+"input": "\u001dてんき",
+"args": {},
+"expected": "t e N k i"
+},
+{
+"input": "\u001dああああ",
+"args": {},
+"expected": "a:"
+},
+{
+"input": "\u001dあ ああ",
+"args": {},
+"expected": "a  a:"
+},
+{
+"input": "\u001eあ",
+"args": {},
+"expected": "a"
+},
+{
+"input": "\u001eてんき",
+"args": {},
+"expected": "t e N k i"
+},
+{
+"input": "\u001eああああ",
+"args": {},
+"expected": "a:"
+},
+{
+"input": "\u001eあ ああ",
+"args": {},
+"expected": "a  a:"
+},
+{
+"input": "\u001fあ",
+"args": {},
+"expected": "a"
+},
+{
+"input": "\u001fてんき",
+"args": {},
+"expected": "t e N k i"
+},
+{
+"input": "\u001fああああ",
+"args": {},
+"expected": "a:"
+},
+{
+"input": "\u001fあ ああ",
+"args": {},
+"expected": "a  a:"
+},
+{
+"input": "あ\u001c",
+"args": {},
+"expected": "a"
+},
+{
+"input": "てんき\u001c",
+"args": {},
+"expected": "t e N k i"
+},
+{
+"input": "ああああ\u001c",
+"args": {},
+"expected": "a:"
+},
+{
+"input": "あ ああ\u001c",
+"args": {},
+"expected": "a  a:"
+},
+{
+"input": "あ\u001d",
+"args": {},
+"expected": "a"
+},
+{
+"input": "てんき\u001d",
+"args": {},
+"expected": "t e N k i"
+},
+{
+"input": "ああああ\u001d",
+"args": {},
+"expected": "a:"
+},
+{
+"input": "あ ああ\u001d",
+"args": {},
+"expected": "a  a:"
+},
+{
+"input": "あ\u001e",
+"args": {},
+"expected": "a"
+},
+{
+"input": "てんき\u001e",
+"args": {},
+"expected": "t e N k i"
+},
+{
+"input": "ああああ\u001e",
+"args": {},
+"expected": "a:"
+},
+{
+"input": "あ ああ\u001e",
+"args": {},
+"expected": "a  a:"
+},
+{
+"input": "あ\u001f",
+"args": {},
+"expected": "a"
+},
+{
+"input": "てんき\u001f",
+"args": {},
+"expected": "t e N k i"
+},
+{
+"input": "ああああ\u001f",
+"args": {},
+"expected": "a:"
+},
+{
+"input": "あ ああ\u001f",
+"args": {},
+"expected": "a  a:"
+},
+{
+"input": "\u001cあ\u001f",
+"args": {},
+"expected": "a"
+},
+{
+"input": "\u001f\u001c あ \u001c\u001f",
+"args": {},
+"expected": "a"
+},
+{
+"input": "　か",
+"args": {},
+"expected": "k a"
+},
+{
+"input": " \tあ\n",
+"args": {},
+"expected": "a"
+},
+{
+"input": "あ ああ",
+"args": {},
+"expected": "a  a:"
+},
+{
+"input": "おうおう",
+"args": {},
+"expected": "o: o:"
+},
+{
+"input": "ー:",
+"args": {},
+"expected": "::"
+},
+{
+"input": "あー-ー",
+"args": {},
+"expected": "a:::"
+},
+{
+"input": "あ:+",
+"args": {},
+"expected": "a:"
+},
+{
+"input": "ー〜−-",
+"args": {},
+"expected": "::::"
 }
 ]

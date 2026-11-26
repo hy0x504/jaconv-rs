@@ -3768,5 +3768,90 @@
 "input": "h'nnkay",
 "args": {},
 "expected": "っ'んかっ"
+},
+{
+"input": "Σ",
+"args": {},
+"expected": "σ"
+},
+{
+"input": "ΣΣ",
+"args": {},
+"expected": "σς"
+},
+{
+"input": "ΑΣ",
+"args": {},
+"expected": "ας"
+},
+{
+"input": "ΣΑ",
+"args": {},
+"expected": "σα"
+},
+{
+"input": "ΑΣ Β",
+"args": {},
+"expected": "ας β"
+},
+{
+"input": "ΑΣa",
+"args": {},
+"expected": "ασあ"
+},
+{
+"input": "aΣ",
+"args": {},
+"expected": "あς"
+},
+{
+"input": "KAΣ",
+"args": {},
+"expected": "かς"
+},
+{
+"input": "ΣH",
+"args": {},
+"expected": "σう"
+},
+{
+"input": "ΟΔΟΣ",
+"args": {},
+"expected": "οδος"
+},
+{
+"input": "ΟΔΟΣ ΟΔΟΣ",
+"args": {},
+"expected": "οδος οδος"
+},
+{
+"input": "ΑΣ.",
+"args": {},
+"expected": "ας."
+},
+{
+"input": "Σ.",
+"args": {},
+"expected": "σ."
+},
+{
+"input": "İ",
+"args": {},
+"expected": "い̇"
+},
+{
+"input": "İh",
+"args": {},
+"expected": "い̇う"
+},
+{
+"input": "H",
+"args": {},
+"expected": "っ"
+},
+{
+"input": "Ah",
+"args": {},
+"expected": "あう"
 }
 ]

@@ -69,6 +69,24 @@ mixed = [rand_str([HIRA, KATA, HALF, ASCII, FULLW, MISC]) for _ in range(400)]
 kana_mixed = [rand_str([HIRA, KATA, MISC]) for _ in range(300)]
 IGN = [{}, {"ignore": "ど"}, {"ignore": "み"}, {"ignore": "ンっ"}, {"ignore": "ｨィ"}]
 
+# Edge cases found while porting (fixed lists, no rng, so the random inputs above
+# stay the same).
+# Python str.lower(): final-sigma rule, multi-char lowercase (İ), final-h length check.
+SIGMA = ["Σ", "ΣΣ", "ΑΣ", "ΣΑ", "ΑΣ Β", "ΑΣa", "aΣ", "KAΣ", "ΣH", "ΟΔΟΣ",
+         "ΟΔΟΣ ΟΔΟΣ", "ΑΣ.", "Σ.", "İ", "İh", "h", "H", "Ah"]
+# hiragana2julius long vowels: each vowel repeated 2..6 times, alone and after a consonant.
+LONG_VOWELS = [v * n for v in "あいうえお" for n in range(2, 7)] \
+    + ["か" + v * n for v in "あいうえお" for n in range(2, 7)]
+# hiragana2julius: str.strip() also removes U+001C..U+001F; other whitespace;
+# ':+' is a literal replace; おう -> o:.
+STRIP_BASE = ["あ", "てんき", "ああああ", "あ ああ"]
+STRIP_CTRL = [c + s for c in "\x1c\x1d\x1e\x1f" for s in STRIP_BASE] \
+    + [s + c for c in "\x1c\x1d\x1e\x1f" for s in STRIP_BASE] \
+    + ["\x1cあ\x1f", "\x1f\x1c あ \x1c\x1f", "\u3000か\x85", " \tあ\n"]
+JULIUS_MISC = ["あ ああ", "おうおう", "ー:", "あー-ー", "あ:+", "ー〜−-"]
+# kana2alphabet: っ copies the following char, even a non-consonant.
+SOKUON = ["っ", "っっ", "あっ", "っあ", "っー", "あっー", "あっ!", "っ!", "あっっか"]
+
 # simple per-char tables (+ ignore)
 for name, extra in [
     ("hira2kata", ["ともえまみ", "まどまぎ"]),
@@ -87,7 +105,12 @@ FLAGS_IGN = FLAGS + [dict(f, ignore="ｨィＡa1") for f in FLAGS]
 for name, extra in [("h2z", ["ﾃｨﾛﾌｨﾅｰﾚ", "abcd", "1234", "ｶﾞｷﾞｳﾞﾊﾟ"]),
                     ("z2h", ["ティロフィナーレ", "ＡＢＣＤ", "１２３４"])]:
     fn = getattr(jaconv, name)
-    write(name, cases(fn, extra + ALL_TABLE_CHARS + mixed, FLAGS_IGN))
+    data = cases(fn, extra + ALL_TABLE_CHARS + mixed, FLAGS_IGN)
+    if name == "h2z":
+        # Dakuten pairs are merged before `ignore` is applied.
+        data += cases(fn, ["ｶﾞ", "ｶﾞｷﾞ", "ﾊﾟﾊ", "ｳﾞ"],
+                      [{"ignore": "ｶ"}, {"ignore": "ﾞ"}, {"ignore": "ﾊ"}, {"ignore": "ｳ"}])
+    write(name, data)
 
 write("normalize", cases(
     jaconv.normalize,
@@ -96,14 +119,15 @@ write("normalize", cases(
 
 write("kana2alphabet", cases(jaconv.kana2alphabet,
       ["まみさん", "はっとり", "はっ", "っって", "ゔぃーた", "ゅい", "りゅう"]
-      + HIRA + [rand_str([HIRA]) for _ in range(500)]))
+      + HIRA + [rand_str([HIRA]) for _ in range(500)] + SOKUON))
 write("kata2alphabet", cases(jaconv.kata2alphabet,
       ["マミサン", "ドッグ ドグー", "ボッチ"] + KATA + [rand_str([KATA]) for _ in range(300)]))
 roma = ["mamisan", "doggu doguu", "botchi", "fainarufantaji-", "itoh", "ohtaku",
         "namba", "siba", "shiba", "hannei", "Itoh", "KONNICHIWA"] \
     + [rand_roma() for _ in range(800)]
-write("alphabet2kana", cases(jaconv.alphabet2kana, roma))
-write("alphabet2kata", cases(jaconv.alphabet2kata, roma[:400]))
+write("alphabet2kana", cases(jaconv.alphabet2kana, roma + SIGMA))
+write("alphabet2kata", cases(jaconv.alphabet2kata, roma[:400] + SIGMA))
 write("hiragana2julius", cases(jaconv.hiragana2julius,
       ["てんき", "やったー", "かわいいいいい", "やろうぜ", "てんきすごくいいいいいい", "う゛ぁ"]
-      + HIRA + [rand_str([HIRA, ["ー", "〜", "-", "う゛"]]) for _ in range(500)]))
+      + HIRA + [rand_str([HIRA, ["ー", "〜", "-", "う゛"]]) for _ in range(500)]
+      + LONG_VOWELS + STRIP_CTRL + JULIUS_MISC))

@@ -1898,5 +1898,90 @@
 "input": "-fac",
 "args": {},
 "expected": "ーファッ"
+},
+{
+"input": "Σ",
+"args": {},
+"expected": "σ"
+},
+{
+"input": "ΣΣ",
+"args": {},
+"expected": "σς"
+},
+{
+"input": "ΑΣ",
+"args": {},
+"expected": "ας"
+},
+{
+"input": "ΣΑ",
+"args": {},
+"expected": "σα"
+},
+{
+"input": "ΑΣ Β",
+"args": {},
+"expected": "ας β"
+},
+{
+"input": "ΑΣa",
+"args": {},
+"expected": "ασア"
+},
+{
+"input": "aΣ",
+"args": {},
+"expected": "アς"
+},
+{
+"input": "KAΣ",
+"args": {},
+"expected": "カς"
+},
+{
+"input": "ΣH",
+"args": {},
+"expected": "σウ"
+},
+{
+"input": "ΟΔΟΣ",
+"args": {},
+"expected": "οδος"
+},
+{
+"input": "ΟΔΟΣ ΟΔΟΣ",
+"args": {},
+"expected": "οδος οδος"
+},
+{
+"input": "ΑΣ.",
+"args": {},
+"expected": "ας."
+},
+{
+"input": "Σ.",
+"args": {},
+"expected": "σ."
+},
+{
+"input": "İ",
+"args": {},
+"expected": "イ̇"
+},
+{
+"input": "İh",
+"args": {},
+"expected": "イ̇ウ"
+},
+{
+"input": "H",
+"args": {},
+"expected": "ッ"
+},
+{
+"input": "Ah",
+"args": {},
+"expected": "アウ"
 }
 ]

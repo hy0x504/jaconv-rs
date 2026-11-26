@@ -2783,5 +2783,45 @@
 "input": "わぺ",
 "args": {},
 "expected": "wape"
+},
+{
+"input": "っっ",
+"args": {},
+"expected": "xtsuxtsu"
+},
+{
+"input": "あっ",
+"args": {},
+"expected": "axtsu"
+},
+{
+"input": "っあ",
+"args": {},
+"expected": "xtsua"
+},
+{
+"input": "っー",
+"args": {},
+"expected": "xtsu-"
+},
+{
+"input": "あっー",
+"args": {},
+"expected": "a--"
+},
+{
+"input": "あっ!",
+"args": {},
+"expected": "a!!"
+},
+{
+"input": "っ!",
+"args": {},
+"expected": "xtsu!"
+},
+{
+"input": "あっっか",
+"args": {},
+"expected": "axtsukka"
 }
 ]

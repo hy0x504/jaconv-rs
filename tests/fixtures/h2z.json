@@ -128638,5 +128638,121 @@
 },
 "expected": null,
 "error": "KeyError"
+},
+{
+"input": "ｶﾞ",
+"args": {
+"ignore": "ｶ"
+},
+"expected": "ガ"
+},
+{
+"input": "ｶﾞｷﾞ",
+"args": {
+"ignore": "ｶ"
+},
+"expected": "ガギ"
+},
+{
+"input": "ﾊﾟﾊ",
+"args": {
+"ignore": "ｶ"
+},
+"expected": "パハ"
+},
+{
+"input": "ｳﾞ",
+"args": {
+"ignore": "ｶ"
+},
+"expected": "ヴ"
+},
+{
+"input": "ｶﾞ",
+"args": {
+"ignore": "ﾞ"
+},
+"expected": null,
+"error": "KeyError"
+},
+{
+"input": "ｶﾞｷﾞ",
+"args": {
+"ignore": "ﾞ"
+},
+"expected": null,
+"error": "KeyError"
+},
+{
+"input": "ﾊﾟﾊ",
+"args": {
+"ignore": "ﾞ"
+},
+"expected": null,
+"error": "KeyError"
+},
+{
+"input": "ｳﾞ",
+"args": {
+"ignore": "ﾞ"
+},
+"expected": null,
+"error": "KeyError"
+},
+{
+"input": "ｶﾞ",
+"args": {
+"ignore": "ﾊ"
+},
+"expected": "ガ"
+},
+{
+"input": "ｶﾞｷﾞ",
+"args": {
+"ignore": "ﾊ"
+},
+"expected": "ガギ"
+},
+{
+"input": "ﾊﾟﾊ",
+"args": {
+"ignore": "ﾊ"
+},
+"expected": "パﾊ"
+},
+{
+"input": "ｳﾞ",
+"args": {
+"ignore": "ﾊ"
+},
+"expected": "ヴ"
+},
+{
+"input": "ｶﾞ",
+"args": {
+"ignore": "ｳ"
+},
+"expected": "ガ"
+},
+{
+"input": "ｶﾞｷﾞ",
+"args": {
+"ignore": "ｳ"
+},
+"expected": "ガギ"
+},
+{
+"input": "ﾊﾟﾊ",
+"args": {
+"ignore": "ｳ"
+},
+"expected": "パハ"
+},
+{
+"input": "ｳﾞ",
+"args": {
+"ignore": "ｳ"
+},
+"expected": "ヴ"
 }
 ]
