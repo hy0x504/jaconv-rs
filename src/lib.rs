@@ -145,8 +145,43 @@ pub enum NormalizeMode {
 
 /// Replace wave dashes / hyphens / quotes, then apply Unicode normalization `mode`.
 pub fn normalize(text: &str, mode: NormalizeMode) -> String {
-    todo!()
+    use unicode_normalization::UnicodeNormalization;
+    let text = replace_all(text, NORMALIZE_REPLACE);
+    match mode {
+        NormalizeMode::Nfc => text.nfc().collect(),
+        NormalizeMode::Nfd => text.nfd().collect(),
+        NormalizeMode::Nfkc => text.nfkc().collect(),
+        NormalizeMode::Nfkd => text.nfkd().collect(),
+    }
 }
+
+/// Upstream `normalize` replace chain, in the same order (including its no-op
+/// repeats: U+2010 appears twice, and U+2015 is already '-' when its 'ー' rule runs).
+const NORMALIZE_REPLACE: &[(&str, &str)] = &[
+    ("\u{301C}", "\u{30FC}"), // 〜 -> ー
+    ("\u{FF5E}", "\u{30FC}"), // ～ -> ー
+    ("\u{2019}", "'"),        // ’ -> '
+    ("\u{201D}", "\""),       // ” -> "
+    ("\u{201C}", "\""),       // “ -> "
+    ("\u{2015}", "-"),        // ― -> -
+    ("\u{2010}", "-"),        // ‐ -> -
+    ("\u{02D7}", "-"),        // ˗ -> -
+    ("\u{058A}", "-"),        // ֊ -> -
+    ("\u{2010}", "-"),        // ‐ -> -
+    ("\u{2011}", "-"),        // ‑ -> -
+    ("\u{2012}", "-"),        // ‒ -> -
+    ("\u{2013}", "-"),        // – -> -
+    ("\u{2043}", "-"),        // ⁃ -> -
+    ("\u{207B}", "-"),        // ⁻ -> -
+    ("\u{208B}", "-"),        // ₋ -> -
+    ("\u{2212}", "-"),        // − -> -
+    ("\u{FE63}", "\u{30FC}"), // ﹣ -> ー
+    ("\u{FF0D}", "\u{30FC}"), // － -> ー
+    ("\u{2014}", "\u{30FC}"), // — -> ー
+    ("\u{2015}", "\u{30FC}"), // ― -> ー
+    ("\u{2501}", "\u{30FC}"), // ━ -> ー
+    ("\u{2500}", "\u{30FC}"), // ─ -> ー
+];
 
 /// Hiragana -> roman-input alphabet ("まみさん" -> "mamisan").
 ///
