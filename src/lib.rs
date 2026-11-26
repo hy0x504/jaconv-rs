@@ -45,7 +45,7 @@ pub fn hira2kata(text: &str, ignore: &str) -> String {
 
 /// Hiragana -> half-width Katakana.
 pub fn hira2hkata(text: &str, ignore: &str) -> String {
-    todo!()
+    translate(text, ignore, H2HK_TABLE)
 }
 
 /// Full-width Katakana -> Hiragana.

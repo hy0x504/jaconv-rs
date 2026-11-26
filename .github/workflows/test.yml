@@ -13,4 +13,5 @@ jobs:
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
       # Add each function here as it's implemented; switch to plain `cargo test` when all pass.
-      - run: cargo test --test parity hira2kata
+      - run: cargo test --test parity -- --exact hira2kata_parity
+      - run: cargo test --test parity -- --exact hira2hkata_parity
