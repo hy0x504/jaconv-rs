@@ -50,7 +50,7 @@ pub fn hira2hkata(text: &str, ignore: &str) -> String {
 
 /// Full-width Katakana -> Hiragana.
 pub fn kata2hira(text: &str, ignore: &str) -> String {
-    todo!()
+    translate(text, ignore, K2H_TABLE)
 }
 
 /// Small kana -> normal size (ゃ -> や, ッ -> ツ, ヶ -> ケ).
