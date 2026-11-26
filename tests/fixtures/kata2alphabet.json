@@ -1,0 +1,1872 @@
+[
+{
+"input": "マミサン",
+"args": {},
+"expected": "mamisan"
+},
+{
+"input": "ドッグ ドグー",
+"args": {},
+"expected": "doggu dogu-"
+},
+{
+"input": "ボッチ",
+"args": {},
+"expected": "bocchi"
+},
+{
+"input": "ァ",
+"args": {},
+"expected": "a"
+},
+{
+"input": "ア",
+"args": {},
+"expected": "a"
+},
+{
+"input": "ィ",
+"args": {},
+"expected": "i"
+},
+{
+"input": "イ",
+"args": {},
+"expected": "i"
+},
+{
+"input": "ゥ",
+"args": {},
+"expected": "u"
+},
+{
+"input": "ウ",
+"args": {},
+"expected": "u"
+},
+{
+"input": "ェ",
+"args": {},
+"expected": "e"
+},
+{
+"input": "エ",
+"args": {},
+"expected": "e"
+},
+{
+"input": "ォ",
+"args": {},
+"expected": "o"
+},
+{
+"input": "オ",
+"args": {},
+"expected": "o"
+},
+{
+"input": "カ",
+"args": {},
+"expected": "ka"
+},
+{
+"input": "ガ",
+"args": {},
+"expected": "ga"
+},
+{
+"input": "キ",
+"args": {},
+"expected": "ki"
+},
+{
+"input": "ギ",
+"args": {},
+"expected": "gi"
+},
+{
+"input": "ク",
+"args": {},
+"expected": "ku"
+},
+{
+"input": "グ",
+"args": {},
+"expected": "gu"
+},
+{
+"input": "ケ",
+"args": {},
+"expected": "ke"
+},
+{
+"input": "ゲ",
+"args": {},
+"expected": "ge"
+},
+{
+"input": "コ",
+"args": {},
+"expected": "ko"
+},
+{
+"input": "ゴ",
+"args": {},
+"expected": "go"
+},
+{
+"input": "サ",
+"args": {},
+"expected": "sa"
+},
+{
+"input": "ザ",
+"args": {},
+"expected": "za"
+},
+{
+"input": "シ",
+"args": {},
+"expected": "shi"
+},
+{
+"input": "ジ",
+"args": {},
+"expected": "ji"
+},
+{
+"input": "ス",
+"args": {},
+"expected": "su"
+},
+{
+"input": "ズ",
+"args": {},
+"expected": "zu"
+},
+{
+"input": "セ",
+"args": {},
+"expected": "se"
+},
+{
+"input": "ゼ",
+"args": {},
+"expected": "ze"
+},
+{
+"input": "ソ",
+"args": {},
+"expected": "so"
+},
+{
+"input": "ゾ",
+"args": {},
+"expected": "zo"
+},
+{
+"input": "タ",
+"args": {},
+"expected": "ta"
+},
+{
+"input": "ダ",
+"args": {},
+"expected": "da"
+},
+{
+"input": "チ",
+"args": {},
+"expected": "chi"
+},
+{
+"input": "ヂ",
+"args": {},
+"expected": "ji"
+},
+{
+"input": "ッ",
+"args": {},
+"expected": "xtsu"
+},
+{
+"input": "ツ",
+"args": {},
+"expected": "tsu"
+},
+{
+"input": "ヅ",
+"args": {},
+"expected": "zu"
+},
+{
+"input": "テ",
+"args": {},
+"expected": "te"
+},
+{
+"input": "デ",
+"args": {},
+"expected": "de"
+},
+{
+"input": "ト",
+"args": {},
+"expected": "to"
+},
+{
+"input": "ド",
+"args": {},
+"expected": "do"
+},
+{
+"input": "ナ",
+"args": {},
+"expected": "na"
+},
+{
+"input": "ニ",
+"args": {},
+"expected": "ni"
+},
+{
+"input": "ヌ",
+"args": {},
+"expected": "nu"
+},
+{
+"input": "ネ",
+"args": {},
+"expected": "ne"
+},
+{
+"input": "ノ",
+"args": {},
+"expected": "no"
+},
+{
+"input": "ハ",
+"args": {},
+"expected": "ha"
+},
+{
+"input": "バ",
+"args": {},
+"expected": "ba"
+},
+{
+"input": "パ",
+"args": {},
+"expected": "pa"
+},
+{
+"input": "ヒ",
+"args": {},
+"expected": "hi"
+},
+{
+"input": "ビ",
+"args": {},
+"expected": "bi"
+},
+{
+"input": "ピ",
+"args": {},
+"expected": "pi"
+},
+{
+"input": "フ",
+"args": {},
+"expected": "fu"
+},
+{
+"input": "ブ",
+"args": {},
+"expected": "bu"
+},
+{
+"input": "プ",
+"args": {},
+"expected": "pu"
+},
+{
+"input": "ヘ",
+"args": {},
+"expected": "he"
+},
+{
+"input": "ベ",
+"args": {},
+"expected": "be"
+},
+{
+"input": "ペ",
+"args": {},
+"expected": "pe"
+},
+{
+"input": "ホ",
+"args": {},
+"expected": "ho"
+},
+{
+"input": "ボ",
+"args": {},
+"expected": "bo"
+},
+{
+"input": "ポ",
+"args": {},
+"expected": "po"
+},
+{
+"input": "マ",
+"args": {},
+"expected": "ma"
+},
+{
+"input": "ミ",
+"args": {},
+"expected": "mi"
+},
+{
+"input": "ム",
+"args": {},
+"expected": "mu"
+},
+{
+"input": "メ",
+"args": {},
+"expected": "me"
+},
+{
+"input": "モ",
+"args": {},
+"expected": "mo"
+},
+{
+"input": "ャ",
+"args": {},
+"expected": "ya"
+},
+{
+"input": "ヤ",
+"args": {},
+"expected": "ya"
+},
+{
+"input": "ュ",
+"args": {},
+"expected": "yu"
+},
+{
+"input": "ユ",
+"args": {},
+"expected": "yu"
+},
+{
+"input": "ョ",
+"args": {},
+"expected": "yo"
+},
+{
+"input": "ヨ",
+"args": {},
+"expected": "yo"
+},
+{
+"input": "ラ",
+"args": {},
+"expected": "ra"
+},
+{
+"input": "リ",
+"args": {},
+"expected": "ri"
+},
+{
+"input": "ル",
+"args": {},
+"expected": "ru"
+},
+{
+"input": "レ",
+"args": {},
+"expected": "re"
+},
+{
+"input": "ロ",
+"args": {},
+"expected": "ro"
+},
+{
+"input": "ヮ",
+"args": {},
+"expected": "wa"
+},
+{
+"input": "ワ",
+"args": {},
+"expected": "wa"
+},
+{
+"input": "ヰ",
+"args": {},
+"expected": "wi"
+},
+{
+"input": "ヱ",
+"args": {},
+"expected": "we"
+},
+{
+"input": "ヲ",
+"args": {},
+"expected": "wo"
+},
+{
+"input": "ン",
+"args": {},
+"expected": "n"
+},
+{
+"input": "ヴ",
+"args": {},
+"expected": "vu"
+},
+{
+"input": "ヵ",
+"args": {},
+"expected": "ゕ"
+},
+{
+"input": "ヶ",
+"args": {},
+"expected": "ゖ"
+},
+{
+"input": "ヷ",
+"args": {},
+"expected": "ヷ"
+},
+{
+"input": "ヸ",
+"args": {},
+"expected": "ヸ"
+},
+{
+"input": "ヹ",
+"args": {},
+"expected": "ヹ"
+},
+{
+"input": "ヺ",
+"args": {},
+"expected": "ヺ"
+},
+{
+"input": "ー",
+"args": {},
+"expected": "-"
+},
+{
+"input": "コセボピネ",
+"args": {},
+"expected": "kosebopine"
+},
+{
+"input": "ョタッパワワォドダ",
+"args": {},
+"expected": "yotappawawaododa"
+},
+{
+"input": "ヴミマデミフテゴルヷ",
+"args": {},
+"expected": "vumimademifutegoruヷ"
+},
+{
+"input": "ヰワプニブオソバヴ",
+"args": {},
+"expected": "wiwapunibuosobavu"
+},
+{
+"input": "エゥザヱィケヂブヷ",
+"args": {},
+"expected": "euzaweikejibuヷ"
+},
+{
+"input": "ガィスボィヅ",
+"args": {},
+"expected": "gaisuboizu"
+},
+{
+"input": "ギブ",
+"args": {},
+"expected": "gibu"
+},
+{
+"input": "ズヅョジ",
+"args": {},
+"expected": "zuzuyoji"
+},
+{
+"input": "ホヤヮヂボフシュヂ",
+"args": {},
+"expected": "hoyawajibofushuji"
+},
+{
+"input": "ケレズフハヺヷヵゼグヌ",
+"args": {},
+"expected": "kerezufuhaヺヷゕzegunu"
+},
+{
+"input": "ゲァホセハッョヹン",
+"args": {},
+"expected": "geahosehayyoヹn"
+},
+{
+"input": "ヷノシトーュ",
+"args": {},
+"expected": "ヷnoshito-yu"
+},
+{
+"input": "ンツケ",
+"args": {},
+"expected": "ntsuke"
+},
+{
+"input": "ナセエルヹモミキマヤ",
+"args": {},
+"expected": "naseeruヹmomikimaya"
+},
+{
+"input": "キコェユェネォヘスア",
+"args": {},
+"expected": "kikoeyueneohesua"
+},
+{
+"input": "セー",
+"args": {},
+"expected": "se-"
+},
+{
+"input": "ベゼイジヹケヸヨヱ",
+"args": {},
+"expected": "bezeijiヹkeヸyowe"
+},
+{
+"input": "ヌダナヷペメゼパトギプ",
+"args": {},
+"expected": "nudanaヷpemezepatogipu"
+},
+{
+"input": "ヷハハヺハゴー",
+"args": {},
+"expected": "ヷhahaヺhago-"
+},
+{
+"input": "ヰパ",
+"args": {},
+"expected": "wipa"
+},
+{
+"input": "ビブムキベルデヷュ",
+"args": {},
+"expected": "bibumukiberudeヷyu"
+},
+{
+"input": "ゴヴュソゴヸォ",
+"args": {},
+"expected": "govuyusogoヸo"
+},
+{
+"input": "ベズザ",
+"args": {},
+"expected": "bezuza"
+},
+{
+"input": "ヌョ",
+"args": {},
+"expected": "nuyo"
+},
+{
+"input": "ビヨジ",
+"args": {},
+"expected": "biyoji"
+},
+{
+"input": "ピミ",
+"args": {},
+"expected": "pimi"
+},
+{
+"input": "ハヹ",
+"args": {},
+"expected": "haヹ"
+},
+{
+"input": "ノコ",
+"args": {},
+"expected": "noko"
+},
+{
+"input": "ナギヂ",
+"args": {},
+"expected": "nagiji"
+},
+{
+"input": "ヨレ",
+"args": {},
+"expected": "yore"
+},
+{
+"input": "ォュズテヒゾシヲヒイ",
+"args": {},
+"expected": "oyuzutehizoshiwohii"
+},
+{
+"input": "ュープナ",
+"args": {},
+"expected": "yu-puna"
+},
+{
+"input": "ヘリーゴヴズトッガユタ",
+"args": {},
+"expected": "heri-govuzutoggayuta"
+},
+{
+"input": "クヌモフガホヶエエホ",
+"args": {},
+"expected": "kunumofugahoゖeeho"
+},
+{
+"input": "ヮィヺネキャ",
+"args": {},
+"expected": "waiヺnekya"
+},
+{
+"input": "ヶヶュパラリレセヌユヹク",
+"args": {},
+"expected": "ゖゖyuparariresenuyuヹku"
+},
+{
+"input": "ロユゲピィ",
+"args": {},
+"expected": "royugepii"
+},
+{
+"input": "サガッーヮヂ",
+"args": {},
+"expected": "saga--waji"
+},
+{
+"input": "ポバルトヸシ",
+"args": {},
+"expected": "pobarutoヸshi"
+},
+{
+"input": "メペゴサマユヸコツボヲス",
+"args": {},
+"expected": "mepegosamayuヸkotsubowosu"
+},
+{
+"input": "ヅケボウユヌトスウヨセ",
+"args": {},
+"expected": "zukebouyunutosuuyose"
+},
+{
+"input": "ウエタクモアコ",
+"args": {},
+"expected": "uetakumoako"
+},
+{
+"input": "アシヱヶヲ",
+"args": {},
+"expected": "ashiweゖwo"
+},
+{
+"input": "オイモテガゲヌオグ",
+"args": {},
+"expected": "oimotegagenuogu"
+},
+{
+"input": "ヘプ",
+"args": {},
+"expected": "hepu"
+},
+{
+"input": "イボキンプヶルジブクテペ",
+"args": {},
+"expected": "ibokinpuゖrujibukutepe"
+},
+{
+"input": "グーワバ",
+"args": {},
+"expected": "gu-waba"
+},
+{
+"input": "ヸロヶゴベボ",
+"args": {},
+"expected": "ヸroゖgobebo"
+},
+{
+"input": "ジポエヱェヂコ",
+"args": {},
+"expected": "jipoeweejiko"
+},
+{
+"input": "ミギペヹオ",
+"args": {},
+"expected": "migipeヹo"
+},
+{
+"input": "ォグュゼコフヶホアヶテ",
+"args": {},
+"expected": "oguyuzekofuゖhoaゖte"
+},
+{
+"input": "グペミチニペュヺ",
+"args": {},
+"expected": "gupemichinipeyuヺ"
+},
+{
+"input": "ワプバキナドゴ",
+"args": {},
+"expected": "wapubakinadogo"
+},
+{
+"input": "ガルタェォコペユヒ",
+"args": {},
+"expected": "garutaeokopeyuhi"
+},
+{
+"input": "ヷネネヮノ",
+"args": {},
+"expected": "ヷnenewano"
+},
+{
+"input": "フロォドジメヶギ",
+"args": {},
+"expected": "furoodojimeゖgi"
+},
+{
+"input": "ロマカヂヺヴペ",
+"args": {},
+"expected": "romakajiヺvupe"
+},
+{
+"input": "ヨソツルワヘナ",
+"args": {},
+"expected": "yosotsuruwahena"
+},
+{
+"input": "ゼァラヮビヮヱ",
+"args": {},
+"expected": "zearawabiwawe"
+},
+{
+"input": "ヅグ",
+"args": {},
+"expected": "zugu"
+},
+{
+"input": "ッゥヺスンリソウニ",
+"args": {},
+"expected": "xtsuuヺsunrisouni"
+},
+{
+"input": "ムヅゼゼナデ",
+"args": {},
+"expected": "muzuzezenade"
+},
+{
+"input": "ソカグチヴドヂェタタムカ",
+"args": {},
+"expected": "sokaguchivudojietatamuka"
+},
+{
+"input": "テグヨゥヺマ",
+"args": {},
+"expected": "teguyouヺma"
+},
+{
+"input": "プクカチカ",
+"args": {},
+"expected": "pukukachika"
+},
+{
+"input": "ケホレラャヘ",
+"args": {},
+"expected": "kehorerayahe"
+},
+{
+"input": "ヮコアア",
+"args": {},
+"expected": "wakoaa"
+},
+{
+"input": "ブトウヰテ",
+"args": {},
+"expected": "butouwite"
+},
+{
+"input": "イコシタミモジトゥセメ",
+"args": {},
+"expected": "ikoshitamimojitouseme"
+},
+{
+"input": "ガコユヸメァレァ",
+"args": {},
+"expected": "gakoyuヸmearea"
+},
+{
+"input": "ザポクルテ",
+"args": {},
+"expected": "zapokurute"
+},
+{
+"input": "メヺマフグ",
+"args": {},
+"expected": "meヺmafugu"
+},
+{
+"input": "タホ",
+"args": {},
+"expected": "taho"
+},
+{
+"input": "ヱネグテタガワテ",
+"args": {},
+"expected": "wenegutetagawate"
+},
+{
+"input": "ヨヌャヨスンゴピヷッ",
+"args": {},
+"expected": "yonuyayosungopiヷxtsu"
+},
+{
+"input": "ザレホヤヮ",
+"args": {},
+"expected": "zarehoyawa"
+},
+{
+"input": "ワベイバ",
+"args": {},
+"expected": "wabeiba"
+},
+{
+"input": "ロマヒマツロヷヷルヲヶ",
+"args": {},
+"expected": "romahimatsuroヷヷruwoゖ"
+},
+{
+"input": "ソタワザソガヹイラ",
+"args": {},
+"expected": "sotawazasogaヹira"
+},
+{
+"input": "ツルビンテサヹシダ",
+"args": {},
+"expected": "tsurubintesaヹshida"
+},
+{
+"input": "エュギヷケヘヶポ",
+"args": {},
+"expected": "eyugiヷkeheゖpo"
+},
+{
+"input": "スザベグマヵ",
+"args": {},
+"expected": "suzabegumaゕ"
+},
+{
+"input": "ラゴヲオリエボ",
+"args": {},
+"expected": "ragowooriebo"
+},
+{
+"input": "ガイゼオヅヷホアヲベャバ",
+"args": {},
+"expected": "gaizeozuヷhoawobeyaba"
+},
+{
+"input": "メグェゼノズススイバロガ",
+"args": {},
+"expected": "meguezenozususuibaroga"
+},
+{
+"input": "ゾヌタギゲビヰ",
+"args": {},
+"expected": "zonutagigebiwi"
+},
+{
+"input": "パプリヂエガ",
+"args": {},
+"expected": "papurijiega"
+},
+{
+"input": "ドィヹパダペッヰシヹナヺ",
+"args": {},
+"expected": "doiヹpadapewwishiヹnaヺ"
+},
+{
+"input": "セセウガフイ",
+"args": {},
+"expected": "seseugafui"
+},
+{
+"input": "メリパピー",
+"args": {},
+"expected": "meripapi-"
+},
+{
+"input": "コムゲオドルマヴワ",
+"args": {},
+"expected": "komugeodorumavuwa"
+},
+{
+"input": "ィゾハタ",
+"args": {},
+"expected": "izohata"
+},
+{
+"input": "ジゴガベサヘ",
+"args": {},
+"expected": "jigogabesahe"
+},
+{
+"input": "メペズパ",
+"args": {},
+"expected": "mepezupa"
+},
+{
+"input": "ッノ",
+"args": {},
+"expected": "xtsuno"
+},
+{
+"input": "イムヌツナミビブヵ",
+"args": {},
+"expected": "imunutsunamibibuゕ"
+},
+{
+"input": "ミワルクソヰ",
+"args": {},
+"expected": "miwarukusowi"
+},
+{
+"input": "ォーブゾセコエミー",
+"args": {},
+"expected": "o-buzosekoemi-"
+},
+{
+"input": "ポピバガグヷド",
+"args": {},
+"expected": "popibagaguヷdo"
+},
+{
+"input": "ヹノト",
+"args": {},
+"expected": "ヹnoto"
+},
+{
+"input": "ヲニポゼィヨンヱ",
+"args": {},
+"expected": "wonipozeiyonwe"
+},
+{
+"input": "グキゴサヮチキ",
+"args": {},
+"expected": "gukigosawachiki"
+},
+{
+"input": "グャミワヒサバズキガドリ",
+"args": {},
+"expected": "guyamiwahisabazukigadori"
+},
+{
+"input": "ッムポヘ",
+"args": {},
+"expected": "xtsumupohe"
+},
+{
+"input": "タキレゲ",
+"args": {},
+"expected": "takirege"
+},
+{
+"input": "ヨマヷポデ",
+"args": {},
+"expected": "yomaヷpode"
+},
+{
+"input": "ベリケノ",
+"args": {},
+"expected": "berikeno"
+},
+{
+"input": "スヘギヵャ",
+"args": {},
+"expected": "suhegiゕya"
+},
+{
+"input": "ゼヨツーヨゴヺヶア",
+"args": {},
+"expected": "zeyotsu-yogoヺゖa"
+},
+{
+"input": "チヺ",
+"args": {},
+"expected": "chiヺ"
+},
+{
+"input": "ビホヰゼメヮ",
+"args": {},
+"expected": "bihowizemewa"
+},
+{
+"input": "ハチゥヴキァワド",
+"args": {},
+"expected": "hachiuvukiawado"
+},
+{
+"input": "ヨセカェネヱーシ",
+"args": {},
+"expected": "yosekaenewe-shi"
+},
+{
+"input": "ヷガュパテヴリコピー",
+"args": {},
+"expected": "ヷgayupatevurikopi-"
+},
+{
+"input": "ヴアヴチコバビブナ",
+"args": {},
+"expected": "vuavuchikobabibuna"
+},
+{
+"input": "ネミンヵヹザビツコタラ",
+"args": {},
+"expected": "neminゕヹzabitsukotara"
+},
+{
+"input": "ドヴ",
+"args": {},
+"expected": "dovu"
+},
+{
+"input": "ポブゴダオズバ",
+"args": {},
+"expected": "pobugodaozuba"
+},
+{
+"input": "バヂワヶヹザニクャ",
+"args": {},
+"expected": "bajiwaゖヹzanikuya"
+},
+{
+"input": "パペ",
+"args": {},
+"expected": "pape"
+},
+{
+"input": "テロ",
+"args": {},
+"expected": "tero"
+},
+{
+"input": "ハポョ",
+"args": {},
+"expected": "hapoyo"
+},
+{
+"input": "トヹダコサ",
+"args": {},
+"expected": "toヹdakosa"
+},
+{
+"input": "イメヘヰワツュピセナヅ",
+"args": {},
+"expected": "imehewiwatsuyupisenazu"
+},
+{
+"input": "ィソヵタリ",
+"args": {},
+"expected": "isoゕtari"
+},
+{
+"input": "セン",
+"args": {},
+"expected": "sen"
+},
+{
+"input": "カダケド",
+"args": {},
+"expected": "kadakedo"
+},
+{
+"input": "ドコッエポミカガナドヸバ",
+"args": {},
+"expected": "dokoeepomikaganadoヸba"
+},
+{
+"input": "ポブータヘヌヨアヌヨセ",
+"args": {},
+"expected": "pobu-tahenuyoanuyose"
+},
+{
+"input": "ルヶ",
+"args": {},
+"expected": "ruゖ"
+},
+{
+"input": "ッヮセサヴペヨガ",
+"args": {},
+"expected": "xtsuwasesavupeyoga"
+},
+{
+"input": "ォジボヶドパソヲバネ",
+"args": {},
+"expected": "ojiboゖdopasowobane"
+},
+{
+"input": "ベヸヵラキケゼァ",
+"args": {},
+"expected": "beヸゕrakikezea"
+},
+{
+"input": "ヅヲイリパソユノアウギス",
+"args": {},
+"expected": "zuwoiripasoyunoaugisu"
+},
+{
+"input": "ハヒヹカセ",
+"args": {},
+"expected": "hahiヹkase"
+},
+{
+"input": "ギダュゲンジ",
+"args": {},
+"expected": "gidayugenji"
+},
+{
+"input": "ノトヮバ",
+"args": {},
+"expected": "notowaba"
+},
+{
+"input": "ポデウ",
+"args": {},
+"expected": "podeu"
+},
+{
+"input": "ヺメヒヺナチダャクレ",
+"args": {},
+"expected": "ヺmehiヺnachidayakure"
+},
+{
+"input": "リユテペヵニォチ",
+"args": {},
+"expected": "riyutepeゕniochi"
+},
+{
+"input": "アロヷヵジゾヒサ",
+"args": {},
+"expected": "aroヷゕjizohisa"
+},
+{
+"input": "ヮヱヨヮ",
+"args": {},
+"expected": "waweyowa"
+},
+{
+"input": "ヸニツグ",
+"args": {},
+"expected": "ヸnitsugu"
+},
+{
+"input": "ヱィルギリャヌゥジヹョ",
+"args": {},
+"expected": "weirugiryanuujiヹyo"
+},
+{
+"input": "ブッヵフコヸポコ",
+"args": {},
+"expected": "buゕゕfukoヸpoko"
+},
+{
+"input": "ウオシ",
+"args": {},
+"expected": "uoshi"
+},
+{
+"input": "ョヌネュゾヵツタピ",
+"args": {},
+"expected": "yonuneyuzoゕtsutapi"
+},
+{
+"input": "デメノッレオベビフポソ",
+"args": {},
+"expected": "demenorreobebifuposo"
+},
+{
+"input": "エルヸメ",
+"args": {},
+"expected": "eruヸme"
+},
+{
+"input": "ドシザーヘヌツウ",
+"args": {},
+"expected": "doshiza-henutsuu"
+},
+{
+"input": "ボクサパバデピゾョジ",
+"args": {},
+"expected": "bokusapabadepizoyoji"
+},
+{
+"input": "ニベ",
+"args": {},
+"expected": "nibe"
+},
+{
+"input": "ボエグセゴケヹヨヒコヒ",
+"args": {},
+"expected": "boegusegokeヹyohikohi"
+},
+{
+"input": "ャヲポウノコヘ",
+"args": {},
+"expected": "yawopounokohe"
+},
+{
+"input": "ヘヴピチォ",
+"args": {},
+"expected": "hevupichio"
+},
+{
+"input": "ノプズスア",
+"args": {},
+"expected": "nopuzusua"
+},
+{
+"input": "デヂードゼデ",
+"args": {},
+"expected": "deji-dozede"
+},
+{
+"input": "ンエムトイヮッハラュペヂ",
+"args": {},
+"expected": "nemutoiwahharayupeji"
+},
+{
+"input": "サベナミェコヤ",
+"args": {},
+"expected": "sabenamiekoya"
+},
+{
+"input": "ヘカノマナープヱホ",
+"args": {},
+"expected": "hekanomana-puweho"
+},
+{
+"input": "ミボクグウエゾ",
+"args": {},
+"expected": "mibokuguuezo"
+},
+{
+"input": "ォヤヲガォロボコヶヶ",
+"args": {},
+"expected": "oyawogaorobokoゖゖ"
+},
+{
+"input": "プロヸハヌ",
+"args": {},
+"expected": "puroヸhanu"
+},
+{
+"input": "パヅシド",
+"args": {},
+"expected": "pazushido"
+},
+{
+"input": "トベ",
+"args": {},
+"expected": "tobe"
+},
+{
+"input": "ネヒダカエメユザ",
+"args": {},
+"expected": "nehidakaemeyuza"
+},
+{
+"input": "ーキカョギギーハムム",
+"args": {},
+"expected": "-kikayogigi-hamumu"
+},
+{
+"input": "ボシノニ",
+"args": {},
+"expected": "boshinoni"
+},
+{
+"input": "ヴゥナヂソテヂ",
+"args": {},
+"expected": "vuunajisoteji"
+},
+{
+"input": "ヰヴヤラ",
+"args": {},
+"expected": "wivuyara"
+},
+{
+"input": "ペォテャ",
+"args": {},
+"expected": "peoteya"
+},
+{
+"input": "サゲネヂチヂボヵ",
+"args": {},
+"expected": "sagenejichijiboゕ"
+},
+{
+"input": "ンニヮヸヵザパキ",
+"args": {},
+"expected": "nniwaヸゕzapaki"
+},
+{
+"input": "ンネザィュピオヸ",
+"args": {},
+"expected": "nnezaiyupioヸ"
+},
+{
+"input": "ダグガイパビタヒボ",
+"args": {},
+"expected": "dagugaipabitahibo"
+},
+{
+"input": "ョハ",
+"args": {},
+"expected": "yoha"
+},
+{
+"input": "ヂゥズヨァァヮンマォフ",
+"args": {},
+"expected": "jiuzuyoaawanmaofu"
+},
+{
+"input": "ヮペレラガエ",
+"args": {},
+"expected": "wapereragae"
+},
+{
+"input": "フムニルブレサボポヒ",
+"args": {},
+"expected": "fumuniruburesabopohi"
+},
+{
+"input": "ォギメシガバノソォシベ",
+"args": {},
+"expected": "ogimeshigabanosooshibe"
+},
+{
+"input": "ガデロ",
+"args": {},
+"expected": "gadero"
+},
+{
+"input": "ポデゲルズヶヸウシーヘワ",
+"args": {},
+"expected": "podegeruzuゖヸushi-hewa"
+},
+{
+"input": "メョザカセモナキ",
+"args": {},
+"expected": "meyozakasemonaki"
+},
+{
+"input": "ヺヲテガバペジ",
+"args": {},
+"expected": "ヺwotegabapeji"
+},
+{
+"input": "ナピポテッフボヮツワズス",
+"args": {},
+"expected": "napipoteffubowatsuwazusu"
+},
+{
+"input": "シモヒヅイ",
+"args": {},
+"expected": "shimohizui"
+},
+{
+"input": "ァァ",
+"args": {},
+"expected": "aa"
+},
+{
+"input": "セヅツ",
+"args": {},
+"expected": "sezutsu"
+},
+{
+"input": "モェネカ",
+"args": {},
+"expected": "moeneka"
+},
+{
+"input": "ネクボァヅキヹ",
+"args": {},
+"expected": "nekuboazukiヹ"
+},
+{
+"input": "ヂタプベビコパツォヶ",
+"args": {},
+"expected": "jitapubebikopatsuoゖ"
+},
+{
+"input": "ザモジモリメケトヨチ",
+"args": {},
+"expected": "zamojimorimeketoyochi"
+},
+{
+"input": "ドヹロレクァルヨト",
+"args": {},
+"expected": "doヹrorekuaruyoto"
+},
+{
+"input": "ャヅーケトソアバヺソツハ",
+"args": {},
+"expected": "yazu-ketosoabaヺsotsuha"
+},
+{
+"input": "ギュワミズツソユグヷンェ",
+"args": {},
+"expected": "gyuwamizutsusoyuguヷne"
+},
+{
+"input": "ピムエンレポソパ",
+"args": {},
+"expected": "pimuenreposopa"
+},
+{
+"input": "ヴヒ",
+"args": {},
+"expected": "vuhi"
+},
+{
+"input": "ミブヴヘツユイブヺヮン",
+"args": {},
+"expected": "mibuvuhetsuyuibuヺwan"
+},
+{
+"input": "ラヤブダヴクヶプホベミ",
+"args": {},
+"expected": "rayabudavukuゖpuhobemi"
+},
+{
+"input": "ォントノギヂデヒンペュ",
+"args": {},
+"expected": "ontonogijidehinpeyu"
+},
+{
+"input": "ヅヹャ",
+"args": {},
+"expected": "zuヹya"
+},
+{
+"input": "ネジヮ",
+"args": {},
+"expected": "nejiwa"
+},
+{
+"input": "コザフヘ",
+"args": {},
+"expected": "kozafuhe"
+},
+{
+"input": "ジペノッ",
+"args": {},
+"expected": "jipenoxtsu"
+},
+{
+"input": "ヷァシフヲュベダウヶヂシ",
+"args": {},
+"expected": "ヷashifuwoyubedauゖjishi"
+},
+{
+"input": "ヴビムサヒ",
+"args": {},
+"expected": "vubimusahi"
+},
+{
+"input": "ナヮレヂトザーナ",
+"args": {},
+"expected": "nawarejitoza-na"
+},
+{
+"input": "ーメゾゴドシデパヴ",
+"args": {},
+"expected": "-mezogodoshidepavu"
+},
+{
+"input": "コパーモネヌボアヹラゥ",
+"args": {},
+"expected": "kopa-monenuboaヹrau"
+},
+{
+"input": "ゲヹペナヘテ",
+"args": {},
+"expected": "geヹpenahete"
+},
+{
+"input": "エヷァモャデゴウウロ",
+"args": {},
+"expected": "eヷamoyadegouuro"
+},
+{
+"input": "ヒドヹヹズナパデユギジ",
+"args": {},
+"expected": "hidoヹヹzunapadeyugiji"
+},
+{
+"input": "ヨンサメレョ",
+"args": {},
+"expected": "yonsamereyo"
+},
+{
+"input": "ヶザンゥガ",
+"args": {},
+"expected": "ゖzanuga"
+},
+{
+"input": "ョーュヲボプズ",
+"args": {},
+"expected": "yo-yuwobopuzu"
+},
+{
+"input": "バヵ",
+"args": {},
+"expected": "baゕ"
+},
+{
+"input": "ニアバユニブガミダギ",
+"args": {},
+"expected": "niabayunibugamidagi"
+},
+{
+"input": "グムビヮス",
+"args": {},
+"expected": "gumubiwasu"
+},
+{
+"input": "クヹケヶバァヷウーヺ",
+"args": {},
+"expected": "kuヹkeゖbaaヷu-ヺ"
+},
+{
+"input": "マキボバシーグヌリゼ",
+"args": {},
+"expected": "makibobashi-gunurize"
+},
+{
+"input": "ムリギーヶメヷヨホ",
+"args": {},
+"expected": "murigi-ゖmeヷyoho"
+},
+{
+"input": "マヷド",
+"args": {},
+"expected": "maヷdo"
+},
+{
+"input": "ドボゥ",
+"args": {},
+"expected": "dobou"
+},
+{
+"input": "ドポラテオ",
+"args": {},
+"expected": "doporateo"
+},
+{
+"input": "イテヵミノスネヅ",
+"args": {},
+"expected": "iteゕminosunezu"
+},
+{
+"input": "タュレイミウヂメ",
+"args": {},
+"expected": "tayureimiujime"
+},
+{
+"input": "ベパヲユアヴユビャ",
+"args": {},
+"expected": "bepawoyuavuyubya"
+},
+{
+"input": "ゥェ",
+"args": {},
+"expected": "ue"
+},
+{
+"input": "ダシ",
+"args": {},
+"expected": "dashi"
+},
+{
+"input": "サプデャヴヴツリヶガヤ",
+"args": {},
+"expected": "sapudeyavuvutsuriゖgaya"
+},
+{
+"input": "ンヌズンザヒヹサビオ",
+"args": {},
+"expected": "nnuzunzahiヹsabio"
+},
+{
+"input": "ヺテウダクモヘペヺ",
+"args": {},
+"expected": "ヺteudakumohepeヺ"
+},
+{
+"input": "ェェヷモリカ",
+"args": {},
+"expected": "eeヷmorika"
+},
+{
+"input": "ヺミベラナグェヺシ",
+"args": {},
+"expected": "ヺmiberanagueヺshi"
+},
+{
+"input": "ヘドヂヱヘブ",
+"args": {},
+"expected": "hedojiwehebu"
+},
+{
+"input": "バエコ",
+"args": {},
+"expected": "baeko"
+},
+{
+"input": "ナセィダコ",
+"args": {},
+"expected": "naseidako"
+},
+{
+"input": "プギネヲヘヌケェ",
+"args": {},
+"expected": "puginewohenukee"
+},
+{
+"input": "ヨアヨフプィキド",
+"args": {},
+"expected": "yoayofupuikido"
+},
+{
+"input": "ヌアエキサユソサネレ",
+"args": {},
+"expected": "nuaekisayusosanere"
+},
+{
+"input": "ガェマムムヺ",
+"args": {},
+"expected": "gaemamumuヺ"
+},
+{
+"input": "ミバブメヸーヲ",
+"args": {},
+"expected": "mibabumeヸ-wo"
+},
+{
+"input": "ヌョロワゥパザヵヂオノ",
+"args": {},
+"expected": "nuyorowaupazaゕjiono"
+},
+{
+"input": "ェカツオギベラメワヤヂゾ",
+"args": {},
+"expected": "ekatsuogiberamewayajizo"
+},
+{
+"input": "ルハゥイダ",
+"args": {},
+"expected": "ruhauida"
+},
+{
+"input": "ョグリイジハナ",
+"args": {},
+"expected": "yoguriijihana"
+},
+{
+"input": "ナハヵタウヌャ",
+"args": {},
+"expected": "nahaゕtaunuya"
+},
+{
+"input": "ネザヶィムヌオヸオノ",
+"args": {},
+"expected": "nezaゖimunuoヸono"
+},
+{
+"input": "ゥギズ",
+"args": {},
+"expected": "ugizu"
+},
+{
+"input": "ニグレチワゾゾ",
+"args": {},
+"expected": "nigurechiwazozo"
+},
+{
+"input": "シモヱ",
+"args": {},
+"expected": "shimowe"
+},
+{
+"input": "キョゥドヒガキャビ",
+"args": {},
+"expected": "kyoudohigakyabi"
+},
+{
+"input": "サパズジジトハュ",
+"args": {},
+"expected": "sapazujijitohayu"
+},
+{
+"input": "チホ",
+"args": {},
+"expected": "chiho"
+},
+{
+"input": "ヲェァマゼユモ",
+"args": {},
+"expected": "woeamazeyumo"
+},
+{
+"input": "ェヒ",
+"args": {},
+"expected": "ehi"
+},
+{
+"input": "ゴベネヮタオヌオ",
+"args": {},
+"expected": "gobenewataonuo"
+},
+{
+"input": "ヷヌリミムセプビノラレテ",
+"args": {},
+"expected": "ヷnurimimusepubinorarete"
+},
+{
+"input": "ペリブェ",
+"args": {},
+"expected": "peribue"
+},
+{
+"input": "ヮゲゼガダユ",
+"args": {},
+"expected": "wagezegadayu"
+},
+{
+"input": "ギンキヲイ",
+"args": {},
+"expected": "ginkiwoi"
+},
+{
+"input": "ソハピツヘァ",
+"args": {},
+"expected": "sohapitsuhea"
+},
+{
+"input": "ューユゾアログメサジ",
+"args": {},
+"expected": "yu-yuzoarogumesaji"
+},
+{
+"input": "ヒョマタユアアボュ",
+"args": {},
+"expected": "hyomatayuaaboyu"
+},
+{
+"input": "ォプョボュムゼ",
+"args": {},
+"expected": "opuyoboyumuze"
+},
+{
+"input": "スヅホォァベヰヷフ",
+"args": {},
+"expected": "suzuhooabewiヷfu"
+},
+{
+"input": "デメゥコ",
+"args": {},
+"expected": "demeuko"
+},
+{
+"input": "ゴコウヘ",
+"args": {},
+"expected": "gokouhe"
+},
+{
+"input": "クュピトアゥアヺヒ",
+"args": {},
+"expected": "kuyupitoauaヺhi"
+},
+{
+"input": "ラジハツヲーャツボ",
+"args": {},
+"expected": "rajihatsuwo-yatsubo"
+},
+{
+"input": "ヺヹジ",
+"args": {},
+"expected": "ヺヹji"
+},
+{
+"input": "ヮツヴョダィ",
+"args": {},
+"expected": "watsuvuyodai"
+},
+{
+"input": "ヷニソ",
+"args": {},
+"expected": "ヷniso"
+},
+{
+"input": "スキブヨヴャト",
+"args": {},
+"expected": "sukibuyovuyato"
+},
+{
+"input": "ラゾノヮンス",
+"args": {},
+"expected": "razonowansu"
+},
+{
+"input": "ヷヂヮ",
+"args": {},
+"expected": "ヷjiwa"
+},
+{
+"input": "ホメベツレェ",
+"args": {},
+"expected": "homebetsuree"
+},
+{
+"input": "ヸフ",
+"args": {},
+"expected": "ヸfu"
+},
+{
+"input": "カテケヮホサヱヰヶピネ",
+"args": {},
+"expected": "katekewahosawewiゖpine"
+},
+{
+"input": "イヱテテ",
+"args": {},
+"expected": "iwetete"
+}
+]

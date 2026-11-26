@@ -1,0 +1,2827 @@
+[
+{
+"input": "てんき",
+"args": {},
+"expected": "t e N k i"
+},
+{
+"input": "やったー",
+"args": {},
+"expected": "y a q t a:"
+},
+{
+"input": "かわいいいいい",
+"args": {},
+"expected": "k a w a i:"
+},
+{
+"input": "やろうぜ",
+"args": {},
+"expected": "y a r o: z e"
+},
+{
+"input": "てんきすごくいいいいいい",
+"args": {},
+"expected": "t e N k i s u g o k u i:"
+},
+{
+"input": "う゛ぁ",
+"args": {},
+"expected": "b a"
+},
+{
+"input": "ぁ",
+"args": {},
+"expected": "a"
+},
+{
+"input": "あ",
+"args": {},
+"expected": "a"
+},
+{
+"input": "ぃ",
+"args": {},
+"expected": "i"
+},
+{
+"input": "い",
+"args": {},
+"expected": "i"
+},
+{
+"input": "ぅ",
+"args": {},
+"expected": "u"
+},
+{
+"input": "う",
+"args": {},
+"expected": "u"
+},
+{
+"input": "ぇ",
+"args": {},
+"expected": "e"
+},
+{
+"input": "え",
+"args": {},
+"expected": "e"
+},
+{
+"input": "ぉ",
+"args": {},
+"expected": "o"
+},
+{
+"input": "お",
+"args": {},
+"expected": "o"
+},
+{
+"input": "か",
+"args": {},
+"expected": "k a"
+},
+{
+"input": "が",
+"args": {},
+"expected": "g a"
+},
+{
+"input": "き",
+"args": {},
+"expected": "k i"
+},
+{
+"input": "ぎ",
+"args": {},
+"expected": "g i"
+},
+{
+"input": "く",
+"args": {},
+"expected": "k u"
+},
+{
+"input": "ぐ",
+"args": {},
+"expected": "g u"
+},
+{
+"input": "け",
+"args": {},
+"expected": "k e"
+},
+{
+"input": "げ",
+"args": {},
+"expected": "g e"
+},
+{
+"input": "こ",
+"args": {},
+"expected": "k o"
+},
+{
+"input": "ご",
+"args": {},
+"expected": "g o"
+},
+{
+"input": "さ",
+"args": {},
+"expected": "s a"
+},
+{
+"input": "ざ",
+"args": {},
+"expected": "z a"
+},
+{
+"input": "し",
+"args": {},
+"expected": "sh i"
+},
+{
+"input": "じ",
+"args": {},
+"expected": "j i"
+},
+{
+"input": "す",
+"args": {},
+"expected": "s u"
+},
+{
+"input": "ず",
+"args": {},
+"expected": "z u"
+},
+{
+"input": "せ",
+"args": {},
+"expected": "s e"
+},
+{
+"input": "ぜ",
+"args": {},
+"expected": "z e"
+},
+{
+"input": "そ",
+"args": {},
+"expected": "s o"
+},
+{
+"input": "ぞ",
+"args": {},
+"expected": "z o"
+},
+{
+"input": "た",
+"args": {},
+"expected": "t a"
+},
+{
+"input": "だ",
+"args": {},
+"expected": "d a"
+},
+{
+"input": "ち",
+"args": {},
+"expected": "ch i"
+},
+{
+"input": "ぢ",
+"args": {},
+"expected": "j i"
+},
+{
+"input": "っ",
+"args": {},
+"expected": "q"
+},
+{
+"input": "つ",
+"args": {},
+"expected": "ts u"
+},
+{
+"input": "づ",
+"args": {},
+"expected": "z u"
+},
+{
+"input": "て",
+"args": {},
+"expected": "t e"
+},
+{
+"input": "で",
+"args": {},
+"expected": "d e"
+},
+{
+"input": "と",
+"args": {},
+"expected": "t o"
+},
+{
+"input": "ど",
+"args": {},
+"expected": "d o"
+},
+{
+"input": "な",
+"args": {},
+"expected": "n a"
+},
+{
+"input": "に",
+"args": {},
+"expected": "n i"
+},
+{
+"input": "ぬ",
+"args": {},
+"expected": "n u"
+},
+{
+"input": "ね",
+"args": {},
+"expected": "n e"
+},
+{
+"input": "の",
+"args": {},
+"expected": "n o"
+},
+{
+"input": "は",
+"args": {},
+"expected": "h a"
+},
+{
+"input": "ば",
+"args": {},
+"expected": "b a"
+},
+{
+"input": "ぱ",
+"args": {},
+"expected": "p a"
+},
+{
+"input": "ひ",
+"args": {},
+"expected": "h i"
+},
+{
+"input": "び",
+"args": {},
+"expected": "b i"
+},
+{
+"input": "ぴ",
+"args": {},
+"expected": "p i"
+},
+{
+"input": "ふ",
+"args": {},
+"expected": "f u"
+},
+{
+"input": "ぶ",
+"args": {},
+"expected": "b u"
+},
+{
+"input": "ぷ",
+"args": {},
+"expected": "p u"
+},
+{
+"input": "へ",
+"args": {},
+"expected": "h e"
+},
+{
+"input": "べ",
+"args": {},
+"expected": "b e"
+},
+{
+"input": "ぺ",
+"args": {},
+"expected": "p e"
+},
+{
+"input": "ほ",
+"args": {},
+"expected": "h o"
+},
+{
+"input": "ぼ",
+"args": {},
+"expected": "b o"
+},
+{
+"input": "ぽ",
+"args": {},
+"expected": "p o"
+},
+{
+"input": "ま",
+"args": {},
+"expected": "m a"
+},
+{
+"input": "み",
+"args": {},
+"expected": "m i"
+},
+{
+"input": "む",
+"args": {},
+"expected": "m u"
+},
+{
+"input": "め",
+"args": {},
+"expected": "m e"
+},
+{
+"input": "も",
+"args": {},
+"expected": "m o"
+},
+{
+"input": "ゃ",
+"args": {},
+"expected": "ゃ"
+},
+{
+"input": "や",
+"args": {},
+"expected": "y a"
+},
+{
+"input": "ゅ",
+"args": {},
+"expected": "ゅ"
+},
+{
+"input": "ゆ",
+"args": {},
+"expected": "y u"
+},
+{
+"input": "ょ",
+"args": {},
+"expected": "ょ"
+},
+{
+"input": "よ",
+"args": {},
+"expected": "y o"
+},
+{
+"input": "ら",
+"args": {},
+"expected": "r a"
+},
+{
+"input": "り",
+"args": {},
+"expected": "r i"
+},
+{
+"input": "る",
+"args": {},
+"expected": "r u"
+},
+{
+"input": "れ",
+"args": {},
+"expected": "r e"
+},
+{
+"input": "ろ",
+"args": {},
+"expected": "r o"
+},
+{
+"input": "ゎ",
+"args": {},
+"expected": "w a"
+},
+{
+"input": "わ",
+"args": {},
+"expected": "w a"
+},
+{
+"input": "ゐ",
+"args": {},
+"expected": "i"
+},
+{
+"input": "ゑ",
+"args": {},
+"expected": "e"
+},
+{
+"input": "を",
+"args": {},
+"expected": "o"
+},
+{
+"input": "ん",
+"args": {},
+"expected": "N"
+},
+{
+"input": "ゔ",
+"args": {},
+"expected": "ゔ"
+},
+{
+"input": "ゕ",
+"args": {},
+"expected": "ゕ"
+},
+{
+"input": "ゖ",
+"args": {},
+"expected": "ゖ"
+},
+{
+"input": "ー",
+"args": {},
+"expected": ":"
+},
+{
+"input": "ゝ",
+"args": {},
+"expected": "ゝ"
+},
+{
+"input": "ゞ",
+"args": {},
+"expected": "ゞ"
+},
+{
+"input": "・",
+"args": {},
+"expected": "・"
+},
+{
+"input": "「",
+"args": {},
+"expected": "「"
+},
+{
+"input": "」",
+"args": {},
+"expected": "」"
+},
+{
+"input": "。",
+"args": {},
+"expected": "。"
+},
+{
+"input": "、",
+"args": {},
+"expected": "、"
+},
+{
+"input": "ゆるゃゅゅ",
+"args": {},
+"expected": "y u ry aゅゅ"
+},
+{
+"input": "ぎざら〜っなぬぶめゑゃ",
+"args": {},
+"expected": "g i z a r a: q n a n u b u m e:ゃ"
+},
+{
+"input": "まませ、ゆめよ",
+"args": {},
+"expected": "m a m a s e、 y u m e y o"
+},
+{
+"input": "びにびこりさじ",
+"args": {},
+"expected": "b i n i b i k o r i s a j i"
+},
+{
+"input": "はれふえどぬぅぼらぶ",
+"args": {},
+"expected": "h a r e f u e d o n u: b o r a b u"
+},
+{
+"input": "わさねにのえ",
+"args": {},
+"expected": "w a s a n e n i n o e"
+},
+{
+"input": "でゝがこびぼずゞ",
+"args": {},
+"expected": "d eゝ g a k o b i b o z uゞ"
+},
+{
+"input": "。つどぼゎや。ど",
+"args": {},
+"expected": "。 ts u d o b o w a y a。 d o"
+},
+{
+"input": "るぐ",
+"args": {},
+"expected": "r u g u"
+},
+{
+"input": "をみぱきごぜぶか",
+"args": {},
+"expected": "o m i p a k i g o z e b u k a"
+},
+{
+"input": "せもせま",
+"args": {},
+"expected": "s e m o s e m a"
+},
+{
+"input": "もざにねらもぐぢゎふぴ",
+"args": {},
+"expected": "m o z a n i n e r a m o g u j i w a f u p i"
+},
+{
+"input": "ばちど「じをぬ",
+"args": {},
+"expected": "b a ch i d o「 j i o n u"
+},
+{
+"input": "てらりゖかみぐものえゖぴ",
+"args": {},
+"expected": "t e r a r iゖ k a m i g u m o n o eゖ p i"
+},
+{
+"input": "ぐけね。",
+"args": {},
+"expected": "g u k e n e。"
+},
+{
+"input": "。よばぷぁ",
+"args": {},
+"expected": "。 y o b a p u a"
+},
+{
+"input": "ゑぅゔ",
+"args": {},
+"expected": "e uゔ"
+},
+{
+"input": "だ・のぶ",
+"args": {},
+"expected": "d a・ n o b u"
+},
+{
+"input": "ゔひ",
+"args": {},
+"expected": "ゔ h i"
+},
+{
+"input": "ひるみぜちつや",
+"args": {},
+"expected": "h i r u m i z e ch i ts u y a"
+},
+{
+"input": "ぐどわば、ゎょ",
+"args": {},
+"expected": "g u d o w a b a、 w aょ"
+},
+{
+"input": "べそうゆ",
+"args": {},
+"expected": "b e s o: y u"
+},
+{
+"input": "ゅべわほつろ",
+"args": {},
+"expected": "ゅ b e w a h o ts u r o"
+},
+{
+"input": "ぉぬ",
+"args": {},
+"expected": "o n u"
+},
+{
+"input": "よ-ご〜たわ-「ゐや。",
+"args": {},
+"expected": "y o: g o: t a w a:「 i y a。"
+},
+{
+"input": "ゖつみぢば",
+"args": {},
+"expected": "ゖ ts u m i j i b a"
+},
+{
+"input": "ぁすゅの・れぱばぞけゐど",
+"args": {},
+"expected": "a sh u n o・ r e p a b a z o k e i d o"
+},
+{
+"input": "-く",
+"args": {},
+"expected": ": k u"
+},
+{
+"input": "ほぴにめづは",
+"args": {},
+"expected": "h o p i n i m e z u h a"
+},
+{
+"input": "げ・",
+"args": {},
+"expected": "g e・"
+},
+{
+"input": "りじいなにっ、ぉぷぶかに",
+"args": {},
+"expected": "r i j i: n a n i q、 o p u b u k a n i"
+},
+{
+"input": "のきこをにほづひびきぢど",
+"args": {},
+"expected": "n o k i k o o n i h o z u h i b i k i j i d o"
+},
+{
+"input": "づさ・ょばょぺ",
+"args": {},
+"expected": "z u s a・ょ b aょ p e"
+},
+{
+"input": "んなぽゔっっょるぴま",
+"args": {},
+"expected": "N n a p oゔ q qょ r u p i m a"
+},
+{
+"input": "すゎん",
+"args": {},
+"expected": "s u w a N"
+},
+{
+"input": "ゞつでとく",
+"args": {},
+"expected": "ゞ ts u d e t o k u"
+},
+{
+"input": "びみゑゃけず-〜でゖ",
+"args": {},
+"expected": "b i m i eゃ k e z u:: d eゖ"
+},
+{
+"input": "がわらどう゛ふはゝ「ー",
+"args": {},
+"expected": "g a w a r a d o b u f u h aゝ「:"
+},
+{
+"input": "づばつそ",
+"args": {},
+"expected": "z u b a ts u s o"
+},
+{
+"input": "ち-りばよあ",
+"args": {},
+"expected": "ch i: r i b a y o a"
+},
+{
+"input": "りっあぢん",
+"args": {},
+"expected": "r i q a j i N"
+},
+{
+"input": "でけよちす〜ぷひ",
+"args": {},
+"expected": "d e k e y o ch i s u: p u h i"
+},
+{
+"input": "「ゆずゑへぇぐ",
+"args": {},
+"expected": "「 y u z u e h e: g u"
+},
+{
+"input": "れむ-っけか」びあう゛",
+"args": {},
+"expected": "r e m u: q k e k a」 b i a b u"
+},
+{
+"input": "わでっずゖなよぽきだ",
+"args": {},
+"expected": "w a d e q z uゖ n a y o p o k i d a"
+},
+{
+"input": "ぇ「ぉぐずけうもゆぽ",
+"args": {},
+"expected": "e「 o g u z u k e u m o y u p o"
+},
+{
+"input": "っえご・う",
+"args": {},
+"expected": "q e g o・ u"
+},
+{
+"input": "やげふなむ",
+"args": {},
+"expected": "y a g e f u n a m u"
+},
+{
+"input": "ゃっりぉ",
+"args": {},
+"expected": "ゃ q r i o"
+},
+{
+"input": "ぬねゎふくぜー",
+"args": {},
+"expected": "n u n e w a f u k u z e:"
+},
+{
+"input": "ゖぼこさゑて」を",
+"args": {},
+"expected": "ゖ b o k o s a e t e」 o"
+},
+{
+"input": "わび",
+"args": {},
+"expected": "w a b i"
+},
+{
+"input": "ゔゔ",
+"args": {},
+"expected": "ゔゔ"
+},
+{
+"input": "ぁゆだ",
+"args": {},
+"expected": "a y u d a"
+},
+{
+"input": "ょぬめぱう゛り",
+"args": {},
+"expected": "ょ n u m e p a b u r i"
+},
+{
+"input": "いぇにごぇぞちずゆゆ",
+"args": {},
+"expected": "i e n i g o e z o ch i z u y u y u"
+},
+{
+"input": "。らぉゞぜれ",
+"args": {},
+"expected": "。 r a oゞ z e r e"
+},
+{
+"input": "ーざせびゆっずいそぺぷ",
+"args": {},
+"expected": ": z a s e b i y u q z u i s o p e p u"
+},
+{
+"input": "でどぢゅゔ-ぷやんがて",
+"args": {},
+"expected": "d e d o j uゔ: p u y a N g a t e"
+},
+{
+"input": "ねす",
+"args": {},
+"expected": "n e s u"
+},
+{
+"input": "おず。ぞ",
+"args": {},
+"expected": "o z u。 z o"
+},
+{
+"input": "ぢゃわんーーぱ",
+"args": {},
+"expected": "j a w a N:: p a"
+},
+{
+"input": "ゞーげゅを",
+"args": {},
+"expected": "ゞ: g eゅ o"
+},
+{
+"input": "ゆのゝびがゎの",
+"args": {},
+"expected": "y u n oゝ b i g a w a n o"
+},
+{
+"input": "ぇかゖぇるゕあ〜けぼちら",
+"args": {},
+"expected": "e k aゖ e r uゕ a: k e b o ch i r a"
+},
+{
+"input": "・ざ",
+"args": {},
+"expected": "・ z a"
+},
+{
+"input": "びらら",
+"args": {},
+"expected": "b i r a r a"
+},
+{
+"input": "びわとばわなちすだは",
+"args": {},
+"expected": "b i w a t o b a w a n a ch i s u d a h a"
+},
+{
+"input": "ゅぶよゅまへゑむえ」ぐか",
+"args": {},
+"expected": "ゅ b u y oゅ m a h e: m u e」 g u k a"
+},
+{
+"input": "みぉぴはば「ゑぺ",
+"args": {},
+"expected": "m i o p i h a b a「 e p e"
+},
+{
+"input": "ょひそ",
+"args": {},
+"expected": "ょ h i s o"
+},
+{
+"input": "〜でたたばろゞむげぺ〜ず",
+"args": {},
+"expected": ": d e t a t a b a r oゞ m u g e p e: z u"
+},
+{
+"input": "よずざゑゕだねず",
+"args": {},
+"expected": "y o z u z a eゕ d a n e z u"
+},
+{
+"input": "がとめぷびえ",
+"args": {},
+"expected": "g a t o m e p u b i e"
+},
+{
+"input": "だめやねあぱぃざそとる",
+"args": {},
+"expected": "d a m e y a n e a p a i z a s o t o r u"
+},
+{
+"input": "よくぎるばつと",
+"args": {},
+"expected": "y o k u g i r u b a ts u t o"
+},
+{
+"input": "ゆどもずぞえれけさり",
+"args": {},
+"expected": "y u d o m o z u z o e r e k e s a r i"
+},
+{
+"input": "ーゔむゕゖみ",
+"args": {},
+"expected": ":ゔ m uゕゖ m i"
+},
+{
+"input": "とい」",
+"args": {},
+"expected": "t o i」"
+},
+{
+"input": "たてわびめへよゅと",
+"args": {},
+"expected": "t a t e w a b i m e h e y oゅ t o"
+},
+{
+"input": "ゑれうぞなゅゅろ・",
+"args": {},
+"expected": "e r e u z o n aゅゅ r o・"
+},
+{
+"input": "ゕをん",
+"args": {},
+"expected": "ゕ o N"
+},
+{
+"input": "ぷねひみ",
+"args": {},
+"expected": "p u n e h i m i"
+},
+{
+"input": "〜",
+"args": {},
+"expected": ":"
+},
+{
+"input": "〜おじ〜き〜くべぼ",
+"args": {},
+"expected": ": o j i: k i: k u b e b o"
+},
+{
+"input": "ゑのぽね",
+"args": {},
+"expected": "e n o p o n e"
+},
+{
+"input": "ふぶぺこはふぶ",
+"args": {},
+"expected": "f u b u p e k o h a f u b u"
+},
+{
+"input": "う゛ざ",
+"args": {},
+"expected": "b u z a"
+},
+{
+"input": "ねんゔ",
+"args": {},
+"expected": "n e Nゔ"
+},
+{
+"input": "ぽろよぶぉちぷもまばぴっ",
+"args": {},
+"expected": "p o r o y o b u o ch i p u m o m a b a p i q"
+},
+{
+"input": "ぴ「ぺ・ぜ",
+"args": {},
+"expected": "p i「 p e・ z e"
+},
+{
+"input": "ぴみゅーこゃ",
+"args": {},
+"expected": "p i my u: k oゃ"
+},
+{
+"input": "ひゅふゞだょな",
+"args": {},
+"expected": "hy u f uゞ d aょ n a"
+},
+{
+"input": "もば「じょ",
+"args": {},
+"expected": "m o b a「 j o"
+},
+{
+"input": "くらぢぐをー",
+"args": {},
+"expected": "k u r a j i g u o:"
+},
+{
+"input": "・そゎぅゞ",
+"args": {},
+"expected": "・ s o w a uゞ"
+},
+{
+"input": "くざべづはゐす",
+"args": {},
+"expected": "k u z a b e z u h a i s u"
+},
+{
+"input": "ー」ずぼ",
+"args": {},
+"expected": ":」 z u b o"
+},
+{
+"input": "ぱってせ",
+"args": {},
+"expected": "p a q t e s e"
+},
+{
+"input": "ぼべねう゛ぐ",
+"args": {},
+"expected": "b o b e n e b u g u"
+},
+{
+"input": "ぅ。さちをろえゐう゛",
+"args": {},
+"expected": "u。 s a ch i o r o e i b u"
+},
+{
+"input": "っぞっめみら",
+"args": {},
+"expected": "q z o q m e m i r a"
+},
+{
+"input": "ーゞはけをそをろぅ",
+"args": {},
+"expected": ":ゞ h a k e o s o o r o:"
+},
+{
+"input": "っ〜たられへきど",
+"args": {},
+"expected": "q: t a r a r e h e k i d o"
+},
+{
+"input": "きんとび",
+"args": {},
+"expected": "k i N t o b i"
+},
+{
+"input": "のちぺなもう゛めがぼ",
+"args": {},
+"expected": "n o ch i p e n a m o b u m e g a b o"
+},
+{
+"input": "へ、ごけこ」ゆぁたゆ",
+"args": {},
+"expected": "h e、 g o k e k o」 y u a t a y u"
+},
+{
+"input": "りおい",
+"args": {},
+"expected": "r i o i"
+},
+{
+"input": "ゐてゎけぢのあゑぇ",
+"args": {},
+"expected": "i t e w a k e j i n o a e:"
+},
+{
+"input": "れふこべ",
+"args": {},
+"expected": "r e f u k o b e"
+},
+{
+"input": "ちわにばばゝせぅやらも",
+"args": {},
+"expected": "ch i w a n i b a b aゝ s e u y a r a m o"
+},
+{
+"input": "えんゑす",
+"args": {},
+"expected": "e N e s u"
+},
+{
+"input": "すてゑてぴづぇーぴどら",
+"args": {},
+"expected": "s u t e: t e p i z u e: p i d o r a"
+},
+{
+"input": "ぉぃう゛ださろとうこ",
+"args": {},
+"expected": "o i b u d a s a r o t o: k o"
+},
+{
+"input": "ぶそそ",
+"args": {},
+"expected": "b u s o s o"
+},
+{
+"input": "のぉゖみえゎ",
+"args": {},
+"expected": "n o:ゖ m i e w a"
+},
+{
+"input": "っばさちでちくだゖつ",
+"args": {},
+"expected": "q b a s a ch i d e ch i k u d aゖ ts u"
+},
+{
+"input": "ひ「ちたゝけいょいぬぺ",
+"args": {},
+"expected": "h i「 ch i t aゝ k e iょ i n u p e"
+},
+{
+"input": "ゞほえづゎ。ゐーゆゆゔだ",
+"args": {},
+"expected": "ゞ h o e z u w a。 i: y u y uゔ d a"
+},
+{
+"input": "うゆしゔっときりぉ、う゛",
+"args": {},
+"expected": "u y u sh iゔ q t o k i r i o、 b u"
+},
+{
+"input": "くゖよぉ-け」る",
+"args": {},
+"expected": "k uゖ y o:: k e」 r u"
+},
+{
+"input": "っだぢ〜「こすう゛",
+"args": {},
+"expected": "q d a j i:「 k o s u b u"
+},
+{
+"input": "だ。ぶまげかいつぢぼぎき",
+"args": {},
+"expected": "d a。 b u m a g e k a i ts u j i b o g i k i"
+},
+{
+"input": "ーぅずち",
+"args": {},
+"expected": ": u z u ch i"
+},
+{
+"input": "ょ・ゃいい",
+"args": {},
+"expected": "ょ・ゃ i:"
+},
+{
+"input": "っげ・・",
+"args": {},
+"expected": "q g e・・"
+},
+{
+"input": "にげきせめ、ゆそごぇ",
+"args": {},
+"expected": "n i g e k i s e m e、 y u s o g o e"
+},
+{
+"input": "けま",
+"args": {},
+"expected": "k e m a"
+},
+{
+"input": "ゝーとだぉ。そせゖべー",
+"args": {},
+"expected": "ゝ: t o d a o。 s o s eゖ b e:"
+},
+{
+"input": "あくぽとりゖーまぇぃゅ",
+"args": {},
+"expected": "a k u p o t o r iゖ: m a e iゅ"
+},
+{
+"input": "う゛がどやゐへぞ",
+"args": {},
+"expected": "b u g a d o y a i h e z o"
+},
+{
+"input": "み」ゞ",
+"args": {},
+"expected": "m i」ゞ"
+},
+{
+"input": "ぷぐやてべづぉ",
+"args": {},
+"expected": "p u g u y a t e b e z u o"
+},
+{
+"input": "けう゛ふひぽまぅゅぃなとけ",
+"args": {},
+"expected": "k e b u f u h i p o m a uゅ i n a t o k e"
+},
+{
+"input": "もげ」へゆさばけみろゑ",
+"args": {},
+"expected": "m o g e」 h e y u s a b a k e m i r o e"
+},
+{
+"input": "ゅた」り",
+"args": {},
+"expected": "ゅ t a」 r i"
+},
+{
+"input": "ぅやひぶろーひもそ",
+"args": {},
+"expected": "u y a h i b u r o: h i m o s o"
+},
+{
+"input": "れめねゞ",
+"args": {},
+"expected": "r e m e n eゞ"
+},
+{
+"input": "しゃゃすむっぉぞらが",
+"args": {},
+"expected": "sh aゃ s u m u q o z o r a g a"
+},
+{
+"input": "ひぴ",
+"args": {},
+"expected": "h i p i"
+},
+{
+"input": "ぅざにぉべゑゆね・",
+"args": {},
+"expected": "u z a n i o b e: y u n e・"
+},
+{
+"input": "ゕ-ゆゎるぼ",
+"args": {},
+"expected": "ゕ: y u w a r u b o"
+},
+{
+"input": "ぎぅよゕきゆ",
+"args": {},
+"expected": "g i u y oゕ k i y u"
+},
+{
+"input": "をよ「ぢなゞゃ",
+"args": {},
+"expected": "o y o「 j i n aゞゃ"
+},
+{
+"input": "ぽ。か",
+"args": {},
+"expected": "p o。 k a"
+},
+{
+"input": "ぜえをげびちびすどち",
+"args": {},
+"expected": "z e: o g e b i ch i b i s u d o ch i"
+},
+{
+"input": "あかげるを",
+"args": {},
+"expected": "a k a g e r u o"
+},
+{
+"input": "け-たんぢはへゐの",
+"args": {},
+"expected": "k e: t a N j i h a h e i n o"
+},
+{
+"input": "びまねんう゛」えゖゐつじ",
+"args": {},
+"expected": "b i m a n e N b u」 eゖ i ts u j i"
+},
+{
+"input": "・だがばゕぎ",
+"args": {},
+"expected": "・ d a g a b aゕ g i"
+},
+{
+"input": "きっろ",
+"args": {},
+"expected": "k i q r o"
+},
+{
+"input": "がゆぽ〜ぽめ",
+"args": {},
+"expected": "g a y u p o: p o m e"
+},
+{
+"input": "ゑぱ",
+"args": {},
+"expected": "e p a"
+},
+{
+"input": "しのきあっ」がいのぃそぅ",
+"args": {},
+"expected": "sh i n o k i a q」 g a i n o i s o:"
+},
+{
+"input": "むましぢぼゆか",
+"args": {},
+"expected": "m u m a sh i j i b o y u k a"
+},
+{
+"input": "ぱるざみろ",
+"args": {},
+"expected": "p a r u z a m i r o"
+},
+{
+"input": "ずばらう〜",
+"args": {},
+"expected": "z u b a r a u:"
+},
+{
+"input": "う゛ぺ・むざゖね",
+"args": {},
+"expected": "b u p e・ m u z aゖ n e"
+},
+{
+"input": "ぼへゑうぐとゃたぜぽち",
+"args": {},
+"expected": "b o h e: u g u ty a t a z e p o ch i"
+},
+{
+"input": "ひ-が",
+"args": {},
+"expected": "h i: g a"
+},
+{
+"input": "ねる",
+"args": {},
+"expected": "n e r u"
+},
+{
+"input": "ぇもず",
+"args": {},
+"expected": "e m o z u"
+},
+{
+"input": "ぅろふぱゔり",
+"args": {},
+"expected": "u r o f u p aゔ r i"
+},
+{
+"input": "えてぴみざぷっりくに",
+"args": {},
+"expected": "e t e p i m i z a p u q r i k u n i"
+},
+{
+"input": "ごゎかかっかだぁねおお",
+"args": {},
+"expected": "g o w a k a k a q k a d a: n e o:"
+},
+{
+"input": "。ば」ぱりぶさゅじーぷぁ",
+"args": {},
+"expected": "。 b a」 p a r i b u s aゅ j i: p u a"
+},
+{
+"input": "ひょぁざだどはじゐぜどぇ",
+"args": {},
+"expected": "hy o a z a d a d o h a j i: z e d o e"
+},
+{
+"input": "ちづっ",
+"args": {},
+"expected": "ch i z u q"
+},
+{
+"input": "りぁ、ぺ",
+"args": {},
+"expected": "r i a、 p e"
+},
+{
+"input": "せにうやーむ",
+"args": {},
+"expected": "s e n i u y a: m u"
+},
+{
+"input": "ゃぎゞふだるぴ",
+"args": {},
+"expected": "ゃ g iゞ f u d a r u p i"
+},
+{
+"input": "ぐなもぱ「」ずゝ",
+"args": {},
+"expected": "g u n a m o p a「」 z uゝ"
+},
+{
+"input": "とみせ",
+"args": {},
+"expected": "t o m i s e"
+},
+{
+"input": "っゆでごらおや。ずすどか",
+"args": {},
+"expected": "q y u d e g o r a o y a。 z u s u d o k a"
+},
+{
+"input": "ぁ〜ぃるめみぷこ「",
+"args": {},
+"expected": "a: i r u m e m i p u k o「"
+},
+{
+"input": "ゞ・ぬひづしべあ",
+"args": {},
+"expected": "ゞ・ n u h i z u sh i b e a"
+},
+{
+"input": "ゕゝっは",
+"args": {},
+"expected": "ゕゝ q h a"
+},
+{
+"input": "どびさぅ」",
+"args": {},
+"expected": "d o b i s a u」"
+},
+{
+"input": "しゅざ",
+"args": {},
+"expected": "sh u z a"
+},
+{
+"input": "ついうこぷ",
+"args": {},
+"expected": "ts u i u k o p u"
+},
+{
+"input": "よゐくけ",
+"args": {},
+"expected": "y o i k u k e"
+},
+{
+"input": "ぐけやえちゔね",
+"args": {},
+"expected": "g u k e y a e ch iゔ n e"
+},
+{
+"input": "もぇた、ばちぃけし",
+"args": {},
+"expected": "m o e t a、 b a ch i: k e sh i"
+},
+{
+"input": "けゔう゛ぜぜ・ずれぁ",
+"args": {},
+"expected": "k eゔ b u z e z e・ z u r e a"
+},
+{
+"input": "をぎいよぜねぃゞね",
+"args": {},
+"expected": "o g i: y o z e n e iゞ n e"
+},
+{
+"input": "ぞべーぺそりりう゛・",
+"args": {},
+"expected": "z o b e: p e s o r i r i b u・"
+},
+{
+"input": "ぎでへーゝ",
+"args": {},
+"expected": "g i d e h e:ゝ"
+},
+{
+"input": "うてえ",
+"args": {},
+"expected": "u t e:"
+},
+{
+"input": "わつ",
+"args": {},
+"expected": "w a ts u"
+},
+{
+"input": "てぎぞわ-がぃーたあなえ",
+"args": {},
+"expected": "t e g i z o w a: g a i: t a: n a e"
+},
+{
+"input": "せゕていげぺごふ",
+"args": {},
+"expected": "s eゕ t e i g e p e g o f u"
+},
+{
+"input": "っうびそっ",
+"args": {},
+"expected": "q u b i s o q"
+},
+{
+"input": "こぽをぼゞへさ",
+"args": {},
+"expected": "k o p o o b oゞ h e s a"
+},
+{
+"input": "さう゛わねぶゃいゆぞぽ」",
+"args": {},
+"expected": "s a b u w a n e b uゃ i y u z o p o」"
+},
+{
+"input": "ゑでゃぢむ",
+"args": {},
+"expected": "e dy a j i m u"
+},
+{
+"input": "や」ねぷぬに〜",
+"args": {},
+"expected": "y a」 n e p u n u n i:"
+},
+{
+"input": "げじぱぅ",
+"args": {},
+"expected": "g e j i p a u"
+},
+{
+"input": "きひはししとっ",
+"args": {},
+"expected": "k i h i h a sh i sh i t o q"
+},
+{
+"input": "ざそゕ",
+"args": {},
+"expected": "z a s oゕ"
+},
+{
+"input": "ぁつ",
+"args": {},
+"expected": "a ts u"
+},
+{
+"input": "はせ",
+"args": {},
+"expected": "h a s e"
+},
+{
+"input": "ろり、ひゖげっもぉきれゎ",
+"args": {},
+"expected": "r o r i、 h iゖ g e q m o: k i r e w a"
+},
+{
+"input": "ぁべね・どゔん「まぁゆと",
+"args": {},
+"expected": "a b e n e・ d oゔ N「 m a: y u t o"
+},
+{
+"input": "ぶびしへのあぼり",
+"args": {},
+"expected": "b u b i sh i h e n o a b o r i"
+},
+{
+"input": "をぱぺ",
+"args": {},
+"expected": "o p a p e"
+},
+{
+"input": "お。そゎにひぃぱ",
+"args": {},
+"expected": "o。 s o w a n i h i: p a"
+},
+{
+"input": "「まあゝぷやど",
+"args": {},
+"expected": "「 m a:ゝ p u y a d o"
+},
+{
+"input": "ぴをござゃあ〜じゖ",
+"args": {},
+"expected": "p i o g o z aゃ a: j iゖ"
+},
+{
+"input": "ろぉめーゆぢえ",
+"args": {},
+"expected": "r o: m e: y u j i e"
+},
+{
+"input": "うりぃがいはゔ",
+"args": {},
+"expected": "u r i: g a i h aゔ"
+},
+{
+"input": "かゕぺらっべぬげ",
+"args": {},
+"expected": "k aゕ p e r a q b e n u g e"
+},
+{
+"input": "ふゝぉひ「」",
+"args": {},
+"expected": "f uゝ o h i「」"
+},
+{
+"input": "ほぉう-・をきが、",
+"args": {},
+"expected": "h o: u:・ o k i g a、"
+},
+{
+"input": "へにゐー",
+"args": {},
+"expected": "h e n i::"
+},
+{
+"input": "ざゐ",
+"args": {},
+"expected": "z a i"
+},
+{
+"input": "ざょいねゔ",
+"args": {},
+"expected": "z aょ i n eゔ"
+},
+{
+"input": "くんぼぱいゃこべいやぁも",
+"args": {},
+"expected": "k u N b o p a y a k o b e i y a: m o"
+},
+{
+"input": "げたせだ「ぴぃち",
+"args": {},
+"expected": "g e t a s e d a「 p i: ch i"
+},
+{
+"input": "ゎせ",
+"args": {},
+"expected": "w a s e"
+},
+{
+"input": "ょせら",
+"args": {},
+"expected": "ょ s e r a"
+},
+{
+"input": "ぶぷぽ",
+"args": {},
+"expected": "b u p u p o"
+},
+{
+"input": "ばえす「つどえ〜ぴ",
+"args": {},
+"expected": "b a e s u「 ts u d o e: p i"
+},
+{
+"input": "でこぢどえ",
+"args": {},
+"expected": "d e k o j i d o e"
+},
+{
+"input": "さそぴゝ",
+"args": {},
+"expected": "s a s o p iゝ"
+},
+{
+"input": "べじそも・ぬぉっ",
+"args": {},
+"expected": "b e j i s o m o・ n u o q"
+},
+{
+"input": "っぴ",
+"args": {},
+"expected": "q p i"
+},
+{
+"input": "ゞくぁやくほえ",
+"args": {},
+"expected": "ゞ k u a y a k u h o e"
+},
+{
+"input": "ょ「げゆっぶ-ぽゑの",
+"args": {},
+"expected": "ょ「 g e y u q b u: p o e n o"
+},
+{
+"input": "ふゆぅぼえほい",
+"args": {},
+"expected": "f u y u: b o e h o i"
+},
+{
+"input": "でせもほんぃく",
+"args": {},
+"expected": "d e s e m o h o N i k u"
+},
+{
+"input": "みざゞどけゔぅべ",
+"args": {},
+"expected": "m i z aゞ d o k eゔ u b e"
+},
+{
+"input": "。ぬたひ",
+"args": {},
+"expected": "。 n u t a h i"
+},
+{
+"input": "ーきだたぃ",
+"args": {},
+"expected": ": k i d a t a i"
+},
+{
+"input": "びぷ",
+"args": {},
+"expected": "b i p u"
+},
+{
+"input": "・ぁとぬど。れ「ろんじろ",
+"args": {},
+"expected": "・ a t o n u d o。 r e「 r o N j i r o"
+},
+{
+"input": "ねろきぃほぞもぜっのあ",
+"args": {},
+"expected": "n e r o k i: h o z o m o z e q n o a"
+},
+{
+"input": "」しゔる",
+"args": {},
+"expected": "」 sh iゔ r u"
+},
+{
+"input": "。-",
+"args": {},
+"expected": "。:"
+},
+{
+"input": "ごまぶをゎゕゎぱ、",
+"args": {},
+"expected": "g o m a b u o w aゕ w a p a、"
+},
+{
+"input": "ゎもふぐくまほごれほひぺ",
+"args": {},
+"expected": "w a m o f u g u k u m a h o g o r e h o h i p e"
+},
+{
+"input": "あづみゔ「ぜゞ",
+"args": {},
+"expected": "a z u m iゔ「 z eゞ"
+},
+{
+"input": "にて-ぜなこゕ",
+"args": {},
+"expected": "n i t e: z e n a k oゕ"
+},
+{
+"input": "そろでゅげゔ",
+"args": {},
+"expected": "s o r o dy u g eゔ"
+},
+{
+"input": "ぇどゎもん-せ」ぷゑ",
+"args": {},
+"expected": "e d o w a m o N: s e」 p u e"
+},
+{
+"input": "なた",
+"args": {},
+"expected": "n a t a"
+},
+{
+"input": "らろあさねつどぎか、",
+"args": {},
+"expected": "r a r o a s a n e ts u d o g i k a、"
+},
+{
+"input": "ゐゑふぼぴだやぷ・よつ",
+"args": {},
+"expected": "i e f u b o p i d a y a p u・ y o ts u"
+},
+{
+"input": "まぎおどまおほっ・",
+"args": {},
+"expected": "m a g i o d o m a o h o q・"
+},
+{
+"input": "ぱみちーゅゕごぴ",
+"args": {},
+"expected": "p a m i ch i:ゅゕ g o p i"
+},
+{
+"input": "びき「ぱゎなじあきそぽほ",
+"args": {},
+"expected": "b i k i「 p a w a n a j i a k i s o p o h o"
+},
+{
+"input": "う゛びげらつも",
+"args": {},
+"expected": "b u b i g e r a ts u m o"
+},
+{
+"input": "ぞどぇご",
+"args": {},
+"expected": "z o d o e g o"
+},
+{
+"input": "-おぬゕをめせふず〜め",
+"args": {},
+"expected": ": o n uゕ o m e s e f u z u: m e"
+},
+{
+"input": "まふて-をずねぞろうむ",
+"args": {},
+"expected": "m a f u t e: o z u n e z o r o: m u"
+},
+{
+"input": "をーへーそぃへ",
+"args": {},
+"expected": "o: h e: s o i h e"
+},
+{
+"input": "のそとやぷー〜」め",
+"args": {},
+"expected": "n o s o t o y a p u::」 m e"
+},
+{
+"input": "でたみめ",
+"args": {},
+"expected": "d e t a m i m e"
+},
+{
+"input": "。ぴざぅ",
+"args": {},
+"expected": "。 p i z a u"
+},
+{
+"input": "てへ",
+"args": {},
+"expected": "t e h e"
+},
+{
+"input": "んゔもざろぞか",
+"args": {},
+"expected": "Nゔ m o z a r o z o k a"
+},
+{
+"input": "ゅしすよゕゎつ〜えゆぞ",
+"args": {},
+"expected": "ゅ sh i s u y oゕ w a ts u: e y u z o"
+},
+{
+"input": "ゃせゝぴごみべさゆゔ",
+"args": {},
+"expected": "ゃ s eゝ p i g o m i b e s a y uゔ"
+},
+{
+"input": "つなだ〜よまし。おぃぁも",
+"args": {},
+"expected": "ts u n a d a: y o m a sh i。 o i a m o"
+},
+{
+"input": "ぼめた",
+"args": {},
+"expected": "b o m e t a"
+},
+{
+"input": "ぬご",
+"args": {},
+"expected": "n u g o"
+},
+{
+"input": "ざっきざむゃこゖ「もづが",
+"args": {},
+"expected": "z a q k i z a my a k oゖ「 m o z u g a"
+},
+{
+"input": "さむでぉ",
+"args": {},
+"expected": "s a m u d e o"
+},
+{
+"input": "っふれ",
+"args": {},
+"expected": "q f u r e"
+},
+{
+"input": "じ「ゎへゎぶば",
+"args": {},
+"expected": "j i「 w a h e w a b u b a"
+},
+{
+"input": "ぶほ",
+"args": {},
+"expected": "b u h o"
+},
+{
+"input": "ーーてへなぃーゆや",
+"args": {},
+"expected": ":: t e h e n a i: y u y a"
+},
+{
+"input": "ひすぁば「たぺ",
+"args": {},
+"expected": "h i s u a b a「 t a p e"
+},
+{
+"input": "ぁゃーぺあっまう゛せぬい",
+"args": {},
+"expected": "aゃ: p e a q m a b u s e n u i"
+},
+{
+"input": "ぬどぼぇぃべぎいうえ",
+"args": {},
+"expected": "n u d o b o e i b e g i: u e"
+},
+{
+"input": "ほわべゕぞゞ",
+"args": {},
+"expected": "h o w a b eゕ z oゞ"
+},
+{
+"input": "ろべぇあ",
+"args": {},
+"expected": "r o b e: a"
+},
+{
+"input": "そゖ",
+"args": {},
+"expected": "s oゖ"
+},
+{
+"input": "らつそう゛ー",
+"args": {},
+"expected": "r a ts u s o b u:"
+},
+{
+"input": "らずれぽげぶでぇし",
+"args": {},
+"expected": "r a z u r e p o g e b u d e: sh i"
+},
+{
+"input": "ぺぐ・よくでほへうむらー",
+"args": {},
+"expected": "p e g u・ y o k u d e h o h e u m u r a:"
+},
+{
+"input": "にはぅ",
+"args": {},
+"expected": "n i h a u"
+},
+{
+"input": "に。-びゕ",
+"args": {},
+"expected": "n i。: b iゕ"
+},
+{
+"input": "はざ-ろーゑそよっ",
+"args": {},
+"expected": "h a z a: r o: e s o y o q"
+},
+{
+"input": "。むう゛ざあゞの",
+"args": {},
+"expected": "。 m u b u z a:ゞ n o"
+},
+{
+"input": "やじ、ぷぬのぎゔせそ",
+"args": {},
+"expected": "y a j i、 p u n u n o g iゔ s e s o"
+},
+{
+"input": "ゞゐちーーえごれぢお「と",
+"args": {},
+"expected": "ゞ i ch i:: e g o r e j i o「 t o"
+},
+{
+"input": "せきすょゖてさがっばぢ",
+"args": {},
+"expected": "s e k i sh oゖ t e s a g a q b a j i"
+},
+{
+"input": "む「うぽゐ",
+"args": {},
+"expected": "m u「 u p o i"
+},
+{
+"input": "ぐえゃれすびべ",
+"args": {},
+"expected": "g u eゃ r e s u b i b e"
+},
+{
+"input": "・ぶひぁぢはい",
+"args": {},
+"expected": "・ b u h i a j i h a i"
+},
+{
+"input": "てげゔたぷよとれ",
+"args": {},
+"expected": "t e g eゔ t a p u y o t o r e"
+},
+{
+"input": "れすひっっーの",
+"args": {},
+"expected": "r e s u h i q q: n o"
+},
+{
+"input": "ふそらべをなまぅゖち",
+"args": {},
+"expected": "f u s o r a b e o n a m a uゖ ch i"
+},
+{
+"input": "ーげなねそ",
+"args": {},
+"expected": ": g e n a n e s o"
+},
+{
+"input": "はちべー",
+"args": {},
+"expected": "h a ch i b e:"
+},
+{
+"input": "ぼここ",
+"args": {},
+"expected": "b o k o k o"
+},
+{
+"input": "」みゑ",
+"args": {},
+"expected": "」 m i e"
+},
+{
+"input": "ゖえぐゐ",
+"args": {},
+"expected": "ゖ e g u i"
+},
+{
+"input": "」ゖてぽん〜",
+"args": {},
+"expected": "」ゖ t e p o N:"
+},
+{
+"input": "ーゔん",
+"args": {},
+"expected": ":ゔ N"
+},
+{
+"input": "ぷきうぶきごぜむるつほ",
+"args": {},
+"expected": "p u k i u b u k i g o z e m u r u ts u h o"
+},
+{
+"input": "ぞう゛ゝぽ",
+"args": {},
+"expected": "z o b uゝ p o"
+},
+{
+"input": "・ゅぼだこらなぃゞ",
+"args": {},
+"expected": "・ゅ b o d a k o r a n a iゞ"
+},
+{
+"input": "とけすぐひ-こごよだら",
+"args": {},
+"expected": "t o k e s u g u h i: k o g o y o d a r a"
+},
+{
+"input": "こにねみぽゞ。",
+"args": {},
+"expected": "k o n i n e m i p oゞ。"
+},
+{
+"input": "いぎべきでぜじばるづから",
+"args": {},
+"expected": "i g i b e k i d e z e j i b a r u z u k a r a"
+},
+{
+"input": "つゆきつあめぶるるぷ",
+"args": {},
+"expected": "ts u y u k i ts u a m e b u r u r u p u"
+},
+{
+"input": "ござにつも",
+"args": {},
+"expected": "g o z a n i ts u m o"
+},
+{
+"input": "ゝゑゕはどくごぢうご",
+"args": {},
+"expected": "ゝ eゕ h a d o k u g o j i u g o"
+},
+{
+"input": "、う",
+"args": {},
+"expected": "、 u"
+},
+{
+"input": "ゃれむ",
+"args": {},
+"expected": "ゃ r e m u"
+},
+{
+"input": "う゛ゖぐみひうづ",
+"args": {},
+"expected": "b uゖ g u m i h i u z u"
+},
+{
+"input": "けゆぬおべぞえう゛",
+"args": {},
+"expected": "k e y u n u o b e z o e b u"
+},
+{
+"input": "ゕめそわむゕえびえ",
+"args": {},
+"expected": "ゕ m e s o w a m uゕ e b i e"
+},
+{
+"input": "ちげんどお",
+"args": {},
+"expected": "ch i g e N d o:"
+},
+{
+"input": "ぱりばげぎ",
+"args": {},
+"expected": "p a r i b a g e g i"
+},
+{
+"input": "ぃびぞだばきゐうきーれ",
+"args": {},
+"expected": "i b i z o d a b a k i: u k i: r e"
+},
+{
+"input": "くべ」こぷなそゅか」わ",
+"args": {},
+"expected": "k u b e」 k o p u n a s oゅ k a」 w a"
+},
+{
+"input": "きぎれふ",
+"args": {},
+"expected": "k i g i r e f u"
+},
+{
+"input": "ろりーづーふふ",
+"args": {},
+"expected": "r o r i: z u: f u f u"
+},
+{
+"input": "るぴのだすふんぜ",
+"args": {},
+"expected": "r u p i n o d a s u f u N z e"
+},
+{
+"input": "ゖだばゖぴたぴぴだゖづく",
+"args": {},
+"expected": "ゖ d a b aゖ p i t a p i p i d aゖ z u k u"
+},
+{
+"input": "ゎてう",
+"args": {},
+"expected": "w a t e u"
+},
+{
+"input": "もめゝめっーぢ",
+"args": {},
+"expected": "m o m eゝ m e q: j i"
+},
+{
+"input": "がっへのざわじぬ",
+"args": {},
+"expected": "g a q h e n o z a w a j i n u"
+},
+{
+"input": "なゝぷすれふら」ぃ、べ",
+"args": {},
+"expected": "n aゝ p u s u r e f u r a」 i、 b e"
+},
+{
+"input": "にす",
+"args": {},
+"expected": "n i s u"
+},
+{
+"input": "「づなさごしだぶろょてゃ",
+"args": {},
+"expected": "「 z u n a s a g o sh i d a b u r oょ ty a"
+},
+{
+"input": "ゔぬぶ」お",
+"args": {},
+"expected": "ゔ n u b u」 o"
+},
+{
+"input": "づだ",
+"args": {},
+"expected": "z u d a"
+},
+{
+"input": "「-ぱへ。わゐ",
+"args": {},
+"expected": "「: p a h e。 w a i"
+},
+{
+"input": "るだめゝらづず「たぷ",
+"args": {},
+"expected": "r u d a m eゝ r a z u z u「 t a p u"
+},
+{
+"input": "むぽびだね",
+"args": {},
+"expected": "m u p o b i d a n e"
+},
+{
+"input": "ぜうーいす",
+"args": {},
+"expected": "z e u: i s u"
+},
+{
+"input": "どんるを",
+"args": {},
+"expected": "d o N r u o"
+},
+{
+"input": "がさぃよぐなゅぼづり",
+"args": {},
+"expected": "g a s a i y o g u n aゅ b o z u r i"
+},
+{
+"input": "ゐげじゆゃゐぬっむ",
+"args": {},
+"expected": "i g e j i y a: i n u q m u"
+},
+{
+"input": "」るこ",
+"args": {},
+"expected": "」 r u k o"
+},
+{
+"input": "ゆつせ",
+"args": {},
+"expected": "y u ts u s e"
+},
+{
+"input": "づぴふょっ",
+"args": {},
+"expected": "z u p i hy o q"
+},
+{
+"input": "ら。ず〜へづ",
+"args": {},
+"expected": "r a。 z u: h e z u"
+},
+{
+"input": "でわ",
+"args": {},
+"expected": "d e w a"
+},
+{
+"input": "みし",
+"args": {},
+"expected": "m i sh i"
+},
+{
+"input": "ぼれゃいずゞすき",
+"args": {},
+"expected": "b o r eゃ i z uゞ s u k i"
+},
+{
+"input": "でる、ろげゝがゖぬほづう",
+"args": {},
+"expected": "d e r u、 r o g eゝ g aゖ n u h o z u:"
+},
+{
+"input": "んゃ",
+"args": {},
+"expected": "Nゃ"
+},
+{
+"input": "ぼたぱ",
+"args": {},
+"expected": "b o t a p a"
+},
+{
+"input": "ぢごきじゐ、ぞ",
+"args": {},
+"expected": "j i g o k i j i:、 z o"
+},
+{
+"input": "ずだざぱろゖあ",
+"args": {},
+"expected": "z u d a z a p a r oゖ a"
+},
+{
+"input": "いゔそぴせみぜ",
+"args": {},
+"expected": "iゔ s o p i s e m i z e"
+},
+{
+"input": "ぽ。ぼめよざ〜さかむ",
+"args": {},
+"expected": "p o。 b o m e y o z a: s a k a m u"
+},
+{
+"input": "づゖもぶや",
+"args": {},
+"expected": "z uゖ m o b u y a"
+},
+{
+"input": "ゐうせもじぺょのだに〜",
+"args": {},
+"expected": "i u s e m o j i p eょ n o d a n i:"
+},
+{
+"input": "ゝもえぼじゅぶらゞ",
+"args": {},
+"expected": "ゝ m o e b o j u b u r aゞ"
+},
+{
+"input": "ぅぷりつよーごせぶなのわ",
+"args": {},
+"expected": "u p u r i ts u y o: g o s e b u n a n o w a"
+},
+{
+"input": "ぜゐーぇろぴろーりひ",
+"args": {},
+"expected": "z e i: e r o p i r o: r i h i"
+},
+{
+"input": "ぬへ「いぱゐゅぴか",
+"args": {},
+"expected": "n u h e「 i p a iゅ p i k a"
+},
+{
+"input": "いうよおよさゑゐじし",
+"args": {},
+"expected": "i u y o: y o s a e i j i sh i"
+},
+{
+"input": "へくらすづつりぽえ",
+"args": {},
+"expected": "h e k u r a s u z u ts u r i p o e"
+},
+{
+"input": "りゔ",
+"args": {},
+"expected": "r iゔ"
+},
+{
+"input": "ねぞぇつぜゅし・。",
+"args": {},
+"expected": "n e z o e ts u z eゅ sh i・。"
+},
+{
+"input": "しよい",
+"args": {},
+"expected": "sh i y o i"
+},
+{
+"input": "ふわふーひぶぬぅ",
+"args": {},
+"expected": "f u w a f u: h i b u n u:"
+},
+{
+"input": "ゃざべつざゑど",
+"args": {},
+"expected": "ゃ z a b e ts u z a e d o"
+},
+{
+"input": "ちん-こ〜すぎくぢらこ",
+"args": {},
+"expected": "ch i N: k o: s u g i k u j i r a k o"
+},
+{
+"input": "ぶぉ」ぼぢょにげぶぷめさ",
+"args": {},
+"expected": "b u o」 b o j o n i g e b u p u m e s a"
+},
+{
+"input": "てあんまやーゆーべ",
+"args": {},
+"expected": "t e a N m a y a: y u: b e"
+},
+{
+"input": "ゝ「ひがたなおきにご",
+"args": {},
+"expected": "ゝ「 h i g a t a n a o k i n i g o"
+},
+{
+"input": "とぞすすひゎぎ",
+"args": {},
+"expected": "t o z o s u s u h i w a g i"
+},
+{
+"input": "もわせ",
+"args": {},
+"expected": "m o w a s e"
+},
+{
+"input": "べゞ",
+"args": {},
+"expected": "b eゞ"
+},
+{
+"input": "てのにゅさむぴ",
+"args": {},
+"expected": "t e n o ny u s a m u p i"
+},
+{
+"input": "ゎらざもぇゑたぶぢますー",
+"args": {},
+"expected": "w a r a z a m o e: t a b u j i m a s u:"
+},
+{
+"input": "せ「",
+"args": {},
+"expected": "s e「"
+},
+{
+"input": "ぎずゎち「ぷづぺ-」",
+"args": {},
+"expected": "g i z u w a ch i「 p u z u p e:」"
+},
+{
+"input": "ぱづてちこせう゛けゖす",
+"args": {},
+"expected": "p a z u t e ch i k o s e b u k eゖ s u"
+},
+{
+"input": "みひねば」んじ",
+"args": {},
+"expected": "m i h i n e b a」 N j i"
+},
+{
+"input": "だあけもるゔぁきっ",
+"args": {},
+"expected": "d a: k e m o r uゔ a k i q"
+},
+{
+"input": "-やゐぴゔふゐ",
+"args": {},
+"expected": ": y a i p iゔ f u i"
+},
+{
+"input": "ながるいゔゆもがびば-よ",
+"args": {},
+"expected": "n a g a r u iゔ y u m o g a b i b a: y o"
+},
+{
+"input": "みまだどむ",
+"args": {},
+"expected": "m i m a d a d o m u"
+},
+{
+"input": "えゕんぢゑぴちあ",
+"args": {},
+"expected": "eゕ N j i e p i ch i a"
+},
+{
+"input": "でぎがーだそ",
+"args": {},
+"expected": "d e g i g a: d a s o"
+},
+{
+"input": "ぅゎの〜ねがゖ。せなゆよ",
+"args": {},
+"expected": "u w a n o: n e g aゖ。 s e n a y u y o"
+},
+{
+"input": "そいわ」ゐ",
+"args": {},
+"expected": "s o i w a」 i"
+},
+{
+"input": "こりう゛。けぎぇ",
+"args": {},
+"expected": "k o r i b u。 k e g i e"
+},
+{
+"input": "ぇゔばる「が",
+"args": {},
+"expected": "eゔ b a r u「 g a"
+},
+{
+"input": "むくたゅゞ",
+"args": {},
+"expected": "m u k u t aゅゞ"
+},
+{
+"input": "をま",
+"args": {},
+"expected": "o m a"
+},
+{
+"input": "ね・のいさめと",
+"args": {},
+"expected": "n e・ n o i s a m e t o"
+},
+{
+"input": "ほぇわかゅづょぞしぽ",
+"args": {},
+"expected": "h o e w a k aゅ zy o z o sh i p o"
+},
+{
+"input": "へ「そそとぜざゆうぴ",
+"args": {},
+"expected": "h e「 s o s o t o z e z a y u: p i"
+},
+{
+"input": "をばまをーぁほ・ひ",
+"args": {},
+"expected": "o b a m a o: a h o・ h i"
+},
+{
+"input": "よぜらみ",
+"args": {},
+"expected": "y o z e r a m i"
+},
+{
+"input": "やぷすゃにざがらしんつゑ",
+"args": {},
+"expected": "y a p u sh a n i z a g a r a sh i N ts u e"
+},
+{
+"input": "「「やじどにぷ。そへ",
+"args": {},
+"expected": "「「 y a j i d o n i p u。 s o h e"
+},
+{
+"input": "ちび・",
+"args": {},
+"expected": "ch i b i・"
+},
+{
+"input": "ろむんにへ、ぜょゕげ",
+"args": {},
+"expected": "r o m u N n i h e、 z eょゕ g e"
+},
+{
+"input": "ぴーず",
+"args": {},
+"expected": "p i: z u"
+},
+{
+"input": "ぴひび",
+"args": {},
+"expected": "p i h i b i"
+},
+{
+"input": "ちさらどそ",
+"args": {},
+"expected": "ch i s a r a d o s o"
+},
+{
+"input": "みるふ・",
+"args": {},
+"expected": "m i r u f u・"
+},
+{
+"input": "け〜こぺにゕぼ",
+"args": {},
+"expected": "k e: k o p e n iゕ b o"
+},
+{
+"input": "ゅーょむよづそ",
+"args": {},
+"expected": "ゅ:ょ m u y o z u s o"
+},
+{
+"input": "ほい",
+"args": {},
+"expected": "h o i"
+},
+{
+"input": "す」るまーへらぷ",
+"args": {},
+"expected": "s u」 r u m a: h e r a p u"
+},
+{
+"input": "ぴごう゛じ・っ」こゑのぜ",
+"args": {},
+"expected": "p i g o b u j i・ q」 k o e n o z e"
+},
+{
+"input": "とがきぞそ「ぁぁ",
+"args": {},
+"expected": "t o g a k i z o s o「 a:"
+},
+{
+"input": "みぐいへち",
+"args": {},
+"expected": "m i g u i h e ch i"
+},
+{
+"input": "ーちふるみぺぎぱだ",
+"args": {},
+"expected": ": ch i f u r u m i p e g i p a d a"
+},
+{
+"input": "ぺわわいいるぼづまぇぉ",
+"args": {},
+"expected": "p e w a w a i: r u b o z u m a e o"
+},
+{
+"input": "くょ",
+"args": {},
+"expected": "ky o"
+},
+{
+"input": "っ、ぁ」ゎあてひ",
+"args": {},
+"expected": "q、 a」 w a: t e h i"
+},
+{
+"input": "りひてばばぁゕぃめぇつ",
+"args": {},
+"expected": "r i h i t e b a b a:ゕ i m e: ts u"
+},
+{
+"input": "んぃじ。ぜよゃちてがさ",
+"args": {},
+"expected": "N i j i。 z e y oゃ ch i t e g a s a"
+},
+{
+"input": "けゅぷぞゞ",
+"args": {},
+"expected": "k eゅ p u z oゞ"
+},
+{
+"input": "ゕだらのちざり",
+"args": {},
+"expected": "ゕ d a r a n o ch i z a r i"
+},
+{
+"input": "ろとつゑぞにらがもう゛",
+"args": {},
+"expected": "r o t o ts u e z o n i r a g a m o b u"
+},
+{
+"input": "ざゎき",
+"args": {},
+"expected": "z a w a k i"
+},
+{
+"input": "とぴぜびなちぺよゕぃゆ",
+"args": {},
+"expected": "t o p i z e b i n a ch i p e y oゕ i y u"
+},
+{
+"input": "をぞげめむくぃ〜ぽぱ",
+"args": {},
+"expected": "o z o g e m e m u k u i: p o p a"
+},
+{
+"input": "でむ",
+"args": {},
+"expected": "d e m u"
+},
+{
+"input": "ぴれゅあまざさ・。に",
+"args": {},
+"expected": "p i r eゅ a m a z a s a・。 n i"
+},
+{
+"input": "ょてぃごでそ",
+"args": {},
+"expected": "ょ t i g o d e s o"
+},
+{
+"input": "ぴとみに。みねるとわゆ",
+"args": {},
+"expected": "p i t o m i n i。 m i n e r u t o w a y u"
+},
+{
+"input": "ぽむぎふ",
+"args": {},
+"expected": "p o m u g i f u"
+},
+{
+"input": "づ、えお",
+"args": {},
+"expected": "z u、 e o"
+},
+{
+"input": "ゆぬぜるっ",
+"args": {},
+"expected": "y u n u z e r u q"
+},
+{
+"input": "ずふた〜こちめ",
+"args": {},
+"expected": "z u f u t a: k o ch i m e"
+},
+{
+"input": "づきへばぶげゐ-ゕやぴち",
+"args": {},
+"expected": "z u k i h e b a b u g e i:ゕ y a p i ch i"
+},
+{
+"input": "ずろばげっゑーゃぅ",
+"args": {},
+"expected": "z u r o b a g e q e:ゃ u"
+},
+{
+"input": "りぐばう゛き」えめ。っ",
+"args": {},
+"expected": "r i g u b a b u k i」 e m e。 q"
+},
+{
+"input": "うまにもべびぐふ",
+"args": {},
+"expected": "u m a n i m o b e b i g u f u"
+},
+{
+"input": "」ぶすは",
+"args": {},
+"expected": "」 b u s u h a"
+},
+{
+"input": "えぅふゑふく",
+"args": {},
+"expected": "e u f u e f u k u"
+},
+{
+"input": "ふぜそじんもちがぐはあみ",
+"args": {},
+"expected": "f u z e s o j i N m o ch i g a g u h a: m i"
+},
+{
+"input": "かゅ〜せかへふゖゅほてぞ",
+"args": {},
+"expected": "k aゅ: s e k a h e f uゖゅ h o t e z o"
+},
+{
+"input": "ずと〜びゖづぢもゝへき",
+"args": {},
+"expected": "z u t o: b iゖ z u j i m oゝ h e k i"
+},
+{
+"input": "ひぅじひぞぁを",
+"args": {},
+"expected": "h i u j i h i z o a o"
+},
+{
+"input": "べゎぽう゛のゖ",
+"args": {},
+"expected": "b e w a p o b u n oゖ"
+},
+{
+"input": "ゎむろぞぼがっで",
+"args": {},
+"expected": "w a m u r o z o b o g a q d e"
+},
+{
+"input": "ぃずぃぼいぼに",
+"args": {},
+"expected": "i z i b o i b o n i"
+},
+{
+"input": "かぇ",
+"args": {},
+"expected": "k a e"
+},
+{
+"input": "よゃしゔ・ぢべはぷ",
+"args": {},
+"expected": "y oゃ sh iゔ・ j i b e h a p u"
+},
+{
+"input": "てめぜぱ〜ゆる-ぬ",
+"args": {},
+"expected": "t e m e z e p a: y u r u: n u"
+},
+{
+"input": "づはぢけめゆやーじ",
+"args": {},
+"expected": "z u h a j i k e m e y u y a: j i"
+},
+{
+"input": "もく",
+"args": {},
+"expected": "m o k u"
+},
+{
+"input": "ゝぜほ",
+"args": {},
+"expected": "ゝ z e h o"
+},
+{
+"input": "じむる。ぃ",
+"args": {},
+"expected": "j i m u r u。 i"
+},
+{
+"input": "ぉもわ",
+"args": {},
+"expected": "o m o w a"
+},
+{
+"input": "へぜあ",
+"args": {},
+"expected": "h e z e a"
+},
+{
+"input": "っし-めゎつ",
+"args": {},
+"expected": "q sh i: m e w a ts u"
+},
+{
+"input": "ぎろゃだぃぞすへゕ",
+"args": {},
+"expected": "g i r oゃ d a i z o s u h eゕ"
+},
+{
+"input": "しっゑゔ。ゅそせ",
+"args": {},
+"expected": "sh i q eゔ。ゅ s o s e"
+},
+{
+"input": "わのよにゔ〜ひゆぱゐつ",
+"args": {},
+"expected": "w a n o y o n iゔ: h i y u p a i ts u"
+},
+{
+"input": "わべれよもよん",
+"args": {},
+"expected": "w a b e r e y o m o y o N"
+},
+{
+"input": "よすきりられひやぇふう゛ぼ",
+"args": {},
+"expected": "y o s u k i r i r a r e h i y a e f u b u b o"
+},
+{
+"input": "あぱれづぷぴぺーゃ。",
+"args": {},
+"expected": "a p a r e z u p u p i p e:ゃ。"
+},
+{
+"input": "ろふう゛すを",
+"args": {},
+"expected": "r o f u b u s u o"
+},
+{
+"input": "みぢぴれぺるうとえゖぁ",
+"args": {},
+"expected": "m i j i p i r e p e r u: t o eゖ a"
+},
+{
+"input": "ゝがむれゞ",
+"args": {},
+"expected": "ゝ g a m u r eゞ"
+},
+{
+"input": "たどぼせてぢ",
+"args": {},
+"expected": "t a d o b o s e t e j i"
+},
+{
+"input": "るほけぃれ・がすでー",
+"args": {},
+"expected": "r u h o k e i r e・ g a s u d e:"
+},
+{
+"input": "どもぬづゝず-ぶる",
+"args": {},
+"expected": "d o m o n u z uゝ z u: b u r u"
+},
+{
+"input": "ぉだもるむゃこ、っ",
+"args": {},
+"expected": "o d a m o r u my a k o、 q"
+}
+]

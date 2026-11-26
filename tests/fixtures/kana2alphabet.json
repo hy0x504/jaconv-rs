@@ -1,0 +1,2787 @@
+[
+{
+"input": "まみさん",
+"args": {},
+"expected": "mamisan"
+},
+{
+"input": "はっとり",
+"args": {},
+"expected": "hattori"
+},
+{
+"input": "はっ",
+"args": {},
+"expected": "haxtsu"
+},
+{
+"input": "っって",
+"args": {},
+"expected": "xtsutte"
+},
+{
+"input": "ゔぃーた",
+"args": {},
+"expected": "vi-ta"
+},
+{
+"input": "ゅい",
+"args": {},
+"expected": "yui"
+},
+{
+"input": "りゅう",
+"args": {},
+"expected": "ryuu"
+},
+{
+"input": "ぁ",
+"args": {},
+"expected": "a"
+},
+{
+"input": "あ",
+"args": {},
+"expected": "a"
+},
+{
+"input": "ぃ",
+"args": {},
+"expected": "i"
+},
+{
+"input": "い",
+"args": {},
+"expected": "i"
+},
+{
+"input": "ぅ",
+"args": {},
+"expected": "u"
+},
+{
+"input": "う",
+"args": {},
+"expected": "u"
+},
+{
+"input": "ぇ",
+"args": {},
+"expected": "e"
+},
+{
+"input": "え",
+"args": {},
+"expected": "e"
+},
+{
+"input": "ぉ",
+"args": {},
+"expected": "o"
+},
+{
+"input": "お",
+"args": {},
+"expected": "o"
+},
+{
+"input": "か",
+"args": {},
+"expected": "ka"
+},
+{
+"input": "が",
+"args": {},
+"expected": "ga"
+},
+{
+"input": "き",
+"args": {},
+"expected": "ki"
+},
+{
+"input": "ぎ",
+"args": {},
+"expected": "gi"
+},
+{
+"input": "く",
+"args": {},
+"expected": "ku"
+},
+{
+"input": "ぐ",
+"args": {},
+"expected": "gu"
+},
+{
+"input": "け",
+"args": {},
+"expected": "ke"
+},
+{
+"input": "げ",
+"args": {},
+"expected": "ge"
+},
+{
+"input": "こ",
+"args": {},
+"expected": "ko"
+},
+{
+"input": "ご",
+"args": {},
+"expected": "go"
+},
+{
+"input": "さ",
+"args": {},
+"expected": "sa"
+},
+{
+"input": "ざ",
+"args": {},
+"expected": "za"
+},
+{
+"input": "し",
+"args": {},
+"expected": "shi"
+},
+{
+"input": "じ",
+"args": {},
+"expected": "ji"
+},
+{
+"input": "す",
+"args": {},
+"expected": "su"
+},
+{
+"input": "ず",
+"args": {},
+"expected": "zu"
+},
+{
+"input": "せ",
+"args": {},
+"expected": "se"
+},
+{
+"input": "ぜ",
+"args": {},
+"expected": "ze"
+},
+{
+"input": "そ",
+"args": {},
+"expected": "so"
+},
+{
+"input": "ぞ",
+"args": {},
+"expected": "zo"
+},
+{
+"input": "た",
+"args": {},
+"expected": "ta"
+},
+{
+"input": "だ",
+"args": {},
+"expected": "da"
+},
+{
+"input": "ち",
+"args": {},
+"expected": "chi"
+},
+{
+"input": "ぢ",
+"args": {},
+"expected": "ji"
+},
+{
+"input": "っ",
+"args": {},
+"expected": "xtsu"
+},
+{
+"input": "つ",
+"args": {},
+"expected": "tsu"
+},
+{
+"input": "づ",
+"args": {},
+"expected": "zu"
+},
+{
+"input": "て",
+"args": {},
+"expected": "te"
+},
+{
+"input": "で",
+"args": {},
+"expected": "de"
+},
+{
+"input": "と",
+"args": {},
+"expected": "to"
+},
+{
+"input": "ど",
+"args": {},
+"expected": "do"
+},
+{
+"input": "な",
+"args": {},
+"expected": "na"
+},
+{
+"input": "に",
+"args": {},
+"expected": "ni"
+},
+{
+"input": "ぬ",
+"args": {},
+"expected": "nu"
+},
+{
+"input": "ね",
+"args": {},
+"expected": "ne"
+},
+{
+"input": "の",
+"args": {},
+"expected": "no"
+},
+{
+"input": "は",
+"args": {},
+"expected": "ha"
+},
+{
+"input": "ば",
+"args": {},
+"expected": "ba"
+},
+{
+"input": "ぱ",
+"args": {},
+"expected": "pa"
+},
+{
+"input": "ひ",
+"args": {},
+"expected": "hi"
+},
+{
+"input": "び",
+"args": {},
+"expected": "bi"
+},
+{
+"input": "ぴ",
+"args": {},
+"expected": "pi"
+},
+{
+"input": "ふ",
+"args": {},
+"expected": "fu"
+},
+{
+"input": "ぶ",
+"args": {},
+"expected": "bu"
+},
+{
+"input": "ぷ",
+"args": {},
+"expected": "pu"
+},
+{
+"input": "へ",
+"args": {},
+"expected": "he"
+},
+{
+"input": "べ",
+"args": {},
+"expected": "be"
+},
+{
+"input": "ぺ",
+"args": {},
+"expected": "pe"
+},
+{
+"input": "ほ",
+"args": {},
+"expected": "ho"
+},
+{
+"input": "ぼ",
+"args": {},
+"expected": "bo"
+},
+{
+"input": "ぽ",
+"args": {},
+"expected": "po"
+},
+{
+"input": "ま",
+"args": {},
+"expected": "ma"
+},
+{
+"input": "み",
+"args": {},
+"expected": "mi"
+},
+{
+"input": "む",
+"args": {},
+"expected": "mu"
+},
+{
+"input": "め",
+"args": {},
+"expected": "me"
+},
+{
+"input": "も",
+"args": {},
+"expected": "mo"
+},
+{
+"input": "ゃ",
+"args": {},
+"expected": "ya"
+},
+{
+"input": "や",
+"args": {},
+"expected": "ya"
+},
+{
+"input": "ゅ",
+"args": {},
+"expected": "yu"
+},
+{
+"input": "ゆ",
+"args": {},
+"expected": "yu"
+},
+{
+"input": "ょ",
+"args": {},
+"expected": "yo"
+},
+{
+"input": "よ",
+"args": {},
+"expected": "yo"
+},
+{
+"input": "ら",
+"args": {},
+"expected": "ra"
+},
+{
+"input": "り",
+"args": {},
+"expected": "ri"
+},
+{
+"input": "る",
+"args": {},
+"expected": "ru"
+},
+{
+"input": "れ",
+"args": {},
+"expected": "re"
+},
+{
+"input": "ろ",
+"args": {},
+"expected": "ro"
+},
+{
+"input": "ゎ",
+"args": {},
+"expected": "wa"
+},
+{
+"input": "わ",
+"args": {},
+"expected": "wa"
+},
+{
+"input": "ゐ",
+"args": {},
+"expected": "wi"
+},
+{
+"input": "ゑ",
+"args": {},
+"expected": "we"
+},
+{
+"input": "を",
+"args": {},
+"expected": "wo"
+},
+{
+"input": "ん",
+"args": {},
+"expected": "n"
+},
+{
+"input": "ゔ",
+"args": {},
+"expected": "vu"
+},
+{
+"input": "ゕ",
+"args": {},
+"expected": "ゕ"
+},
+{
+"input": "ゖ",
+"args": {},
+"expected": "ゖ"
+},
+{
+"input": "ー",
+"args": {},
+"expected": "-"
+},
+{
+"input": "ゝ",
+"args": {},
+"expected": "ゝ"
+},
+{
+"input": "ゞ",
+"args": {},
+"expected": "ゞ"
+},
+{
+"input": "・",
+"args": {},
+"expected": "・"
+},
+{
+"input": "「",
+"args": {},
+"expected": "「"
+},
+{
+"input": "」",
+"args": {},
+"expected": "」"
+},
+{
+"input": "。",
+"args": {},
+"expected": "。"
+},
+{
+"input": "、",
+"args": {},
+"expected": "、"
+},
+{
+"input": "をょ。ずのどまめゕ",
+"args": {},
+"expected": "woyo。zunodomameゕ"
+},
+{
+"input": "ぜぱほごじぁおぼ」",
+"args": {},
+"expected": "zepahogojiaobo」"
+},
+{
+"input": "ぃ、りふさ",
+"args": {},
+"expected": "i、rifusa"
+},
+{
+"input": "らねなた",
+"args": {},
+"expected": "ranenata"
+},
+{
+"input": "ぷとえっぺ",
+"args": {},
+"expected": "putoeppe"
+},
+{
+"input": "ぴゐ「",
+"args": {},
+"expected": "piwi「"
+},
+{
+"input": "ょぶとと・ぼゃはあをばぞ",
+"args": {},
+"expected": "yobutoto・boyahaawobazo"
+},
+{
+"input": "てちぃ",
+"args": {},
+"expected": "techii"
+},
+{
+"input": "ろ」だざずもすつやさゞ",
+"args": {},
+"expected": "ro」dazazumosutsuyasaゞ"
+},
+{
+"input": "まけのげ",
+"args": {},
+"expected": "makenoge"
+},
+{
+"input": "うぷ、ほみょっ",
+"args": {},
+"expected": "upu、homyoxtsu"
+},
+{
+"input": "ゎけざっきほよゝゅゆぺゃ",
+"args": {},
+"expected": "wakezakkihoyoゝyuyupeya"
+},
+{
+"input": "ょらこちばらぉゆっ",
+"args": {},
+"expected": "yorakochibaraoyuxtsu"
+},
+{
+"input": "ひみっずゆゃょほえ・",
+"args": {},
+"expected": "himizzuyuyayohoe・"
+},
+{
+"input": "やゆ・づうれまなぅ",
+"args": {},
+"expected": "yayu・zuuremanau"
+},
+{
+"input": "ゅきゆみおゕづゅゆーづ",
+"args": {},
+"expected": "yukiyumioゕzuyuyu-zu"
+},
+{
+"input": "ぅいど",
+"args": {},
+"expected": "uido"
+},
+{
+"input": "ですぴぷめうよさ",
+"args": {},
+"expected": "desupipumeuyosa"
+},
+{
+"input": "ぴぬひー",
+"args": {},
+"expected": "pinuhi-"
+},
+{
+"input": "ゐっずじぴあ",
+"args": {},
+"expected": "wizzujipia"
+},
+{
+"input": "すい",
+"args": {},
+"expected": "sui"
+},
+{
+"input": "ぽいさ",
+"args": {},
+"expected": "poisa"
+},
+{
+"input": "ゐさーぎあわぱぎぶだゅる",
+"args": {},
+"expected": "wisa-giawapagibudayuru"
+},
+{
+"input": "きぐそでて",
+"args": {},
+"expected": "kigusodete"
+},
+{
+"input": "ずやめぜてさぷみぉぱ",
+"args": {},
+"expected": "zuyamezetesapumiopa"
+},
+{
+"input": "つばづぃしへしゆ",
+"args": {},
+"expected": "tsubazuishiheshiyu"
+},
+{
+"input": "ほふ",
+"args": {},
+"expected": "hofu"
+},
+{
+"input": "とぢびせのよ」のぷぼず",
+"args": {},
+"expected": "tojibisenoyo」nopubozu"
+},
+{
+"input": "ねぁかぎけぺ",
+"args": {},
+"expected": "neakagikepe"
+},
+{
+"input": "みでじゑ",
+"args": {},
+"expected": "midejiwe"
+},
+{
+"input": "ぜっがっびろっっなた",
+"args": {},
+"expected": "zeggabbiroxtsunnata"
+},
+{
+"input": "まるでち。ぐぶをよ",
+"args": {},
+"expected": "marudechi。gubuwoyo"
+},
+{
+"input": "びぷふやゕぢぽびほげーな",
+"args": {},
+"expected": "bipufuyaゕjipobihoge-na"
+},
+{
+"input": "わかのてーぞっふくゔみと",
+"args": {},
+"expected": "wakanote-zoffukuvumito"
+},
+{
+"input": "おねぁすはのやゎ「ほほ",
+"args": {},
+"expected": "oneasuhanoyawa「hoho"
+},
+{
+"input": "たてゎらはう",
+"args": {},
+"expected": "tatewarahau"
+},
+{
+"input": "ちぬざげ",
+"args": {},
+"expected": "chinuzage"
+},
+{
+"input": "るれみぁち",
+"args": {},
+"expected": "ruremiachi"
+},
+{
+"input": "ゃぱゎこっつび",
+"args": {},
+"expected": "yapawakottsubi"
+},
+{
+"input": "ゖぃてゔぎやぴぽゃ",
+"args": {},
+"expected": "ゖitevugiyapipoya"
+},
+{
+"input": "えっ",
+"args": {},
+"expected": "extsu"
+},
+{
+"input": "たっぱゆょなぜねろらっり",
+"args": {},
+"expected": "tappayuyonazenerorarri"
+},
+{
+"input": "、ちぅびぜらゎげゖ",
+"args": {},
+"expected": "、chiubizerawageゖ"
+},
+{
+"input": "つよぐゝわぉをゑ",
+"args": {},
+"expected": "tsuyoguゝwaowowe"
+},
+{
+"input": "にそゎら",
+"args": {},
+"expected": "nisowara"
+},
+{
+"input": "ちべざすめば・ぢ",
+"args": {},
+"expected": "chibezasumeba・ji"
+},
+{
+"input": "ぽゕ",
+"args": {},
+"expected": "poゕ"
+},
+{
+"input": "そすよゝ",
+"args": {},
+"expected": "sosuyoゝ"
+},
+{
+"input": "、ゑがをとの",
+"args": {},
+"expected": "、wegawotono"
+},
+{
+"input": "ゃみゐでさほ「や",
+"args": {},
+"expected": "yamiwidesaho「ya"
+},
+{
+"input": "のねはろそ。でぅゕ",
+"args": {},
+"expected": "noneharoso。deuゕ"
+},
+{
+"input": "さづそへざ・さ。び",
+"args": {},
+"expected": "sazusoheza・sa。bi"
+},
+{
+"input": "さろせゃゝを",
+"args": {},
+"expected": "saroseyaゝwo"
+},
+{
+"input": "ぎりとゎわゔなへゔゎ",
+"args": {},
+"expected": "giritowawavunahevuwa"
+},
+{
+"input": "るの、ゔ",
+"args": {},
+"expected": "runo、vu"
+},
+{
+"input": "ふゞず。ぷにざ、",
+"args": {},
+"expected": "fuゞzu。puniza、"
+},
+{
+"input": "ざづこにゕ",
+"args": {},
+"expected": "zazukoniゕ"
+},
+{
+"input": "もだ",
+"args": {},
+"expected": "moda"
+},
+{
+"input": "ぞえす",
+"args": {},
+"expected": "zoesu"
+},
+{
+"input": "かぱげびみもぬゖぇ",
+"args": {},
+"expected": "kapagebimimonuゖe"
+},
+{
+"input": "にぬらゖ",
+"args": {},
+"expected": "ninuraゖ"
+},
+{
+"input": "ゖんくゅりねぷちはれど",
+"args": {},
+"expected": "ゖnkuyurinepuchiharedo"
+},
+{
+"input": "ゃのかぅやぞそめわ",
+"args": {},
+"expected": "yanokauyazosomewa"
+},
+{
+"input": "ぽがても",
+"args": {},
+"expected": "pogatemo"
+},
+{
+"input": "ぶゖぐ",
+"args": {},
+"expected": "buゖgu"
+},
+{
+"input": "れろつしす",
+"args": {},
+"expected": "rerotsushisu"
+},
+{
+"input": "ゆぃもざ・",
+"args": {},
+"expected": "yuimoza・"
+},
+{
+"input": "ーぺゝめのぜなでゃまゖで",
+"args": {},
+"expected": "-peゝmenozenadeyamaゖde"
+},
+{
+"input": "ぽそもさそ",
+"args": {},
+"expected": "posomosaso"
+},
+{
+"input": "ぽてえおょぼ",
+"args": {},
+"expected": "poteeoyobo"
+},
+{
+"input": "ゃゔぽ「ぷ」",
+"args": {},
+"expected": "yavupo「pu」"
+},
+{
+"input": "ぶがた",
+"args": {},
+"expected": "bugata"
+},
+{
+"input": "、ゖすぷるぼつ",
+"args": {},
+"expected": "、ゖsupurubotsu"
+},
+{
+"input": "ゕゅこぃた",
+"args": {},
+"expected": "ゕyukoita"
+},
+{
+"input": "ゝりぃっさきわわとこ",
+"args": {},
+"expected": "ゝriissakiwawatoko"
+},
+{
+"input": "げいつままがむぶ",
+"args": {},
+"expected": "geitsumamagamubu"
+},
+{
+"input": "へびどぎとっちはふきずて",
+"args": {},
+"expected": "hebidogitocchihafukizute"
+},
+{
+"input": "ゝじ",
+"args": {},
+"expected": "ゝji"
+},
+{
+"input": "りきぽむーらゑゎちゖゝゑ",
+"args": {},
+"expected": "rikipomu-rawewachiゖゝwe"
+},
+{
+"input": "をぐりぐぐ",
+"args": {},
+"expected": "wogurigugu"
+},
+{
+"input": "ぷぅづやねろぇはょべびと",
+"args": {},
+"expected": "puuzuyaneroehayobebito"
+},
+{
+"input": "いべひあゑれ",
+"args": {},
+"expected": "ibehiawere"
+},
+{
+"input": "じうわけは",
+"args": {},
+"expected": "jiuwakeha"
+},
+{
+"input": "ょゎなぼ",
+"args": {},
+"expected": "yowanabo"
+},
+{
+"input": "ゝじすみてっぢよほが",
+"args": {},
+"expected": "ゝjisumitejjiyohoga"
+},
+{
+"input": "とて、、ぴ",
+"args": {},
+"expected": "tote、、pi"
+},
+{
+"input": "ゑぴこけどずけぱっ「ぶづ",
+"args": {},
+"expected": "wepikokedozukepa「「buzu"
+},
+{
+"input": "たぞほまゃげゅぅ",
+"args": {},
+"expected": "tazohomayageyuu"
+},
+{
+"input": "みゎぞぬぎゅそゖあめんぅ",
+"args": {},
+"expected": "miwazonugyusoゖamenu"
+},
+{
+"input": "てりっ",
+"args": {},
+"expected": "terixtsu"
+},
+{
+"input": "ずか。しと",
+"args": {},
+"expected": "zuka。shito"
+},
+{
+"input": "ざほけやゖ",
+"args": {},
+"expected": "zahokeyaゖ"
+},
+{
+"input": "「ゖる",
+"args": {},
+"expected": "「ゖru"
+},
+{
+"input": "ょたてふじぺむ",
+"args": {},
+"expected": "yotatefujipemu"
+},
+{
+"input": "ねぎぱと",
+"args": {},
+"expected": "negipato"
+},
+{
+"input": "こ。ぃ",
+"args": {},
+"expected": "ko。i"
+},
+{
+"input": "・いねとふめ",
+"args": {},
+"expected": "・inetofume"
+},
+{
+"input": "ゕをむっゅばぺほご",
+"args": {},
+"expected": "ゕwomuyyubapehogo"
+},
+{
+"input": "わぼゆへよづを",
+"args": {},
+"expected": "waboyuheyozuwo"
+},
+{
+"input": "るぱれ・ゅぶや",
+"args": {},
+"expected": "rupare・yubuya"
+},
+{
+"input": "わか」げめぐめつば",
+"args": {},
+"expected": "waka」gemegumetsuba"
+},
+{
+"input": "ぢこいぷ「ぞい",
+"args": {},
+"expected": "jikoipu「zoi"
+},
+{
+"input": "おゖゆ・うかぐきぇろもえ",
+"args": {},
+"expected": "oゖyu・ukagukieromoe"
+},
+{
+"input": "ぇつ",
+"args": {},
+"expected": "etsu"
+},
+{
+"input": "げぱぃれぼすないれ",
+"args": {},
+"expected": "gepairebosunaire"
+},
+{
+"input": "らとかぐぼえぶぇちお",
+"args": {},
+"expected": "ratokaguboebuechio"
+},
+{
+"input": "このゔぃびゝかーづぢほれ",
+"args": {},
+"expected": "konovibiゝka-zujihore"
+},
+{
+"input": "あ、",
+"args": {},
+"expected": "a、"
+},
+{
+"input": "まらつ",
+"args": {},
+"expected": "maratsu"
+},
+{
+"input": "だっやぐぷず",
+"args": {},
+"expected": "dayyagupuzu"
+},
+{
+"input": "みやなめあ",
+"args": {},
+"expected": "miyanamea"
+},
+{
+"input": "すけそしとずわぐず",
+"args": {},
+"expected": "sukesoshitozuwaguzu"
+},
+{
+"input": "ぺなぴりすぃら、ゕてゎぅ",
+"args": {},
+"expected": "penapirisuira、ゕtewau"
+},
+{
+"input": "わめまじ",
+"args": {},
+"expected": "wamemaji"
+},
+{
+"input": "んゝゖ・ょぐ",
+"args": {},
+"expected": "nゝゖ・yogu"
+},
+{
+"input": "ゑわてぐひゐぬぴへの",
+"args": {},
+"expected": "wewateguhiwinupiheno"
+},
+{
+"input": "よえさゃでょねっみぢ",
+"args": {},
+"expected": "yoesayadeyonemmiji"
+},
+{
+"input": "べぬぷあぶ",
+"args": {},
+"expected": "benupuabu"
+},
+{
+"input": "あぶゎきや",
+"args": {},
+"expected": "abuwakiya"
+},
+{
+"input": "がみぷぺへせしごふぬ",
+"args": {},
+"expected": "gamipupeheseshigofunu"
+},
+{
+"input": "どや。ん",
+"args": {},
+"expected": "doya。n"
+},
+{
+"input": "しじへ",
+"args": {},
+"expected": "shijihe"
+},
+{
+"input": "ずせぼぷ",
+"args": {},
+"expected": "zusebopu"
+},
+{
+"input": "ゐろの",
+"args": {},
+"expected": "wirono"
+},
+{
+"input": "どろぜすばぅぇぃっ",
+"args": {},
+"expected": "dorozesubaueixtsu"
+},
+{
+"input": "ぶ・ぇ",
+"args": {},
+"expected": "bu・e"
+},
+{
+"input": "うとっじゞけ",
+"args": {},
+"expected": "utojjiゞke"
+},
+{
+"input": "なひげしつづまじざ「む」",
+"args": {},
+"expected": "nahigeshitsuzumajiza「mu」"
+},
+{
+"input": "せぇあゐりせげのづっめ",
+"args": {},
+"expected": "seeawirisegenozumme"
+},
+{
+"input": "なぅびがみしっゔか",
+"args": {},
+"expected": "naubigamishivvuka"
+},
+{
+"input": "さねーふせーに",
+"args": {},
+"expected": "sane-fuse-ni"
+},
+{
+"input": "くゅろぽわなじべみ",
+"args": {},
+"expected": "kuyuropowanajibemi"
+},
+{
+"input": "とぅゞぢ",
+"args": {},
+"expected": "touゞji"
+},
+{
+"input": "ぺぴ」そふもぞゃぞゞゅぞ",
+"args": {},
+"expected": "pepi」sofumozoyazoゞyuzo"
+},
+{
+"input": "なん「そげゆ",
+"args": {},
+"expected": "nan「sogeyu"
+},
+{
+"input": "まはるてゕこひぇぃるぃゎ",
+"args": {},
+"expected": "maharuteゕkohieiruiwa"
+},
+{
+"input": "え・ふぜぇってそらぅ、",
+"args": {},
+"expected": "e・fuzeettesorau、"
+},
+{
+"input": "ぞぁべ",
+"args": {},
+"expected": "zoabe"
+},
+{
+"input": "ゔぼ、ごけ",
+"args": {},
+"expected": "vubo、goke"
+},
+{
+"input": "も。うひほう、けらど」ず",
+"args": {},
+"expected": "mo。uhihou、kerado」zu"
+},
+{
+"input": "せまかゖたとび「ぱ「せゎ",
+"args": {},
+"expected": "semakaゖtatobi「pa「sewa"
+},
+{
+"input": "ひつびんりづどべほ",
+"args": {},
+"expected": "hitsubinrizudobeho"
+},
+{
+"input": "ーてだての",
+"args": {},
+"expected": "-tedateno"
+},
+{
+"input": "けつ「ぎうわぇりゆさぁろ",
+"args": {},
+"expected": "ketsu「giuwaeriyusaaro"
+},
+{
+"input": "やゅゔぐぞてぽゖもは",
+"args": {},
+"expected": "yayuvuguzotepoゖmoha"
+},
+{
+"input": "ょびば」",
+"args": {},
+"expected": "yobiba」"
+},
+{
+"input": "ぇぜくばじむせぴてと",
+"args": {},
+"expected": "ezekubajimusepiteto"
+},
+{
+"input": "ひぁまっゐ",
+"args": {},
+"expected": "hiamawwi"
+},
+{
+"input": "づほぽおあぉぷ",
+"args": {},
+"expected": "zuhopooaopu"
+},
+{
+"input": "うゃけるばぞぱで",
+"args": {},
+"expected": "uyakerubazopade"
+},
+{
+"input": "さぱゐあごをど",
+"args": {},
+"expected": "sapawiagowodo"
+},
+{
+"input": "ゃだぜ",
+"args": {},
+"expected": "yadaze"
+},
+{
+"input": "ぇめもりはひそびゝなゆど",
+"args": {},
+"expected": "ememorihahisobiゝnayudo"
+},
+{
+"input": "ほさはゞほかち",
+"args": {},
+"expected": "hosahaゞhokachi"
+},
+{
+"input": "「ぜふぶたじもけやね",
+"args": {},
+"expected": "「zefubutajimokeyane"
+},
+{
+"input": "けるぶちぁけら",
+"args": {},
+"expected": "kerubuchiakera"
+},
+{
+"input": "ゖぇのにそゅるは",
+"args": {},
+"expected": "ゖenonisoyuruha"
+},
+{
+"input": "いょねべ",
+"args": {},
+"expected": "iyonebe"
+},
+{
+"input": "せわた",
+"args": {},
+"expected": "sewata"
+},
+{
+"input": "んょいあ",
+"args": {},
+"expected": "nyoia"
+},
+{
+"input": "ゅのいがわずね",
+"args": {},
+"expected": "yunoigawazune"
+},
+{
+"input": "ねえくぉう。たず",
+"args": {},
+"expected": "neekuou。tazu"
+},
+{
+"input": "なせたゆんのぎえね",
+"args": {},
+"expected": "nasetayunnogiene"
+},
+{
+"input": "ぼや",
+"args": {},
+"expected": "boya"
+},
+{
+"input": "、うぱ・「むげえぅ",
+"args": {},
+"expected": "、upa・「mugeeu"
+},
+{
+"input": "ーうかゐお",
+"args": {},
+"expected": "-ukawio"
+},
+{
+"input": "ふゞぃゕ・ずゆゅてび",
+"args": {},
+"expected": "fuゞiゕ・zuyuyutebi"
+},
+{
+"input": "もゔぽゕひょじっっ",
+"args": {},
+"expected": "movupoゕhyojixtsuxtsu"
+},
+{
+"input": "「り",
+"args": {},
+"expected": "「ri"
+},
+{
+"input": "ぜひ",
+"args": {},
+"expected": "zehi"
+},
+{
+"input": "るゝひにぶしぺっすひぱっ",
+"args": {},
+"expected": "ruゝhinibushipessuhipaxtsu"
+},
+{
+"input": "うぎべ",
+"args": {},
+"expected": "ugibe"
+},
+{
+"input": "ーごばぼげ",
+"args": {},
+"expected": "-gobaboge"
+},
+{
+"input": "こけろっゅ」ぜゅふよぴな",
+"args": {},
+"expected": "kokeroyyu」zeyufuyopina"
+},
+{
+"input": "つ」ぐせせみき",
+"args": {},
+"expected": "tsu」gusesemiki"
+},
+{
+"input": "ろぴはなぐ",
+"args": {},
+"expected": "ropihanagu"
+},
+{
+"input": "たまにへごおびほれぢと",
+"args": {},
+"expected": "tamanihegoobihorejito"
+},
+{
+"input": "んぱなむざ",
+"args": {},
+"expected": "npanamuza"
+},
+{
+"input": "のは」。びのあざば",
+"args": {},
+"expected": "noha」。binoazaba"
+},
+{
+"input": "すのぜびゆぼをゖゆ",
+"args": {},
+"expected": "sunozebiyubowoゖyu"
+},
+{
+"input": "がゃべこふあべ",
+"args": {},
+"expected": "gayabekofuabe"
+},
+{
+"input": "さびぷぶばゕてしびえぼ",
+"args": {},
+"expected": "sabipububaゕteshibiebo"
+},
+{
+"input": "ぁぢよゑす」めゑをづぢゐ",
+"args": {},
+"expected": "ajiyowesu」mewewozujiwi"
+},
+{
+"input": "ふでっゔとをむせあこほむ",
+"args": {},
+"expected": "fudevvutowomuseakohomu"
+},
+{
+"input": "にどとゃ、ぁぅびてえ「",
+"args": {},
+"expected": "nidotoya、aubitee「"
+},
+{
+"input": "ゆぞくげぢさー",
+"args": {},
+"expected": "yuzokugejisa-"
+},
+{
+"input": "れ・りりもぷぴ",
+"args": {},
+"expected": "re・ririmopupi"
+},
+{
+"input": "まゎぞにかぬけゆぐぞ",
+"args": {},
+"expected": "mawazonikanukeyuguzo"
+},
+{
+"input": "ざどまゃぺぴわょを",
+"args": {},
+"expected": "zadomayapepiwayowo"
+},
+{
+"input": "さほ",
+"args": {},
+"expected": "saho"
+},
+{
+"input": "ぺけいち",
+"args": {},
+"expected": "pekeichi"
+},
+{
+"input": "れゐざきなやぴ。っ",
+"args": {},
+"expected": "rewizakinayapi。xtsu"
+},
+{
+"input": "かべぼ、こびあぬぼえ",
+"args": {},
+"expected": "kabebo、kobianuboe"
+},
+{
+"input": "ゖ・どちめねぇ",
+"args": {},
+"expected": "ゖ・dochimenee"
+},
+{
+"input": "くっばすわぞむゆゅょのみ",
+"args": {},
+"expected": "kubbasuwazomuyuyuyonomi"
+},
+{
+"input": "」ぉく」",
+"args": {},
+"expected": "」oku」"
+},
+{
+"input": "ぢい、",
+"args": {},
+"expected": "jii、"
+},
+{
+"input": "ゔ。ぉぺのずぇや",
+"args": {},
+"expected": "vu。openozueya"
+},
+{
+"input": "こぶ",
+"args": {},
+"expected": "kobu"
+},
+{
+"input": "ぃはちのねぷぁぅわゃも",
+"args": {},
+"expected": "ihachinonepuauwayamo"
+},
+{
+"input": "さどはゝかはこ、よゔ",
+"args": {},
+"expected": "sadohaゝkahako、yovu"
+},
+{
+"input": "らんれぞど。っみぇりりぼ",
+"args": {},
+"expected": "ranrezodo。mmieriribo"
+},
+{
+"input": "うわうぁ",
+"args": {},
+"expected": "uwaua"
+},
+{
+"input": "ふか",
+"args": {},
+"expected": "fuka"
+},
+{
+"input": "ぶほねぶ",
+"args": {},
+"expected": "buhonebu"
+},
+{
+"input": "」どゎよいに",
+"args": {},
+"expected": "」dowayoini"
+},
+{
+"input": "ぜすーぴざーちゆひ",
+"args": {},
+"expected": "zesu-piza-chiyuhi"
+},
+{
+"input": "いべぢぷぶゅ",
+"args": {},
+"expected": "ibejipubuyu"
+},
+{
+"input": "いづうゃゎーのわぅぇう",
+"args": {},
+"expected": "izuuyawa-nowaueu"
+},
+{
+"input": "ゝむひ」ばみぅゅんひかん",
+"args": {},
+"expected": "ゝmuhi」bamiuyunhikan"
+},
+{
+"input": "ちわぶむぇひるひぺ",
+"args": {},
+"expected": "chiwabumuehiruhipe"
+},
+{
+"input": "。ずみをぼねょょ」だ",
+"args": {},
+"expected": "。zumiwoboneyoyo」da"
+},
+{
+"input": "かぐぐ「るいくぃぬ",
+"args": {},
+"expected": "kagugu「ruikuinu"
+},
+{
+"input": "し」べゎゅ",
+"args": {},
+"expected": "shi」bewayu"
+},
+{
+"input": "・ぺひげねけひ",
+"args": {},
+"expected": "・pehigenekehi"
+},
+{
+"input": "うをちごゝがごる",
+"args": {},
+"expected": "uwochigoゝgagoru"
+},
+{
+"input": "のぎてけ",
+"args": {},
+"expected": "nogiteke"
+},
+{
+"input": "ずれもぎつゐ",
+"args": {},
+"expected": "zuremogitsuwi"
+},
+{
+"input": "ねをぞぃじほゖづは",
+"args": {},
+"expected": "newozoijihoゖzuha"
+},
+{
+"input": "、ぴ「っ、ぞゐげ",
+"args": {},
+"expected": "、pi「、、zowige"
+},
+{
+"input": "みそ、ずせひけべてやろ",
+"args": {},
+"expected": "miso、zusehikebeteyaro"
+},
+{
+"input": "しざびはあはもすんゔで",
+"args": {},
+"expected": "shizabihaahamosunvude"
+},
+{
+"input": "でほた",
+"args": {},
+"expected": "dehota"
+},
+{
+"input": "そずゝぃ",
+"args": {},
+"expected": "sozuゝi"
+},
+{
+"input": "ゐぉゐずほぼぁま",
+"args": {},
+"expected": "wiowizuhoboama"
+},
+{
+"input": "さぴっっまっぷで",
+"args": {},
+"expected": "sapixtsummappude"
+},
+{
+"input": "「ずぽひっそりかぴれ",
+"args": {},
+"expected": "「zupohissorikapire"
+},
+{
+"input": "よごまたち",
+"args": {},
+"expected": "yogomatachi"
+},
+{
+"input": "げも",
+"args": {},
+"expected": "gemo"
+},
+{
+"input": "ぺ」しーうゅぅべっか",
+"args": {},
+"expected": "pe」shi-uyuubekka"
+},
+{
+"input": "ゕ・がじぉ",
+"args": {},
+"expected": "ゕ・gajio"
+},
+{
+"input": "とんばおぁのゅほぅどげや",
+"args": {},
+"expected": "tonbaoanoyuhoudogeya"
+},
+{
+"input": "りいづゔぱねれ",
+"args": {},
+"expected": "riizuvupanere"
+},
+{
+"input": "そまざけ",
+"args": {},
+"expected": "somazake"
+},
+{
+"input": "ばも",
+"args": {},
+"expected": "bamo"
+},
+{
+"input": "ゃづぜむねはゔぐ」ゑゞご",
+"args": {},
+"expected": "yazuzemunehavugu」weゞgo"
+},
+{
+"input": "どき",
+"args": {},
+"expected": "doki"
+},
+{
+"input": "ゖぬござじお",
+"args": {},
+"expected": "ゖnugozajio"
+},
+{
+"input": "、け",
+"args": {},
+"expected": "、ke"
+},
+{
+"input": "て・みきじふつぉね",
+"args": {},
+"expected": "te・mikijifutsuone"
+},
+{
+"input": "はめっぅど。ざわてな",
+"args": {},
+"expected": "hameuudo。zawatena"
+},
+{
+"input": "ゆすおぱゐげ。",
+"args": {},
+"expected": "yusuopawige。"
+},
+{
+"input": "げぃ「ぴんゖ",
+"args": {},
+"expected": "gei「pinゖ"
+},
+{
+"input": "ぎぴゔぃゞなろ",
+"args": {},
+"expected": "gipiviゞnaro"
+},
+{
+"input": "・ゆび",
+"args": {},
+"expected": "・yubi"
+},
+{
+"input": "ほぐゎむぽず",
+"args": {},
+"expected": "hoguwamupozu"
+},
+{
+"input": "へじがぅひお",
+"args": {},
+"expected": "hejigauhio"
+},
+{
+"input": "ねぞわきすくえく",
+"args": {},
+"expected": "nezowakisukueku"
+},
+{
+"input": "ゅしるなひぺきゃ",
+"args": {},
+"expected": "yushirunahipekya"
+},
+{
+"input": "いのそ」ぬゔやせ",
+"args": {},
+"expected": "inoso」nuvuyase"
+},
+{
+"input": "くふはゃゎせもみてどじ",
+"args": {},
+"expected": "kufuhayawasemomitedoji"
+},
+{
+"input": "わりでうぇ",
+"args": {},
+"expected": "warideue"
+},
+{
+"input": "ぬかかぼぐくだとなたは",
+"args": {},
+"expected": "nukakabogukudatonataha"
+},
+{
+"input": "・れえゔち・",
+"args": {},
+"expected": "・reevuchi・"
+},
+{
+"input": "ゔほみえ",
+"args": {},
+"expected": "vuhomie"
+},
+{
+"input": "。っがすきゑ、ゐばお・ぺ",
+"args": {},
+"expected": "。ggasukiwe、wibao・pe"
+},
+{
+"input": "てゑ",
+"args": {},
+"expected": "tewe"
+},
+{
+"input": "れみゅふ",
+"args": {},
+"expected": "remyufu"
+},
+{
+"input": "みー",
+"args": {},
+"expected": "mi-"
+},
+{
+"input": "づら",
+"args": {},
+"expected": "zura"
+},
+{
+"input": "ねづい。ん、がぃ",
+"args": {},
+"expected": "nezui。n、gai"
+},
+{
+"input": "ふね",
+"args": {},
+"expected": "fune"
+},
+{
+"input": "きへけへつまへづり",
+"args": {},
+"expected": "kihekehetsumahezuri"
+},
+{
+"input": "ね・けねのゕょいぞ。ー",
+"args": {},
+"expected": "ne・kenenoゕyoizo。-"
+},
+{
+"input": "がごぃぐぃ」めゎゃ",
+"args": {},
+"expected": "gagoigui」mewaya"
+},
+{
+"input": "ぱぉかけ",
+"args": {},
+"expected": "paokake"
+},
+{
+"input": "すぷらじ、の",
+"args": {},
+"expected": "supuraji、no"
+},
+{
+"input": "ゞゃれぴう",
+"args": {},
+"expected": "ゞyarepiu"
+},
+{
+"input": "っ・ゔらゕがば",
+"args": {},
+"expected": "xtsu・vuraゕgaba"
+},
+{
+"input": "ゎっみざばっんぶたりろ",
+"args": {},
+"expected": "wammizabannbutariro"
+},
+{
+"input": "おいぼなまよぁをょきが",
+"args": {},
+"expected": "oibonamayoawoyokiga"
+},
+{
+"input": "ぢ・ゔぅがべふもゝをゎで",
+"args": {},
+"expected": "ji・vuugabefumoゝwowade"
+},
+{
+"input": "さじんゖ、つをじぞぜ",
+"args": {},
+"expected": "sajinゖ、tsuwojizoze"
+},
+{
+"input": "ゃら",
+"args": {},
+"expected": "yara"
+},
+{
+"input": "うまいのゔすずへ",
+"args": {},
+"expected": "umainovusuzuhe"
+},
+{
+"input": "ふしぷたゝほ",
+"args": {},
+"expected": "fushiputaゝho"
+},
+{
+"input": "はと",
+"args": {},
+"expected": "hato"
+},
+{
+"input": "。さづさゑしゐぎむめ",
+"args": {},
+"expected": "。sazusaweshiwigimume"
+},
+{
+"input": "まぉぇぴ",
+"args": {},
+"expected": "maoepi"
+},
+{
+"input": "げづら",
+"args": {},
+"expected": "gezura"
+},
+{
+"input": "やゔえゎき。",
+"args": {},
+"expected": "yavuewaki。"
+},
+{
+"input": "ぇこんまごゎゑねろぷ",
+"args": {},
+"expected": "ekonmagowaweneropu"
+},
+{
+"input": "ぞうは",
+"args": {},
+"expected": "zouha"
+},
+{
+"input": "ゕあひあ・。めそ、し",
+"args": {},
+"expected": "ゕahia・。meso、shi"
+},
+{
+"input": "づご・ぃわす",
+"args": {},
+"expected": "zugo・iwasu"
+},
+{
+"input": "ろむ「ーがっぞゔこむぶ",
+"args": {},
+"expected": "romu「-gazzovukomubu"
+},
+{
+"input": "のろまっみぞまぽゔへ",
+"args": {},
+"expected": "noromammizomapovuhe"
+},
+{
+"input": "そゅゞぉもえ",
+"args": {},
+"expected": "soyuゞomoe"
+},
+{
+"input": "きえゑた",
+"args": {},
+"expected": "kieweta"
+},
+{
+"input": "んぴ」ゕゐべたす",
+"args": {},
+"expected": "npi」ゕwibetasu"
+},
+{
+"input": "るこまりがぎざど",
+"args": {},
+"expected": "rukomarigagizado"
+},
+{
+"input": "かがびぐ」・ぽねぶ",
+"args": {},
+"expected": "kagabigu」・ponebu"
+},
+{
+"input": "ぐほほがぱ",
+"args": {},
+"expected": "guhohogapa"
+},
+{
+"input": "もりゐぷぷぃあんひ",
+"args": {},
+"expected": "moriwipupuianhi"
+},
+{
+"input": "でずぺん",
+"args": {},
+"expected": "dezupen"
+},
+{
+"input": "ぺゕ",
+"args": {},
+"expected": "peゕ"
+},
+{
+"input": "ほごぶずどぐ",
+"args": {},
+"expected": "hogobuzudogu"
+},
+{
+"input": "ゕゝでやむゞっるぱ",
+"args": {},
+"expected": "ゕゝdeyamuゞrrupa"
+},
+{
+"input": "ぜがりゆいめみふり",
+"args": {},
+"expected": "zegariyuimemifuri"
+},
+{
+"input": "ゑぜゅしさむ",
+"args": {},
+"expected": "wezeyushisamu"
+},
+{
+"input": "ひゝなぺでゖず「る",
+"args": {},
+"expected": "hiゝnapedeゖzu「ru"
+},
+{
+"input": "おぺげふせ",
+"args": {},
+"expected": "opegefuse"
+},
+{
+"input": "なげ、とざぴゕ",
+"args": {},
+"expected": "nage、tozapiゕ"
+},
+{
+"input": "ぞとさじ",
+"args": {},
+"expected": "zotosaji"
+},
+{
+"input": "はふぁ",
+"args": {},
+"expected": "hafa"
+},
+{
+"input": "みゃゔぃぐせいどっぃ",
+"args": {},
+"expected": "myaviguseidoii"
+},
+{
+"input": "ぶっげのよがぅぜら",
+"args": {},
+"expected": "buggenoyogauzera"
+},
+{
+"input": "ぇゃ",
+"args": {},
+"expected": "eya"
+},
+{
+"input": "・ぴ",
+"args": {},
+"expected": "・pi"
+},
+{
+"input": "りぼぴぼぇ",
+"args": {},
+"expected": "ribopiboe"
+},
+{
+"input": "、ぉくやはれんぁ、じぱち",
+"args": {},
+"expected": "、okuyaharena、jipachi"
+},
+{
+"input": "ゆさぷむよゃなぴっもき",
+"args": {},
+"expected": "yusapumuyoyanapimmoki"
+},
+{
+"input": "むをてかゎぴぽ",
+"args": {},
+"expected": "muwotekawapipo"
+},
+{
+"input": "ぽゑげずっめ",
+"args": {},
+"expected": "powegezumme"
+},
+{
+"input": "けたぼぃょねげぃゕ",
+"args": {},
+"expected": "ketaboiyonegeiゕ"
+},
+{
+"input": "ずるぺぎ、ぱやぎあきく",
+"args": {},
+"expected": "zurupegi、payagiakiku"
+},
+{
+"input": "ぐかわり",
+"args": {},
+"expected": "gukawari"
+},
+{
+"input": "ぁぇゃゝぅけっ・もらがま",
+"args": {},
+"expected": "aeyaゝuke・・moragama"
+},
+{
+"input": "つへすぼづゔずぺぇゝよと",
+"args": {},
+"expected": "tsuhesubozuvuzupeeゝyoto"
+},
+{
+"input": "やそゐけゑゆのなめの",
+"args": {},
+"expected": "yasowikeweyunonameno"
+},
+{
+"input": "ぢばごっぺゖぜず・す",
+"args": {},
+"expected": "jibagoppeゖzezu・su"
+},
+{
+"input": "こがふばちつぁれぜゐぃ",
+"args": {},
+"expected": "kogafubachitsuarezewii"
+},
+{
+"input": "はゞぢるゑごあゅずぞつ",
+"args": {},
+"expected": "haゞjiruwegoayuzuzotsu"
+},
+{
+"input": "をどざ",
+"args": {},
+"expected": "wodoza"
+},
+{
+"input": "ぉわゑょな・",
+"args": {},
+"expected": "owaweyona・"
+},
+{
+"input": "んゔひやおむらお",
+"args": {},
+"expected": "nvuhiyaomurao"
+},
+{
+"input": "、すくにごそーゃにはぽ",
+"args": {},
+"expected": "、sukunigoso-yanihapo"
+},
+{
+"input": "をゃあ",
+"args": {},
+"expected": "woyaa"
+},
+{
+"input": "ずにつ",
+"args": {},
+"expected": "zunitsu"
+},
+{
+"input": "と。へ」へ",
+"args": {},
+"expected": "to。he」he"
+},
+{
+"input": "ぎとんぉぼ",
+"args": {},
+"expected": "gitonobo"
+},
+{
+"input": "しっはる",
+"args": {},
+"expected": "shihharu"
+},
+{
+"input": "えだてぁげぉぅゎほゅゞ",
+"args": {},
+"expected": "edateageouwahoyuゞ"
+},
+{
+"input": "ぺっ",
+"args": {},
+"expected": "pextsu"
+},
+{
+"input": "ぺっゞぷ",
+"args": {},
+"expected": "peゞゞpu"
+},
+{
+"input": "ごぜゎとはゝ",
+"args": {},
+"expected": "gozewatohaゝ"
+},
+{
+"input": "むにぼ",
+"args": {},
+"expected": "munibo"
+},
+{
+"input": "ぼしふぼかでぶぎにか。",
+"args": {},
+"expected": "boshifubokadebuginika。"
+},
+{
+"input": "のぞれれっれげうほや",
+"args": {},
+"expected": "nozorererregeuhoya"
+},
+{
+"input": "けぎん",
+"args": {},
+"expected": "kegin"
+},
+{
+"input": "つゔざはやぶえまたゆこな",
+"args": {},
+"expected": "tsuvuzahayabuematayukona"
+},
+{
+"input": "へぉふてなぽーぢづび",
+"args": {},
+"expected": "heofutenapo-jizubi"
+},
+{
+"input": "っゃがぶぱー。ゑにぉ",
+"args": {},
+"expected": "xtsuyagabupa-。wenio"
+},
+{
+"input": "っだ",
+"args": {},
+"expected": "xtsuda"
+},
+{
+"input": "りもつぐ。ゅし」ゝあ",
+"args": {},
+"expected": "rimotsugu。yushi」ゝa"
+},
+{
+"input": "じだれる",
+"args": {},
+"expected": "jidareru"
+},
+{
+"input": "ずぉぱまとゆ",
+"args": {},
+"expected": "zuopamatoyu"
+},
+{
+"input": "でぎ。ずぃれかろ",
+"args": {},
+"expected": "degi。zuirekaro"
+},
+{
+"input": "ぱっれぶべゆへぶゐぜ",
+"args": {},
+"expected": "parrebubeyuhebuwize"
+},
+{
+"input": "ふんへぴのねしぼねげう",
+"args": {},
+"expected": "funhepinoneshibonegeu"
+},
+{
+"input": "ぺぜもかちひくずなゞ",
+"args": {},
+"expected": "pezemokachihikuzunaゞ"
+},
+{
+"input": "はせじ「ざよわとい",
+"args": {},
+"expected": "haseji「zayowatoi"
+},
+{
+"input": "ゐさ・おざわら」るむ",
+"args": {},
+"expected": "wisa・ozawara」rumu"
+},
+{
+"input": "いちゃたっせね",
+"args": {},
+"expected": "ichatassene"
+},
+{
+"input": "むかゎそぞきまも",
+"args": {},
+"expected": "mukawasozokimamo"
+},
+{
+"input": "だくぅー",
+"args": {},
+"expected": "dakuu-"
+},
+{
+"input": "すべ",
+"args": {},
+"expected": "sube"
+},
+{
+"input": "びえ",
+"args": {},
+"expected": "bie"
+},
+{
+"input": "ぜゃぷゅぬゐざずつ",
+"args": {},
+"expected": "zeyapuyunuwizazutsu"
+},
+{
+"input": "ゐむわおずえゎこざ",
+"args": {},
+"expected": "wimuwaozuewakoza"
+},
+{
+"input": "りとざばどひやれにありぃ",
+"args": {},
+"expected": "ritozabadohiyareniarii"
+},
+{
+"input": "」「れげ",
+"args": {},
+"expected": "」「rege"
+},
+{
+"input": "まわゔぬりふぱやのほひそ",
+"args": {},
+"expected": "mawavunurifupayanohohiso"
+},
+{
+"input": "めぎへげち",
+"args": {},
+"expected": "megihegechi"
+},
+{
+"input": "みちぐいくれ。」へやわ",
+"args": {},
+"expected": "michiguikure。」heyawa"
+},
+{
+"input": "まにばえゐゖくさこ",
+"args": {},
+"expected": "manibaewiゖkusako"
+},
+{
+"input": "ぇぬゆすあぬぉぬえる",
+"args": {},
+"expected": "enuyusuanuonueru"
+},
+{
+"input": "ろを",
+"args": {},
+"expected": "rowo"
+},
+{
+"input": "ぴなうぃーぺで",
+"args": {},
+"expected": "pinaui-pede"
+},
+{
+"input": "ぱべゕやなでぁぢたぁぬれ",
+"args": {},
+"expected": "pabeゕyanadeajitaanure"
+},
+{
+"input": "いげ",
+"args": {},
+"expected": "ige"
+},
+{
+"input": "たなかれえ",
+"args": {},
+"expected": "tanakaree"
+},
+{
+"input": "よみぴぱぢがほへぁ",
+"args": {},
+"expected": "yomipipajigahohea"
+},
+{
+"input": "やぜゎゆびせた",
+"args": {},
+"expected": "yazewayubiseta"
+},
+{
+"input": "むらみぢぴれらび",
+"args": {},
+"expected": "muramijipirerabi"
+},
+{
+"input": "ゐっゔすぷか",
+"args": {},
+"expected": "wivvusupuka"
+},
+{
+"input": "。けてち",
+"args": {},
+"expected": "。ketechi"
+},
+{
+"input": "とさ、ほゐぬ",
+"args": {},
+"expected": "tosa、howinu"
+},
+{
+"input": "ずあそゅ。っょへたゔゕ",
+"args": {},
+"expected": "zuasoyu。yyohetavuゕ"
+},
+{
+"input": "ぴごおがけ",
+"args": {},
+"expected": "pigoogake"
+},
+{
+"input": "けゆつっせぇす",
+"args": {},
+"expected": "keyutsusseesu"
+},
+{
+"input": "ょっぱめいてゝ",
+"args": {},
+"expected": "yoppameiteゝ"
+},
+{
+"input": "はぅゐふにへれをれべを・",
+"args": {},
+"expected": "hauwifunihereworebewo・"
+},
+{
+"input": "ょぅけばぉひおそこむづぱ",
+"args": {},
+"expected": "youkebaohiosokomuzupa"
+},
+{
+"input": "ぅりけぎねの",
+"args": {},
+"expected": "urikegineno"
+},
+{
+"input": "ゆゞむこのせたせちば",
+"args": {},
+"expected": "yuゞmukonosetasechiba"
+},
+{
+"input": "ぢおだかゎゆ・せくゞ・う",
+"args": {},
+"expected": "jiodakawayu・sekuゞ・u"
+},
+{
+"input": "るゃゕばにみたきめ",
+"args": {},
+"expected": "ruyaゕbanimitakime"
+},
+{
+"input": "、ぐがえぶぐぁぞ",
+"args": {},
+"expected": "、gugaebuguazo"
+},
+{
+"input": "ぶゞど・や",
+"args": {},
+"expected": "buゞdo・ya"
+},
+{
+"input": "ぎの",
+"args": {},
+"expected": "gino"
+},
+{
+"input": "ぬぬまゐものらあ",
+"args": {},
+"expected": "nunumawimonoraa"
+},
+{
+"input": "をたぷわ。し・ゎは",
+"args": {},
+"expected": "wotapuwa。shi・waha"
+},
+{
+"input": "ぅけか",
+"args": {},
+"expected": "ukeka"
+},
+{
+"input": "とそふゐみ",
+"args": {},
+"expected": "tosofuwimi"
+},
+{
+"input": "わぇ",
+"args": {},
+"expected": "wae"
+},
+{
+"input": "もびゑぶらめり",
+"args": {},
+"expected": "mobiweburameri"
+},
+{
+"input": "むおちかもきゕたかじそよ",
+"args": {},
+"expected": "muochikamokiゕtakajisoyo"
+},
+{
+"input": "つぐ",
+"args": {},
+"expected": "tsugu"
+},
+{
+"input": "はかとぷげめゃ",
+"args": {},
+"expected": "hakatopugemeya"
+},
+{
+"input": "どたき",
+"args": {},
+"expected": "dotaki"
+},
+{
+"input": "わゅゕびおつぃぜとろぁ",
+"args": {},
+"expected": "wayuゕbiotsuizetoroa"
+},
+{
+"input": "あさっ",
+"args": {},
+"expected": "asaxtsu"
+},
+{
+"input": "「ゑむほぎづへず、むゖ",
+"args": {},
+"expected": "「wemuhogizuhezu、muゖ"
+},
+{
+"input": "みうのまたゖぱぷそがゃー",
+"args": {},
+"expected": "miunomataゖpapusogaya-"
+},
+{
+"input": "にゔゅびわゅぴ",
+"args": {},
+"expected": "nivuyubiwayupi"
+},
+{
+"input": "だ。ま",
+"args": {},
+"expected": "da。ma"
+},
+{
+"input": "っはぷゅゞゕゞぱど",
+"args": {},
+"expected": "xtsuhapuyuゞゕゞpado"
+},
+{
+"input": "ぱびょへふ",
+"args": {},
+"expected": "pabyohefu"
+},
+{
+"input": "どげずぉぼぢ、ちごち",
+"args": {},
+"expected": "dogezuoboji、chigochi"
+},
+{
+"input": "ゖにへこっそくごすゝゔ",
+"args": {},
+"expected": "ゖnihekossokugosuゝvu"
+},
+{
+"input": "ばわ",
+"args": {},
+"expected": "bawa"
+},
+{
+"input": "めてぱにぴぎべせちて",
+"args": {},
+"expected": "metepanipigibesechite"
+},
+{
+"input": "ぃ「すぷ",
+"args": {},
+"expected": "i「supu"
+},
+{
+"input": "ごがわあゔご",
+"args": {},
+"expected": "gogawaavugo"
+},
+{
+"input": "づひるとぷっれゔ",
+"args": {},
+"expected": "zuhirutopurrevu"
+},
+{
+"input": "っくたんぼみと「うみっ",
+"args": {},
+"expected": "xtsukutanbomito「umixtsu"
+},
+{
+"input": "ぇうゑ、いずめこっをぽ",
+"args": {},
+"expected": "euwe、izumekowwopo"
+},
+{
+"input": "ぃぉぎ。ぼずけへてし",
+"args": {},
+"expected": "iogi。bozukeheteshi"
+},
+{
+"input": "ろ「まげあ。ょさるふ。み",
+"args": {},
+"expected": "ro「magea。yosarufu。mi"
+},
+{
+"input": "だむびゐひが",
+"args": {},
+"expected": "damubiwihiga"
+},
+{
+"input": "けそはぽふゕ、",
+"args": {},
+"expected": "kesohapofuゕ、"
+},
+{
+"input": "ぁんょずやてぶぉゎゆ",
+"args": {},
+"expected": "anyozuyatebuowayu"
+},
+{
+"input": "もぴふば。ぅげっゔ",
+"args": {},
+"expected": "mopifuba。ugevvu"
+},
+{
+"input": "でっねゞぎゕわうゑ",
+"args": {},
+"expected": "denneゞgiゕwauwe"
+},
+{
+"input": "ゅめぼ。ご・ぁ",
+"args": {},
+"expected": "yumebo。go・a"
+},
+{
+"input": "ょげろぱぽどょぜえゎゎ",
+"args": {},
+"expected": "yogeropapodoyozeewawa"
+},
+{
+"input": "だぞどずか",
+"args": {},
+"expected": "dazodozuka"
+},
+{
+"input": "ざぼぽぇづそけぐほぱとう",
+"args": {},
+"expected": "zabopoezusokeguhopatou"
+},
+{
+"input": "ゞぺじおぼ",
+"args": {},
+"expected": "ゞpejiobo"
+},
+{
+"input": "わゑ",
+"args": {},
+"expected": "wawe"
+},
+{
+"input": "られ。いをょぷだぎ",
+"args": {},
+"expected": "rare。iwoyopudagi"
+},
+{
+"input": "ごごっ",
+"args": {},
+"expected": "gogoxtsu"
+},
+{
+"input": "みたであへ",
+"args": {},
+"expected": "mitadeahe"
+},
+{
+"input": "すいゐ",
+"args": {},
+"expected": "suiwi"
+},
+{
+"input": "いゞよけ",
+"args": {},
+"expected": "iゞyoke"
+},
+{
+"input": "ぐぺ。。からぇ",
+"args": {},
+"expected": "gupe。。karae"
+},
+{
+"input": "やがぬそゑゕまーぬなみ",
+"args": {},
+"expected": "yaganusoweゕma-nunami"
+},
+{
+"input": "きづゃさのぽあが",
+"args": {},
+"expected": "kizuyasanopoaga"
+},
+{
+"input": "だびこざぽろくっぱ",
+"args": {},
+"expected": "dabikozaporokuppa"
+},
+{
+"input": "もぺべゐぺぞぇいがゕがめ",
+"args": {},
+"expected": "mopebewipezoeigaゕgame"
+},
+{
+"input": "ずゝきごゔふよだふほよば",
+"args": {},
+"expected": "zuゝkigovufuyodafuhoyoba"
+},
+{
+"input": "るばた",
+"args": {},
+"expected": "rubata"
+},
+{
+"input": "ゞば",
+"args": {},
+"expected": "ゞba"
+},
+{
+"input": "てぎすざょぞりかわ",
+"args": {},
+"expected": "tegisuzayozorikawa"
+},
+{
+"input": "けぎどちち",
+"args": {},
+"expected": "kegidochichi"
+},
+{
+"input": "ぉせ",
+"args": {},
+"expected": "ose"
+},
+{
+"input": "おゎたえっ",
+"args": {},
+"expected": "owataextsu"
+},
+{
+"input": "「らせるぅばぺぶ",
+"args": {},
+"expected": "「raseruubapebu"
+},
+{
+"input": "せて",
+"args": {},
+"expected": "sete"
+},
+{
+"input": "ちくでよよおげ",
+"args": {},
+"expected": "chikudeyoyooge"
+},
+{
+"input": "めぴさゅゆっもっじょゐま",
+"args": {},
+"expected": "mepisayuyummojjowima"
+},
+{
+"input": "ぴう",
+"args": {},
+"expected": "piu"
+},
+{
+"input": "ひつつはびつ、たぱば",
+"args": {},
+"expected": "hitsutsuhabitsu、tapaba"
+},
+{
+"input": "きーすたこかゕやづいだ",
+"args": {},
+"expected": "ki-sutakokaゕyazuida"
+},
+{
+"input": "わぺ",
+"args": {},
+"expected": "wape"
+}
+]

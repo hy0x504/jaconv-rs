@@ -1,0 +1,24 @@
+[package]
+name = "jaconv-rs"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Rust port of jaconv: Japanese kana / width converter (hiragana, katakana, hankaku, zenkaku, romaji)"
+license = "MIT"
+readme = "README.md"
+keywords = ["japanese", "kana", "hiragana", "katakana", "zenkaku"]
+categories = ["text-processing", "internationalization"]
+repository = "https://github.com/hy0x504/jaconv-rs"
+
+# Whitelist what ships to crates.io (fixtures, tools, CLAUDE.md etc. stay out).
+include = ["src/**/*.rs", "Cargo.toml", "README.md", "LICENSE"]
+
+[lib]
+name = "jaconv"
+
+[dependencies]
+unicode-normalization = "0.1.26"
+
+[dev-dependencies]
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"

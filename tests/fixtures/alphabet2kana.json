@@ -1,0 +1,3772 @@
+[
+{
+"input": "mamisan",
+"args": {},
+"expected": "まみさん"
+},
+{
+"input": "doggu doguu",
+"args": {},
+"expected": "どっぐ どぐう"
+},
+{
+"input": "botchi",
+"args": {},
+"expected": "ぼっち"
+},
+{
+"input": "fainarufantaji-",
+"args": {},
+"expected": "ふぁいなるふぁんたじー"
+},
+{
+"input": "itoh",
+"args": {},
+"expected": "いとう"
+},
+{
+"input": "ohtaku",
+"args": {},
+"expected": "おおたく"
+},
+{
+"input": "namba",
+"args": {},
+"expected": "なんば"
+},
+{
+"input": "siba",
+"args": {},
+"expected": "しば"
+},
+{
+"input": "shiba",
+"args": {},
+"expected": "しば"
+},
+{
+"input": "hannei",
+"args": {},
+"expected": "はんえい"
+},
+{
+"input": "Itoh",
+"args": {},
+"expected": "いとう"
+},
+{
+"input": "KONNICHIWA",
+"args": {},
+"expected": "こんいちわ"
+},
+{
+"input": "bthioh",
+"args": {},
+"expected": "ってぃおう"
+},
+{
+"input": "shiv",
+"args": {},
+"expected": "しっ"
+},
+{
+"input": "dhifayktch",
+"args": {},
+"expected": "でぃふぁっっっっう"
+},
+{
+"input": "gxtsuxtsuj",
+"args": {},
+"expected": "っっっっ"
+},
+{
+"input": "vaxtsultudhithif",
+"args": {},
+"expected": "ゔぁっっでぃてぃっ"
+},
+{
+"input": "onnfchi",
+"args": {},
+"expected": "おんっち"
+},
+{
+"input": "tdnnxgawo",
+"args": {},
+"expected": "っっんっがを"
+},
+{
+"input": "s",
+"args": {},
+"expected": "っ"
+},
+{
+"input": "tsuchiryfa",
+"args": {},
+"expected": "つちっっふぁ"
+},
+{
+"input": "'e",
+"args": {},
+"expected": "'え"
+},
+{
+"input": "ltui",
+"args": {},
+"expected": "っい"
+},
+{
+"input": "kw",
+"args": {},
+"expected": "っっ"
+},
+{
+"input": "a",
+"args": {},
+"expected": "あ"
+},
+{
+"input": "nntchnn",
+"args": {},
+"expected": "んっっっん"
+},
+{
+"input": "tchdsko",
+"args": {},
+"expected": "っっっっっこ"
+},
+{
+"input": "dhika",
+"args": {},
+"expected": "でぃか"
+},
+{
+"input": "vwi",
+"args": {},
+"expected": "っうぃ"
+},
+{
+"input": "shi",
+"args": {},
+"expected": "し"
+},
+{
+"input": "cvh",
+"args": {},
+"expected": "っっう"
+},
+{
+"input": "shipohgvafafa",
+"args": {},
+"expected": "しぽっっゔぁふぁふぁ"
+},
+{
+"input": "jfartsu",
+"args": {},
+"expected": "っふぁっつ"
+},
+{
+"input": "on",
+"args": {},
+"expected": "おん"
+},
+{
+"input": "bvg",
+"args": {},
+"expected": "っっっ"
+},
+{
+"input": "xtch",
+"args": {},
+"expected": "っっっう"
+},
+{
+"input": "va'n-n' tm",
+"args": {},
+"expected": "ゔぁ'んーん っん"
+},
+{
+"input": "gtchltudmthi",
+"args": {},
+"expected": "っっっっっっんてぃ"
+},
+{
+"input": "ptsdhipdu",
+"args": {},
+"expected": "っっっでぃっづ"
+},
+{
+"input": "thishim",
+"args": {},
+"expected": "てぃしん"
+},
+{
+"input": "nxtohfwitcho",
+"args": {},
+"expected": "んっとっっうぃっちょ"
+},
+{
+"input": "uz",
+"args": {},
+"expected": "うっ"
+},
+{
+"input": "smfodhinnatsu",
+"args": {},
+"expected": "っんふぉでぃんあつ"
+},
+{
+"input": "ltu",
+"args": {},
+"expected": "っ"
+},
+{
+"input": "ux",
+"args": {},
+"expected": "うっ"
+},
+{
+"input": "ltuvakkxtsuie",
+"args": {},
+"expected": "っゔぁっっっいえ"
+},
+{
+"input": "vakatxshi",
+"args": {},
+"expected": "ゔぁかっっし"
+},
+{
+"input": "e",
+"args": {},
+"expected": "え"
+},
+{
+"input": "urxtsu",
+"args": {},
+"expected": "うっっ"
+},
+{
+"input": "yc y",
+"args": {},
+"expected": "っっ っ"
+},
+{
+"input": "kyatchkinnjaj",
+"args": {},
+"expected": "きゃっっっきんじゃっ"
+},
+{
+"input": "thiishishikahn'",
+"args": {},
+"expected": "てぃいししかっん"
+},
+{
+"input": "fakyaqgkadltub",
+"args": {},
+"expected": "ふぁきゃっっかっっっ"
+},
+{
+"input": "df",
+"args": {},
+"expected": "っっ"
+},
+{
+"input": "kakkaln'-",
+"args": {},
+"expected": "かっかるんー"
+},
+{
+"input": "'n'gx-l",
+"args": {},
+"expected": "'んっっーる"
+},
+{
+"input": "wiogchi'o",
+"args": {},
+"expected": "うぃおっち'お"
+},
+{
+"input": "ohzz",
+"args": {},
+"expected": "おおっっ"
+},
+{
+"input": "nnh",
+"args": {},
+"expected": "んう"
+},
+{
+"input": "avagvakya",
+"args": {},
+"expected": "あゔぁっゔぁきゃ"
+},
+{
+"input": "rcrvy",
+"args": {},
+"expected": "っっっっっ"
+},
+{
+"input": "wiohtchtchpwiwitsu",
+"args": {},
+"expected": "うぃおおっっっっっっっうぃうぃつ"
+},
+{
+"input": "om",
+"args": {},
+"expected": "おん"
+},
+{
+"input": "k",
+"args": {},
+"expected": "っ"
+},
+{
+"input": "fbwtchot",
+"args": {},
+"expected": "っっっっちょっ"
+},
+{
+"input": "ydhi-tsuohthip",
+"args": {},
+"expected": "っでぃーつおおてぃっ"
+},
+{
+"input": "kkaqohlh",
+"args": {},
+"expected": "っかくぉっるう"
+},
+{
+"input": "hnwi",
+"args": {},
+"expected": "っんうぃ"
+},
+{
+"input": "qychi",
+"args": {},
+"expected": "っっち"
+},
+{
+"input": "x-jgohcwi",
+"args": {},
+"expected": "っーっごっっうぃ"
+},
+{
+"input": "owivp",
+"args": {},
+"expected": "おうぃっっ"
+},
+{
+"input": "ftwibg ",
+"args": {},
+"expected": "っとぃっっ "
+},
+{
+"input": "eoltuv'z",
+"args": {},
+"expected": "えおっっ'っ"
+},
+{
+"input": "ijrltu",
+"args": {},
+"expected": "いっっっ"
+},
+{
+"input": "p",
+"args": {},
+"expected": "っ"
+},
+{
+"input": "y'pqva'",
+"args": {},
+"expected": "っ'っっゔぁ'"
+},
+{
+"input": "kkhhsvava",
+"args": {},
+"expected": "っっっっっゔぁゔぁ"
+},
+{
+"input": "utchh",
+"args": {},
+"expected": "うっっっう"
+},
+{
+"input": "kyabkyar",
+"args": {},
+"expected": "きゃっきゃっ"
+},
+{
+"input": "mv'g",
+"args": {},
+"expected": "んっ'っ"
+},
+{
+"input": "tsu",
+"args": {},
+"expected": "つ"
+},
+{
+"input": "nnn",
+"args": {},
+"expected": "んん"
+},
+{
+"input": "ltuycjgn'",
+"args": {},
+"expected": "っっっっっん"
+},
+{
+"input": "chiztchg'y",
+"args": {},
+"expected": "ちっっっっっ'っ"
+},
+{
+"input": "nnltufarkxtsuvh",
+"args": {},
+"expected": "んっふぁっっっっう"
+},
+{
+"input": "o",
+"args": {},
+"expected": "お"
+},
+{
+"input": "wichikakltunnknn",
+"args": {},
+"expected": "うぃちかっっんっん"
+},
+{
+"input": "hchiwvaltu",
+"args": {},
+"expected": "っちっゔぁっ"
+},
+{
+"input": "jdlkk",
+"args": {},
+"expected": "っっるっっ"
+},
+{
+"input": "pkakyapu",
+"args": {},
+"expected": "っかきゃぷ"
+},
+{
+"input": "lka",
+"args": {},
+"expected": "ヵ"
+},
+{
+"input": "-kkb",
+"args": {},
+"expected": "ーっっっ"
+},
+{
+"input": "fav",
+"args": {},
+"expected": "ふぁっ"
+},
+{
+"input": "katwiltufpva-",
+"args": {},
+"expected": "かとぃっっっゔぁー"
+},
+{
+"input": "kyakktnn",
+"args": {},
+"expected": "きゃっっっん"
+},
+{
+"input": "fma",
+"args": {},
+"expected": "っま"
+},
+{
+"input": "upchifa",
+"args": {},
+"expected": "うっちふぁ"
+},
+{
+"input": "u",
+"args": {},
+"expected": "う"
+},
+{
+"input": "hlshiltuj",
+"args": {},
+"expected": "っるしっっ"
+},
+{
+"input": " hqfa'h ",
+"args": {},
+"expected": " っっふぁ'っ "
+},
+{
+"input": "b",
+"args": {},
+"expected": "っ"
+},
+{
+"input": "cltultur",
+"args": {},
+"expected": "っっっっ"
+},
+{
+"input": "fa",
+"args": {},
+"expected": "ふぁ"
+},
+{
+"input": "kkkka",
+"args": {},
+"expected": "っっっか"
+},
+{
+"input": "shithiqp",
+"args": {},
+"expected": "してぃっっ"
+},
+{
+"input": "kk",
+"args": {},
+"expected": "っっ"
+},
+{
+"input": "vtsugttch",
+"args": {},
+"expected": "っつっっっっう"
+},
+{
+"input": "dwizcnn",
+"args": {},
+"expected": "どぃっっん"
+},
+{
+"input": "tch-boct",
+"args": {},
+"expected": "っっっーぼっっ"
+},
+{
+"input": "gtsu'dabnnn",
+"args": {},
+"expected": "っつ'だっんん"
+},
+{
+"input": "btchjyyoii",
+"args": {},
+"expected": "っっっっっっよいい"
+},
+{
+"input": "glhltukkvaj",
+"args": {},
+"expected": "っるっっっっゔぁっ"
+},
+{
+"input": "kkichi",
+"args": {},
+"expected": "っきち"
+},
+{
+"input": "kyaikakap",
+"args": {},
+"expected": "きゃいかかっ"
+},
+{
+"input": "d'mchika",
+"args": {},
+"expected": "っ'んちか"
+},
+{
+"input": "tchfafan'h",
+"args": {},
+"expected": "っっっふぁふぁんう"
+},
+{
+"input": "j",
+"args": {},
+"expected": "っ"
+},
+{
+"input": "ixtsukamz",
+"args": {},
+"expected": "いっかんっ"
+},
+{
+"input": "mchikkfjra",
+"args": {},
+"expected": "んちっっっっら"
+},
+{
+"input": "chishin",
+"args": {},
+"expected": "ちしん"
+},
+{
+"input": "dhiltudrue",
+"args": {},
+"expected": "でぃっっるえ"
+},
+{
+"input": "kyamjujkm",
+"args": {},
+"expected": "きゃんじゅっっん"
+},
+{
+"input": "wv",
+"args": {},
+"expected": "っっ"
+},
+{
+"input": "luo",
+"args": {},
+"expected": "るお"
+},
+{
+"input": "qp'",
+"args": {},
+"expected": "っっ'"
+},
+{
+"input": "az-on'edhi",
+"args": {},
+"expected": "あっーおんえでぃ"
+},
+{
+"input": "n'i-o rn",
+"args": {},
+"expected": "んいーお っん"
+},
+{
+"input": "dhizkkshirdhiohn",
+"args": {},
+"expected": "でぃっっっしっでぃおおん"
+},
+{
+"input": "chikhchi",
+"args": {},
+"expected": "ちっっち"
+},
+{
+"input": "jdhil",
+"args": {},
+"expected": "っでぃる"
+},
+{
+"input": "gshi'dky",
+"args": {},
+"expected": "っし'っっっ"
+},
+{
+"input": "hn",
+"args": {},
+"expected": "っん"
+},
+{
+"input": "schithi",
+"args": {},
+"expected": "っちてぃ"
+},
+{
+"input": "mthiltuohshiqdhi",
+"args": {},
+"expected": "んてぃっおおしっでぃ"
+},
+{
+"input": "qxtsufkmbkya",
+"args": {},
+"expected": "っっっっんっきゃ"
+},
+{
+"input": "kawiohzxtsu ",
+"args": {},
+"expected": "かうぃおおっっ "
+},
+{
+"input": "xj",
+"args": {},
+"expected": "っっ"
+},
+{
+"input": "jsr",
+"args": {},
+"expected": "っっっ"
+},
+{
+"input": "fakxtsuchi",
+"args": {},
+"expected": "ふぁっっち"
+},
+{
+"input": "c",
+"args": {},
+"expected": "っ"
+},
+{
+"input": "kthis",
+"args": {},
+"expected": "ってぃっ"
+},
+{
+"input": "t",
+"args": {},
+"expected": "っ"
+},
+{
+"input": "'",
+"args": {},
+"expected": "'"
+},
+{
+"input": "valtu",
+"args": {},
+"expected": "ゔぁっ"
+},
+{
+"input": "kamljkk-kya",
+"args": {},
+"expected": "かんるっっっーきゃ"
+},
+{
+"input": " kyadfkk xtsuu",
+"args": {},
+"expected": " きゃっっっっ っう"
+},
+{
+"input": "gfjdhiddhi",
+"args": {},
+"expected": "っっっでぃっでぃ"
+},
+{
+"input": "dhinnd",
+"args": {},
+"expected": "でぃんっ"
+},
+{
+"input": "tsunnw",
+"args": {},
+"expected": "つんっ"
+},
+{
+"input": "mtsuju",
+"args": {},
+"expected": "んつじゅ"
+},
+{
+"input": "w",
+"args": {},
+"expected": "っ"
+},
+{
+"input": "ohjx",
+"args": {},
+"expected": "おおっっ"
+},
+{
+"input": "fakkadthij",
+"args": {},
+"expected": "ふぁっかってぃっ"
+},
+{
+"input": "yjnhxtsu",
+"args": {},
+"expected": "っっんっっ"
+},
+{
+"input": "xtsukyatd",
+"args": {},
+"expected": "っきゃっっ"
+},
+{
+"input": "vaokknnkatch",
+"args": {},
+"expected": "ゔぁおっっんかっっう"
+},
+{
+"input": "z'wcn'",
+"args": {},
+"expected": "っ'っっん"
+},
+{
+"input": "e'pvwithishie",
+"args": {},
+"expected": "え'っっうぃてぃしえ"
+},
+{
+"input": " ",
+"args": {},
+"expected": " "
+},
+{
+"input": "xkyadkari",
+"args": {},
+"expected": "っきゃっかり"
+},
+{
+"input": "nnnchi'kkkya",
+"args": {},
+"expected": "んんち'っっきゃ"
+},
+{
+"input": "kk-vakyah",
+"args": {},
+"expected": "っっーゔぁきゃう"
+},
+{
+"input": "n'xtsu",
+"args": {},
+"expected": "んっ"
+},
+{
+"input": "thih",
+"args": {},
+"expected": "てぃう"
+},
+{
+"input": "xzh",
+"args": {},
+"expected": "っっう"
+},
+{
+"input": "lmvam",
+"args": {},
+"expected": "るんゔぁん"
+},
+{
+"input": "vagzvat",
+"args": {},
+"expected": "ゔぁっっゔぁっ"
+},
+{
+"input": "tsure",
+"args": {},
+"expected": "つれ"
+},
+{
+"input": "kyaxtsuzht",
+"args": {},
+"expected": "きゃっっっっ"
+},
+{
+"input": "tkayhohcoh",
+"args": {},
+"expected": "っかっほっこう"
+},
+{
+"input": "'nru",
+"args": {},
+"expected": "'んる"
+},
+{
+"input": "va",
+"args": {},
+"expected": "ゔぁ"
+},
+{
+"input": "dtsun' shi",
+"args": {},
+"expected": "っつん し"
+},
+{
+"input": "kikknnxwm",
+"args": {},
+"expected": "きっっんっっん"
+},
+{
+"input": "bsah",
+"args": {},
+"expected": "っさう"
+},
+{
+"input": "xtsutchyrwika",
+"args": {},
+"expected": "っっっっっっうぃか"
+},
+{
+"input": "ptchtnthi",
+"args": {},
+"expected": "っっっっっんてぃ"
+},
+{
+"input": "gfxtsu",
+"args": {},
+"expected": "っっっ"
+},
+{
+"input": "chiwiisn'",
+"args": {},
+"expected": "ちうぃいっん"
+},
+{
+"input": "wzn' ",
+"args": {},
+"expected": "っっん "
+},
+{
+"input": "v",
+"args": {},
+"expected": "っ"
+},
+{
+"input": "pbqn'ltu",
+"args": {},
+"expected": "っっっんっ"
+},
+{
+"input": "xtsu",
+"args": {},
+"expected": "っ"
+},
+{
+"input": "thi",
+"args": {},
+"expected": "てぃ"
+},
+{
+"input": "'twen",
+"args": {},
+"expected": "'とぇん"
+},
+{
+"input": "dhiltuwltu",
+"args": {},
+"expected": "でぃっっっ"
+},
+{
+"input": "ksvaaxtsumok",
+"args": {},
+"expected": "っっゔぁあっもっ"
+},
+{
+"input": "ohdckyaohsm",
+"args": {},
+"expected": "おおっっきゃおおっん"
+},
+{
+"input": "kkltuchisdhin'shi",
+"args": {},
+"expected": "っっっちっでぃんし"
+},
+{
+"input": "kkb",
+"args": {},
+"expected": "っっっ"
+},
+{
+"input": "chq",
+"args": {},
+"expected": "っっっ"
+},
+{
+"input": "thishichia r ",
+"args": {},
+"expected": "てぃしちあ っ "
+},
+{
+"input": "y",
+"args": {},
+"expected": "っ"
+},
+{
+"input": "mxh",
+"args": {},
+"expected": "んっう"
+},
+{
+"input": "chih",
+"args": {},
+"expected": "ちう"
+},
+{
+"input": "bwiwkkg",
+"args": {},
+"expected": "っうぃっっっっ"
+},
+{
+"input": "ftchn'shiohbkt",
+"args": {},
+"expected": "っっっっんしおおっっっ"
+},
+{
+"input": "hshiwi",
+"args": {},
+"expected": "っしうぃ"
+},
+{
+"input": "nnzvb",
+"args": {},
+"expected": "んっっっ"
+},
+{
+"input": "kktvauf",
+"args": {},
+"expected": "っっっゔぁうっ"
+},
+{
+"input": "re wi",
+"args": {},
+"expected": "れ うぃ"
+},
+{
+"input": "adhiyzrchi-",
+"args": {},
+"expected": "あでぃっっっちー"
+},
+{
+"input": "xg",
+"args": {},
+"expected": "っっ"
+},
+{
+"input": "tvava",
+"args": {},
+"expected": "っゔぁゔぁ"
+},
+{
+"input": "k b",
+"args": {},
+"expected": "っ っ"
+},
+{
+"input": "efafaohe",
+"args": {},
+"expected": "えふぁふぁおへ"
+},
+{
+"input": " ohksskkkl",
+"args": {},
+"expected": " おおっっっっっっる"
+},
+{
+"input": "tchs",
+"args": {},
+"expected": "っっっっ"
+},
+{
+"input": "ohp'ttchm",
+"args": {},
+"expected": "おおっ'っっっっん"
+},
+{
+"input": "wfasldhi",
+"args": {},
+"expected": "っふぁっるでぃ"
+},
+{
+"input": "r",
+"args": {},
+"expected": "っ"
+},
+{
+"input": "chihtch",
+"args": {},
+"expected": "ちっっっう"
+},
+{
+"input": "jskya",
+"args": {},
+"expected": "っっきゃ"
+},
+{
+"input": "katatsu",
+"args": {},
+"expected": "かたつ"
+},
+{
+"input": "hbyxgfka",
+"args": {},
+"expected": "っっっっっっか"
+},
+{
+"input": "uizkafa",
+"args": {},
+"expected": "ういっかふぁ"
+},
+{
+"input": "ffafay",
+"args": {},
+"expected": "っふぁふぁっ"
+},
+{
+"input": "bltchchik",
+"args": {},
+"expected": "っるっっっちっ"
+},
+{
+"input": "dhidhih",
+"args": {},
+"expected": "でぃでぃう"
+},
+{
+"input": "thi-nntche",
+"args": {},
+"expected": "てぃーんっちぇ"
+},
+{
+"input": "ltuwi",
+"args": {},
+"expected": "っうぃ"
+},
+{
+"input": "n'dhikkynnwiy",
+"args": {},
+"expected": "んでぃっっっんうぃっ"
+},
+{
+"input": "sfaagdixtsu",
+"args": {},
+"expected": "っふぁあっぢっ"
+},
+{
+"input": " n'n'yygp",
+"args": {},
+"expected": " んんっっっっ"
+},
+{
+"input": "jtchj-h",
+"args": {},
+"expected": "っっっっっーう"
+},
+{
+"input": "gckjvdhiltu",
+"args": {},
+"expected": "っっっっっでぃっ"
+},
+{
+"input": "kkaltuwih",
+"args": {},
+"expected": "っかっうぃう"
+},
+{
+"input": "hs",
+"args": {},
+"expected": "っっ"
+},
+{
+"input": "zgn'' bm",
+"args": {},
+"expected": "っっん' っん"
+},
+{
+"input": "afohkakkkkwin",
+"args": {},
+"expected": "あふぉっかっっっくぃん"
+},
+{
+"input": "wfakz",
+"args": {},
+"expected": "っふぁっっ"
+},
+{
+"input": "qva",
+"args": {},
+"expected": "っゔぁ"
+},
+{
+"input": "hq",
+"args": {},
+"expected": "っっ"
+},
+{
+"input": "ohhnnnnfqshi",
+"args": {},
+"expected": "おっっんんっっし"
+},
+{
+"input": "fmuhlfshi",
+"args": {},
+"expected": "っむっるっし"
+},
+{
+"input": "lshienn",
+"args": {},
+"expected": "るしえん"
+},
+{
+"input": "ragkkfa--tsu",
+"args": {},
+"expected": "らっっっふぁーーつ"
+},
+{
+"input": "tsuh thiux",
+"args": {},
+"expected": "つっ てぃうっ"
+},
+{
+"input": "-zvsg",
+"args": {},
+"expected": "ーっっっっ"
+},
+{
+"input": "kieei",
+"args": {},
+"expected": "きええい"
+},
+{
+"input": "ltuxmwifashi",
+"args": {},
+"expected": "っっんうぃふぁし"
+},
+{
+"input": "vadb txtsu",
+"args": {},
+"expected": "ゔぁっっ っっ"
+},
+{
+"input": "bechi",
+"args": {},
+"expected": "べち"
+},
+{
+"input": "mkkukkfvltun'",
+"args": {},
+"expected": "んっくっっっっっん"
+},
+{
+"input": "shidvah",
+"args": {},
+"expected": "しっゔぁう"
+},
+{
+"input": "s-shihnn-",
+"args": {},
+"expected": "っーしっんー"
+},
+{
+"input": "odhis",
+"args": {},
+"expected": "おでぃっ"
+},
+{
+"input": "vn'iltu",
+"args": {},
+"expected": "っんいっ"
+},
+{
+"input": "tsunntchdhitsulpthi",
+"args": {},
+"expected": "つんっっっでぃつるってぃ"
+},
+{
+"input": "gsshinnlyst",
+"args": {},
+"expected": "っっしんるっっっ"
+},
+{
+"input": "hkknka",
+"args": {},
+"expected": "っっっんか"
+},
+{
+"input": "bawkyawii",
+"args": {},
+"expected": "ばっきゃうぃい"
+},
+{
+"input": "nk-mohkakya",
+"args": {},
+"expected": "んっーもっかきゃ"
+},
+{
+"input": "thiokyashij",
+"args": {},
+"expected": "てぃおきゃしっ"
+},
+{
+"input": "shikah",
+"args": {},
+"expected": "しかう"
+},
+{
+"input": "vfaitus",
+"args": {},
+"expected": "っふぁいつっ"
+},
+{
+"input": "eg",
+"args": {},
+"expected": "えっ"
+},
+{
+"input": "xbb'",
+"args": {},
+"expected": "っっっ'"
+},
+{
+"input": "h",
+"args": {},
+"expected": "っ"
+},
+{
+"input": "dhifazwusey",
+"args": {},
+"expected": "でぃふぁずぅせっ"
+},
+{
+"input": "ndufxkkb",
+"args": {},
+"expected": "んづっっっっっ"
+},
+{
+"input": "katch-mn'ka",
+"args": {},
+"expected": "かっっっーんんか"
+},
+{
+"input": "'s",
+"args": {},
+"expected": "'っ"
+},
+{
+"input": "kgqtch qb",
+"args": {},
+"expected": "っっっっっっ っっ"
+},
+{
+"input": "faka",
+"args": {},
+"expected": "ふぁか"
+},
+{
+"input": "lhc",
+"args": {},
+"expected": "るっっ"
+},
+{
+"input": "dd",
+"args": {},
+"expected": "っっ"
+},
+{
+"input": "wikkkwiyloh",
+"args": {},
+"expected": "うぃっっくぃっろう"
+},
+{
+"input": "ndhidhildny",
+"args": {},
+"expected": "んでぃでぃるっんっ"
+},
+{
+"input": "kkchilturpvtsuk",
+"args": {},
+"expected": "っっちっっっっつっ"
+},
+{
+"input": "chirchi",
+"args": {},
+"expected": "ちっち"
+},
+{
+"input": "ltuyt mtkyav",
+"args": {},
+"expected": "っっっ んっきゃっ"
+},
+{
+"input": "yskyak",
+"args": {},
+"expected": "っっきゃっ"
+},
+{
+"input": "kkwchipkawi g",
+"args": {},
+"expected": "っっっちっかうぃ っ"
+},
+{
+"input": "fjvkk",
+"args": {},
+"expected": "っっっっっ"
+},
+{
+"input": "huoha",
+"args": {},
+"expected": "ふおは"
+},
+{
+"input": "faohhfadun'",
+"args": {},
+"expected": "ふぁおっっふぁづん"
+},
+{
+"input": "wxtsuthikknr",
+"args": {},
+"expected": "っってぃっっんっ"
+},
+{
+"input": "yckthinldp",
+"args": {},
+"expected": "っっってぃんるっっ"
+},
+{
+"input": "hwk",
+"args": {},
+"expected": "っっっ"
+},
+{
+"input": "thichidhizj",
+"args": {},
+"expected": "てぃちでぃっっ"
+},
+{
+"input": "lteltuu",
+"args": {},
+"expected": "るてっう"
+},
+{
+"input": "hthidm-dhi",
+"args": {},
+"expected": "ってぃっんーでぃ"
+},
+{
+"input": "fu ",
+"args": {},
+"expected": "ふ "
+},
+{
+"input": "xtsutsu v",
+"args": {},
+"expected": "っつ っ"
+},
+{
+"input": "l",
+"args": {},
+"expected": "る"
+},
+{
+"input": "'n'u",
+"args": {},
+"expected": "'んう"
+},
+{
+"input": "tkaeltuvancl",
+"args": {},
+"expected": "っかえっゔぁんっる"
+},
+{
+"input": "bchi",
+"args": {},
+"expected": "っち"
+},
+{
+"input": "euxtsu",
+"args": {},
+"expected": "えうっ"
+},
+{
+"input": "hmdhi",
+"args": {},
+"expected": "っんでぃ"
+},
+{
+"input": "thimtsuimwi",
+"args": {},
+"expected": "てぃんついんうぃ"
+},
+{
+"input": "lme",
+"args": {},
+"expected": "るめ"
+},
+{
+"input": "n't",
+"args": {},
+"expected": "んっ"
+},
+{
+"input": "kawy",
+"args": {},
+"expected": "かっっ"
+},
+{
+"input": "g",
+"args": {},
+"expected": "っ"
+},
+{
+"input": "docarchikk",
+"args": {},
+"expected": "どかっちっっ"
+},
+{
+"input": "ekyaomx",
+"args": {},
+"expected": "えきゃおんっ"
+},
+{
+"input": "i",
+"args": {},
+"expected": "い"
+},
+{
+"input": "oawi'myltukya",
+"args": {},
+"expected": "おあうぃ'んっっきゃ"
+},
+{
+"input": "fao",
+"args": {},
+"expected": "ふぁお"
+},
+{
+"input": "'thiul",
+"args": {},
+"expected": "'てぃうる"
+},
+{
+"input": "nxtsu",
+"args": {},
+"expected": "んっ"
+},
+{
+"input": "tltu",
+"args": {},
+"expected": "っっ"
+},
+{
+"input": "wchikadpmr",
+"args": {},
+"expected": "っちかっっんっ"
+},
+{
+"input": "hp shi",
+"args": {},
+"expected": "っっ し"
+},
+{
+"input": "fakkkawva",
+"args": {},
+"expected": "ふぁっっかっゔぁ"
+},
+{
+"input": "ildw",
+"args": {},
+"expected": "いるっっ"
+},
+{
+"input": " ys'e n",
+"args": {},
+"expected": " っっ'え ん"
+},
+{
+"input": "csgchithihtf",
+"args": {},
+"expected": "っっっちてぃっっっ"
+},
+{
+"input": "qthithi ",
+"args": {},
+"expected": "ってぃてぃ "
+},
+{
+"input": "moh",
+"args": {},
+"expected": "もう"
+},
+{
+"input": "extsuwievakyathi",
+"args": {},
+"expected": "えっうぃえゔぁきゃてぃ"
+},
+{
+"input": "s ",
+"args": {},
+"expected": "っ "
+},
+{
+"input": "iun'm'kyazz",
+"args": {},
+"expected": "いうんん'きゃっっ"
+},
+{
+"input": "xtsukd",
+"args": {},
+"expected": "っっっ"
+},
+{
+"input": "x",
+"args": {},
+"expected": "っ"
+},
+{
+"input": "tsusohm",
+"args": {},
+"expected": "つそっん"
+},
+{
+"input": "mr",
+"args": {},
+"expected": "んっ"
+},
+{
+"input": "zn",
+"args": {},
+"expected": "っん"
+},
+{
+"input": "vaxs",
+"args": {},
+"expected": "ゔぁっっ"
+},
+{
+"input": "ohltukya",
+"args": {},
+"expected": "おおっきゃ"
+},
+{
+"input": "ichivamx",
+"args": {},
+"expected": "いちゔぁんっ"
+},
+{
+"input": "'nc ",
+"args": {},
+"expected": "'んっ "
+},
+{
+"input": "xbj p",
+"args": {},
+"expected": "っっっ っ"
+},
+{
+"input": "vatthi",
+"args": {},
+"expected": "ゔぁってぃ"
+},
+{
+"input": "ulr",
+"args": {},
+"expected": "うるっ"
+},
+{
+"input": "nnn'dhipxdhiu",
+"args": {},
+"expected": "んんでぃっっでぃう"
+},
+{
+"input": "shihsexfakyak",
+"args": {},
+"expected": "しっせっふぁきゃっ"
+},
+{
+"input": "fagcnwva",
+"args": {},
+"expected": "ふぁっっんっゔぁ"
+},
+{
+"input": "f",
+"args": {},
+"expected": "っ"
+},
+{
+"input": "dhiaedhimig",
+"args": {},
+"expected": "でぃあえでぃみっ"
+},
+{
+"input": "oh",
+"args": {},
+"expected": "おう"
+},
+{
+"input": "wnnnnohrhtcha",
+"args": {},
+"expected": "っんんおおっっっちゃ"
+},
+{
+"input": "kya'ztchcgrj",
+"args": {},
+"expected": "きゃ'っっっっっっっっ"
+},
+{
+"input": "kyamchiwibksz",
+"args": {},
+"expected": "きゃんちうぃっっっっ"
+},
+{
+"input": "n'tchthi",
+"args": {},
+"expected": "んっっってぃ"
+},
+{
+"input": "asv",
+"args": {},
+"expected": "あっっ"
+},
+{
+"input": "kyaxtsuuwiva-",
+"args": {},
+"expected": "きゃっううぃゔぁー"
+},
+{
+"input": "bq",
+"args": {},
+"expected": "っっ"
+},
+{
+"input": "karxtsun",
+"args": {},
+"expected": "かっっん"
+},
+{
+"input": "iznjmy",
+"args": {},
+"expected": "いっんっんっ"
+},
+{
+"input": "'kkfjoqkj",
+"args": {},
+"expected": "'っっっじょっっっ"
+},
+{
+"input": "jhohwn'hm",
+"args": {},
+"expected": "っほっっんっん"
+},
+{
+"input": "vakyannakaud",
+"args": {},
+"expected": "ゔぁきゃんあかうっ"
+},
+{
+"input": "ypultuv",
+"args": {},
+"expected": "っぷっっ"
+},
+{
+"input": " b",
+"args": {},
+"expected": " っ"
+},
+{
+"input": "thieltushibal",
+"args": {},
+"expected": "てぃえっしばる"
+},
+{
+"input": "kyashitnncor",
+"args": {},
+"expected": "きゃしっんこっ"
+},
+{
+"input": "tsupltutchchitch",
+"args": {},
+"expected": "つっっっっっちっっう"
+},
+{
+"input": "t'fvfavka",
+"args": {},
+"expected": "っ'っっふぁっか"
+},
+{
+"input": "ofakawikan'",
+"args": {},
+"expected": "おふぁかうぃかん"
+},
+{
+"input": "gvxtsuohtlshi",
+"args": {},
+"expected": "っっっおおっるし"
+},
+{
+"input": "nnn'gz",
+"args": {},
+"expected": "んんっっ"
+},
+{
+"input": "nohwoh",
+"args": {},
+"expected": "のふぉう"
+},
+{
+"input": "kyaptmkj",
+"args": {},
+"expected": "きゃっっんっっ"
+},
+{
+"input": " shitchkf ohtch",
+"args": {},
+"expected": " しっっっっっ おおっっう"
+},
+{
+"input": "chitsumhohm",
+"args": {},
+"expected": "ちつんほっん"
+},
+{
+"input": "ka",
+"args": {},
+"expected": "か"
+},
+{
+"input": "xtsultuoht",
+"args": {},
+"expected": "っっおおっ"
+},
+{
+"input": "kltuxtsunn",
+"args": {},
+"expected": "っっっん"
+},
+{
+"input": "bpm",
+"args": {},
+"expected": "っっん"
+},
+{
+"input": "ol",
+"args": {},
+"expected": "おる"
+},
+{
+"input": "osl",
+"args": {},
+"expected": "おっる"
+},
+{
+"input": "sxmltu ",
+"args": {},
+"expected": "っっんっ "
+},
+{
+"input": "-kag",
+"args": {},
+"expected": "ーかっ"
+},
+{
+"input": "lecnn",
+"args": {},
+"expected": "れっん"
+},
+{
+"input": "lgchi",
+"args": {},
+"expected": "るっち"
+},
+{
+"input": "tchrsf",
+"args": {},
+"expected": "っっっっっっ"
+},
+{
+"input": "'-mvaltu",
+"args": {},
+"expected": "'ーんゔぁっ"
+},
+{
+"input": "kyadtchf",
+"args": {},
+"expected": "きゃっっっっっ"
+},
+{
+"input": "ctchk-",
+"args": {},
+"expected": "っっっっっー"
+},
+{
+"input": "xohoh",
+"args": {},
+"expected": "ぉほう"
+},
+{
+"input": "tsul",
+"args": {},
+"expected": "つる"
+},
+{
+"input": "vhntchtsunn'd",
+"args": {},
+"expected": "っっんっっっつん'っ"
+},
+{
+"input": "hkltuwwi",
+"args": {},
+"expected": "っっっっうぃ"
+},
+{
+"input": "vt",
+"args": {},
+"expected": "っっ"
+},
+{
+"input": "dhiycszww",
+"args": {},
+"expected": "でぃっっっっっっ"
+},
+{
+"input": "vai",
+"args": {},
+"expected": "ゔぁい"
+},
+{
+"input": "-fac",
+"args": {},
+"expected": "ーふぁっ"
+},
+{
+"input": "tsu '",
+"args": {},
+"expected": "つ '"
+},
+{
+"input": "fakk",
+"args": {},
+"expected": "ふぁっっ"
+},
+{
+"input": "bn'kkthilchij",
+"args": {},
+"expected": "っんっってぃるちっ"
+},
+{
+"input": "mnnk",
+"args": {},
+"expected": "んんっ"
+},
+{
+"input": "zrnn'licchi",
+"args": {},
+"expected": "っっん'りっち"
+},
+{
+"input": "nn",
+"args": {},
+"expected": "ん"
+},
+{
+"input": "ithijo",
+"args": {},
+"expected": "いてぃじょ"
+},
+{
+"input": "zipodhikahchi",
+"args": {},
+"expected": "じぽでぃかっち"
+},
+{
+"input": "nv",
+"args": {},
+"expected": "んっ"
+},
+{
+"input": "wimsekvap",
+"args": {},
+"expected": "うぃんせっゔぁっ"
+},
+{
+"input": "-yw",
+"args": {},
+"expected": "ーっっ"
+},
+{
+"input": "lvanidhit",
+"args": {},
+"expected": "るゔぁにでぃっ"
+},
+{
+"input": "z",
+"args": {},
+"expected": "っ"
+},
+{
+"input": "rztsum",
+"args": {},
+"expected": "っっつん"
+},
+{
+"input": "dhiwohdhi",
+"args": {},
+"expected": "でぃをっでぃ"
+},
+{
+"input": "kyayp",
+"args": {},
+"expected": "きゃっっ"
+},
+{
+"input": "kawichi",
+"args": {},
+"expected": "かうぃち"
+},
+{
+"input": "vi l-kksxtsu",
+"args": {},
+"expected": "ゔぃ るーっっっっ"
+},
+{
+"input": "ltugrjtsu yd",
+"args": {},
+"expected": "っっっっつ っっ"
+},
+{
+"input": "vakyatsu",
+"args": {},
+"expected": "ゔぁきゃつ"
+},
+{
+"input": "pxwitnnltu",
+"args": {},
+"expected": "っっうぃっんっ"
+},
+{
+"input": "nnshidhio",
+"args": {},
+"expected": "んしでぃお"
+},
+{
+"input": "yv kachiwi",
+"args": {},
+"expected": "っっ かちうぃ"
+},
+{
+"input": "ozchiwy",
+"args": {},
+"expected": "おっちっっ"
+},
+{
+"input": "kyakikakyay",
+"args": {},
+"expected": "きゃきかきゃっ"
+},
+{
+"input": "kkalh",
+"args": {},
+"expected": "っかるう"
+},
+{
+"input": "j kyatsucgthi",
+"args": {},
+"expected": "っ きゃつっってぃ"
+},
+{
+"input": "thitsum",
+"args": {},
+"expected": "てぃつん"
+},
+{
+"input": "n'uc-n'wrthi",
+"args": {},
+"expected": "んうっーんっってぃ"
+},
+{
+"input": " '",
+"args": {},
+"expected": " '"
+},
+{
+"input": "cu",
+"args": {},
+"expected": "く"
+},
+{
+"input": "tchbkk",
+"args": {},
+"expected": "っっっっっっ"
+},
+{
+"input": "'kyavafatsuthiv-",
+"args": {},
+"expected": "'きゃゔぁふぁつてぃっー"
+},
+{
+"input": "tsucthi",
+"args": {},
+"expected": "つってぃ"
+},
+{
+"input": "qktsubsq",
+"args": {},
+"expected": "っっつっっっ"
+},
+{
+"input": "kkqltutxtsuvan'z",
+"args": {},
+"expected": "っっっっっっゔぁんっ"
+},
+{
+"input": "chiyv",
+"args": {},
+"expected": "ちっっ"
+},
+{
+"input": "nnglq",
+"args": {},
+"expected": "んっるっ"
+},
+{
+"input": "ou-",
+"args": {},
+"expected": "おうー"
+},
+{
+"input": "tchtchvzqltugva",
+"args": {},
+"expected": "っっっっっっっっっっっゔぁ"
+},
+{
+"input": "ltuq",
+"args": {},
+"expected": "っっ"
+},
+{
+"input": "zs-ytsut",
+"args": {},
+"expected": "っっーっつっ"
+},
+{
+"input": "rjpaclcfa",
+"args": {},
+"expected": "っっぱっるっふぁ"
+},
+{
+"input": "usw",
+"args": {},
+"expected": "うっっ"
+},
+{
+"input": "byltuotnv",
+"args": {},
+"expected": "っっっおっんっ"
+},
+{
+"input": "twibkya",
+"args": {},
+"expected": "とぃっきゃ"
+},
+{
+"input": "xtuw",
+"args": {},
+"expected": "っっ"
+},
+{
+"input": "nsxyka",
+"args": {},
+"expected": "んっっっか"
+},
+{
+"input": "yohychitsu",
+"args": {},
+"expected": "よっっちつ"
+},
+{
+"input": "se",
+"args": {},
+"expected": "せ"
+},
+{
+"input": "vhrmvan",
+"args": {},
+"expected": "っっっんゔぁん"
+},
+{
+"input": "twihsqn",
+"args": {},
+"expected": "とぃっっっん"
+},
+{
+"input": "v q",
+"args": {},
+"expected": "っ っ"
+},
+{
+"input": "xtsucwi",
+"args": {},
+"expected": "っっうぃ"
+},
+{
+"input": "famzmzmbv",
+"args": {},
+"expected": "ふぁんっんっんっっ"
+},
+{
+"input": "n'oam ",
+"args": {},
+"expected": "んおあん "
+},
+{
+"input": "kaytsudohf",
+"args": {},
+"expected": "かっつどっっ"
+},
+{
+"input": "m",
+"args": {},
+"expected": "ん"
+},
+{
+"input": "gph",
+"args": {},
+"expected": "っっう"
+},
+{
+"input": "rethikwovb",
+"args": {},
+"expected": "れてぃくぉっっ"
+},
+{
+"input": "fachin'",
+"args": {},
+"expected": "ふぁちん"
+},
+{
+"input": "tchwiln'xtsud",
+"args": {},
+"expected": "っっふぃるんっっ"
+},
+{
+"input": "ivyuva",
+"args": {},
+"expected": "いゔゅゔぁ"
+},
+{
+"input": "hjwy",
+"args": {},
+"expected": "っっっっ"
+},
+{
+"input": "h'p",
+"args": {},
+"expected": "っ'っ"
+},
+{
+"input": "xwdhikktchicb",
+"args": {},
+"expected": "っっでぃっっっちっっ"
+},
+{
+"input": "hry",
+"args": {},
+"expected": "っっっ"
+},
+{
+"input": "dh",
+"args": {},
+"expected": "っう"
+},
+{
+"input": "thi'wm",
+"args": {},
+"expected": "てぃ'っん"
+},
+{
+"input": "cezchinnjmx",
+"args": {},
+"expected": "せっちんっんっ"
+},
+{
+"input": "-ohohjfalthi",
+"args": {},
+"expected": "ーおほっっふぁるてぃ"
+},
+{
+"input": "extsuk",
+"args": {},
+"expected": "えっっ"
+},
+{
+"input": "x n",
+"args": {},
+"expected": "っ ん"
+},
+{
+"input": "ltud",
+"args": {},
+"expected": "っっ"
+},
+{
+"input": "chiqva",
+"args": {},
+"expected": "ちっゔぁ"
+},
+{
+"input": " zdnntchbr",
+"args": {},
+"expected": " っっんっっっっっ"
+},
+{
+"input": "faa cli",
+"args": {},
+"expected": "ふぁあ っり"
+},
+{
+"input": "wipd",
+"args": {},
+"expected": "うぃっっ"
+},
+{
+"input": "kkikawii",
+"args": {},
+"expected": "っきかうぃい"
+},
+{
+"input": "xkkdiohhp",
+"args": {},
+"expected": "っっっぢおっっっ"
+},
+{
+"input": "d",
+"args": {},
+"expected": "っ"
+},
+{
+"input": "kltutchjg",
+"args": {},
+"expected": "っっっっっっっ"
+},
+{
+"input": "'rltu",
+"args": {},
+"expected": "'っっ"
+},
+{
+"input": "jf",
+"args": {},
+"expected": "っっ"
+},
+{
+"input": "zkkkashiva",
+"args": {},
+"expected": "っっっかしゔぁ"
+},
+{
+"input": "mqkyamt",
+"args": {},
+"expected": "んっきゃんっ"
+},
+{
+"input": "faxtsumjatsu",
+"args": {},
+"expected": "ふぁっんじゃつ"
+},
+{
+"input": "rmthihkvaka",
+"args": {},
+"expected": "っんてぃっっゔぁか"
+},
+{
+"input": "evanwidfz",
+"args": {},
+"expected": "えゔぁんうぃっっっ"
+},
+{
+"input": "tsume",
+"args": {},
+"expected": "つめ"
+},
+{
+"input": "ffkkmva",
+"args": {},
+"expected": "っっっっんゔぁ"
+},
+{
+"input": "kthi",
+"args": {},
+"expected": "ってぃ"
+},
+{
+"input": "vaythif",
+"args": {},
+"expected": "ゔぁってぃっ"
+},
+{
+"input": "n'hhpshi",
+"args": {},
+"expected": "んっっっし"
+},
+{
+"input": "htka-",
+"args": {},
+"expected": "っっかー"
+},
+{
+"input": "tsutch",
+"args": {},
+"expected": "つっっう"
+},
+{
+"input": "kaw",
+"args": {},
+"expected": "かっ"
+},
+{
+"input": "ka'",
+"args": {},
+"expected": "か'"
+},
+{
+"input": "rtchrkkohwc",
+"args": {},
+"expected": "っっっっっっこっっっ"
+},
+{
+"input": "gwi",
+"args": {},
+"expected": "ぐぃ"
+},
+{
+"input": "ichia",
+"args": {},
+"expected": "いちあ"
+},
+{
+"input": "dhian'hs",
+"args": {},
+"expected": "でぃあんっっ"
+},
+{
+"input": "gfzkya",
+"args": {},
+"expected": "っっっきゃ"
+},
+{
+"input": " chifambkktsuchi",
+"args": {},
+"expected": " ちふぁんっっっつち"
+},
+{
+"input": "ekk",
+"args": {},
+"expected": "えっっ"
+},
+{
+"input": "ushivtnnwo",
+"args": {},
+"expected": "うしっっんを"
+},
+{
+"input": "tchnnhthi",
+"args": {},
+"expected": "っっっんってぃ"
+},
+{
+"input": "uxfatchkhvg",
+"args": {},
+"expected": "うっふぁっっっっっっっ"
+},
+{
+"input": "on'q'voh",
+"args": {},
+"expected": "おんっ'ゔぉう"
+},
+{
+"input": " dhishioh",
+"args": {},
+"expected": " でぃしおう"
+},
+{
+"input": "uriypqkk",
+"args": {},
+"expected": "うりっっっっっ"
+},
+{
+"input": "nnen",
+"args": {},
+"expected": "んえん"
+},
+{
+"input": "apiz ",
+"args": {},
+"expected": "あぴっ "
+},
+{
+"input": "zslnb",
+"args": {},
+"expected": "っっるんっ"
+},
+{
+"input": "'h",
+"args": {},
+"expected": "'う"
+},
+{
+"input": "thipmshiekfq",
+"args": {},
+"expected": "てぃっんしえっっっ"
+},
+{
+"input": "dhishikaq'n'",
+"args": {},
+"expected": "でぃしかっ'ん"
+},
+{
+"input": "ymkaunnkk",
+"args": {},
+"expected": "っんかうんっっ"
+},
+{
+"input": "shi-hmdhishi",
+"args": {},
+"expected": "しーっんでぃし"
+},
+{
+"input": "smfoh",
+"args": {},
+"expected": "っんふぉう"
+},
+{
+"input": "kkvi",
+"args": {},
+"expected": "っっゔぃ"
+},
+{
+"input": "vaifashialtu",
+"args": {},
+"expected": "ゔぁいふぁしあっ"
+},
+{
+"input": "bqdhi",
+"args": {},
+"expected": "っっでぃ"
+},
+{
+"input": "zpsdqohef",
+"args": {},
+"expected": "っっっっくぉへっ"
+},
+{
+"input": "xtsun'thigthib",
+"args": {},
+"expected": "っんてぃってぃっ"
+},
+{
+"input": "qvakyaychixom",
+"args": {},
+"expected": "っゔぁきゃっちぉん"
+},
+{
+"input": "n",
+"args": {},
+"expected": "ん"
+},
+{
+"input": "tsuwishiltuohyqk",
+"args": {},
+"expected": "つうぃしっおおっっっ"
+},
+{
+"input": "ktsuxva",
+"args": {},
+"expected": "っつっゔぁ"
+},
+{
+"input": "kawitsuxtsultn'",
+"args": {},
+"expected": "かうぃつっるっん"
+},
+{
+"input": "vpqdpmmh",
+"args": {},
+"expected": "っっっっっっんう"
+},
+{
+"input": "cohbn",
+"args": {},
+"expected": "こっっん"
+},
+{
+"input": "wi",
+"args": {},
+"expected": "うぃ"
+},
+{
+"input": "n chiqwii",
+"args": {},
+"expected": "ん ちっうぃい"
+},
+{
+"input": "ohzdhinnd",
+"args": {},
+"expected": "おおっでぃんっ"
+},
+{
+"input": "tsun'm-lw",
+"args": {},
+"expected": "つんんーるっ"
+},
+{
+"input": "kwi'tsuakk",
+"args": {},
+"expected": "くぃ'つあっっ"
+},
+{
+"input": "h-dwhm",
+"args": {},
+"expected": "っーっっっん"
+},
+{
+"input": "utsuchilj-fa",
+"args": {},
+"expected": "うつちるっーふぁ"
+},
+{
+"input": "cmjgbnj",
+"args": {},
+"expected": "っんっっっんっ"
+},
+{
+"input": "shivbzly'",
+"args": {},
+"expected": "しっっっるっ'"
+},
+{
+"input": "tsukkltuvm",
+"args": {},
+"expected": "つっっっっん"
+},
+{
+"input": "rwaf",
+"args": {},
+"expected": "っわっ"
+},
+{
+"input": "kyaynndhiwtchva",
+"args": {},
+"expected": "きゃっんでぃっっっっゔぁ"
+},
+{
+"input": "llthiva",
+"args": {},
+"expected": "っるてぃゔぁ"
+},
+{
+"input": "utchrykn'",
+"args": {},
+"expected": "うっっっっっっん"
+},
+{
+"input": "kkdkvtsunhm",
+"args": {},
+"expected": "っっっっっつんっん"
+},
+{
+"input": "hthipwimh-",
+"args": {},
+"expected": "ってぃっうぃんっー"
+},
+{
+"input": "mttchv",
+"args": {},
+"expected": "んっっっっっ"
+},
+{
+"input": "qflaoht",
+"args": {},
+"expected": "っっらおおっ"
+},
+{
+"input": "btxyftsuu",
+"args": {},
+"expected": "っっっっっつう"
+},
+{
+"input": "-",
+"args": {},
+"expected": "ー"
+},
+{
+"input": "kawohq",
+"args": {},
+"expected": "かをっっ"
+},
+{
+"input": "nndhdhi",
+"args": {},
+"expected": "んっっでぃ"
+},
+{
+"input": "kkt",
+"args": {},
+"expected": "っっっ"
+},
+{
+"input": "ockakuqm-",
+"args": {},
+"expected": "おっかくっんー"
+},
+{
+"input": "bb",
+"args": {},
+"expected": "っっ"
+},
+{
+"input": "wkayrujka",
+"args": {},
+"expected": "っかっるっか"
+},
+{
+"input": "gtch bbv",
+"args": {},
+"expected": "っっっっ っっっ"
+},
+{
+"input": "oxtsu",
+"args": {},
+"expected": "おっ"
+},
+{
+"input": "n'mchixoh",
+"args": {},
+"expected": "んんちぉう"
+},
+{
+"input": "shi ",
+"args": {},
+"expected": "し "
+},
+{
+"input": "kyava",
+"args": {},
+"expected": "きゃゔぁ"
+},
+{
+"input": "wishiv",
+"args": {},
+"expected": "うぃしっ"
+},
+{
+"input": "xl",
+"args": {},
+"expected": "っる"
+},
+{
+"input": "zmchi-dhi",
+"args": {},
+"expected": "っんちーでぃ"
+},
+{
+"input": "hqfkashi",
+"args": {},
+"expected": "っっっかし"
+},
+{
+"input": "dqxohh",
+"args": {},
+"expected": "っっっおおう"
+},
+{
+"input": "shixovryfoh",
+"args": {},
+"expected": "しぉっっっふぉう"
+},
+{
+"input": "omkah",
+"args": {},
+"expected": "おんかう"
+},
+{
+"input": "shihltu",
+"args": {},
+"expected": "しっっ"
+},
+{
+"input": "gnihvan",
+"args": {},
+"expected": "っにっゔぁん"
+},
+{
+"input": "ut",
+"args": {},
+"expected": "うっ"
+},
+{
+"input": "  kya",
+"args": {},
+"expected": "  きゃ"
+},
+{
+"input": "lzfaaxtsukkkkxtsu",
+"args": {},
+"expected": "るっふぁあっっっっっっ"
+},
+{
+"input": "sdhiwthi",
+"args": {},
+"expected": "っでぃってぃ"
+},
+{
+"input": "dhikshi",
+"args": {},
+"expected": "でぃっし"
+},
+{
+"input": "tshi",
+"args": {},
+"expected": "っし"
+},
+{
+"input": "tsufaikyakya",
+"args": {},
+"expected": "つふぁいきゃきゃ"
+},
+{
+"input": "xtsupjtsuvanxm",
+"args": {},
+"expected": "っっっつゔぁんっん"
+},
+{
+"input": "vkyatsuwpchi",
+"args": {},
+"expected": "っきゃつっっち"
+},
+{
+"input": "ttchkadhoh",
+"args": {},
+"expected": "っっっっかでょう"
+},
+{
+"input": "mpdhitchy",
+"args": {},
+"expected": "んっでぃっっっっ"
+},
+{
+"input": "ywigkakyathi",
+"args": {},
+"expected": "っうぃっかきゃてぃ"
+},
+{
+"input": "dhim",
+"args": {},
+"expected": "でぃん"
+},
+{
+"input": "xtsuy thivj",
+"args": {},
+"expected": "っっ てぃっっ"
+},
+{
+"input": "dfmknz",
+"args": {},
+"expected": "っっんっんっ"
+},
+{
+"input": "fack",
+"args": {},
+"expected": "ふぁっっ"
+},
+{
+"input": "kaichivm",
+"args": {},
+"expected": "かいちっん"
+},
+{
+"input": "katsunnjrka",
+"args": {},
+"expected": "かつんっっか"
+},
+{
+"input": "ao",
+"args": {},
+"expected": "あお"
+},
+{
+"input": "usmnnthivpi",
+"args": {},
+"expected": "うっんんてぃっぴ"
+},
+{
+"input": "ps-chi",
+"args": {},
+"expected": "っっーち"
+},
+{
+"input": "dtsu'chioh",
+"args": {},
+"expected": "っつ'ちおう"
+},
+{
+"input": "tsudhittsukk",
+"args": {},
+"expected": "つでぃっつっっ"
+},
+{
+"input": "gkm",
+"args": {},
+"expected": "っっん"
+},
+{
+"input": "btsuru",
+"args": {},
+"expected": "っつる"
+},
+{
+"input": "zmdshil-d",
+"args": {},
+"expected": "っんっしるーっ"
+},
+{
+"input": "dhi",
+"args": {},
+"expected": "でぃ"
+},
+{
+"input": "jnkkwimur",
+"args": {},
+"expected": "っんっくぃむっ"
+},
+{
+"input": "kkja",
+"args": {},
+"expected": "っっじゃ"
+},
+{
+"input": "bgvxqmkkh",
+"args": {},
+"expected": "っっっっっんっっう"
+},
+{
+"input": "nnes",
+"args": {},
+"expected": "んえっ"
+},
+{
+"input": "thin",
+"args": {},
+"expected": "てぃん"
+},
+{
+"input": "nnkjs",
+"args": {},
+"expected": "んっっっ"
+},
+{
+"input": "wichi",
+"args": {},
+"expected": "うぃち"
+},
+{
+"input": "chi",
+"args": {},
+"expected": "ち"
+},
+{
+"input": "dennop",
+"args": {},
+"expected": "でんおっ"
+},
+{
+"input": "j'",
+"args": {},
+"expected": "っ'"
+},
+{
+"input": "tsuqshik",
+"args": {},
+"expected": "つっしっ"
+},
+{
+"input": "zh",
+"args": {},
+"expected": "っう"
+},
+{
+"input": "xltu",
+"args": {},
+"expected": "っっ"
+},
+{
+"input": "ahohshi",
+"args": {},
+"expected": "あほっし"
+},
+{
+"input": "lkyahuthi",
+"args": {},
+"expected": "るきゃふてぃ"
+},
+{
+"input": "kim",
+"args": {},
+"expected": "きん"
+},
+{
+"input": "uhthikya'",
+"args": {},
+"expected": "うってぃきゃ'"
+},
+{
+"input": "dotsutch",
+"args": {},
+"expected": "どつっっう"
+},
+{
+"input": "wirtchlhshikya'",
+"args": {},
+"expected": "うぃっっっっるっしきゃ'"
+},
+{
+"input": "fam",
+"args": {},
+"expected": "ふぁん"
+},
+{
+"input": "tsuxtsuppk",
+"args": {},
+"expected": "つっっっっ"
+},
+{
+"input": "nzwkkk'",
+"args": {},
+"expected": "んっっっっっ'"
+},
+{
+"input": "va'dhi",
+"args": {},
+"expected": "ゔぁ'でぃ"
+},
+{
+"input": "factchpthi-n'wi",
+"args": {},
+"expected": "ふぁっっっっってぃーんうぃ"
+},
+{
+"input": "waxtsu",
+"args": {},
+"expected": "わっ"
+},
+{
+"input": "xn'withiy",
+"args": {},
+"expected": "っんうぃてぃっ"
+},
+{
+"input": "-l-tchzb",
+"args": {},
+"expected": "ーるーっっっっっ"
+},
+{
+"input": "vnnytkaka",
+"args": {},
+"expected": "っんっっかか"
+},
+{
+"input": "nnwo",
+"args": {},
+"expected": "んを"
+},
+{
+"input": "wifaowkyarmm",
+"args": {},
+"expected": "うぃふぁおっきゃっっん"
+},
+{
+"input": "vdpchin'uih",
+"args": {},
+"expected": "っっっちんういう"
+},
+{
+"input": "tchkk kk",
+"args": {},
+"expected": "っっっっっ っっ"
+},
+{
+"input": "yg'dhi",
+"args": {},
+"expected": "っっ'でぃ"
+},
+{
+"input": "eoc",
+"args": {},
+"expected": "えおっ"
+},
+{
+"input": "katn'dnchi",
+"args": {},
+"expected": "かっんっんち"
+},
+{
+"input": "n'wnnxtsue",
+"args": {},
+"expected": "んっんっえ"
+},
+{
+"input": "lchittltus",
+"args": {},
+"expected": "るちっっっっ"
+},
+{
+"input": "wimijultur ",
+"args": {},
+"expected": "うぃみじゅっっ "
+},
+{
+"input": "vnhkltu",
+"args": {},
+"expected": "っんっっっ"
+},
+{
+"input": "lpiugchinn",
+"args": {},
+"expected": "るぴうっちん"
+},
+{
+"input": "fanyohrwi",
+"args": {},
+"expected": "ふぁにょっっうぃ"
+},
+{
+"input": "fakohwmwi'a",
+"args": {},
+"expected": "ふぁこっっんうぃ'あ"
+},
+{
+"input": "kychitrfay",
+"args": {},
+"expected": "っっちっっふぁっ"
+},
+{
+"input": "g'pkk",
+"args": {},
+"expected": "っ'っっっ"
+},
+{
+"input": "ykjchika",
+"args": {},
+"expected": "っっっちか"
+},
+{
+"input": "dmtxg",
+"args": {},
+"expected": "っんっっっ"
+},
+{
+"input": "m kyabgrchi",
+"args": {},
+"expected": "ん きゃっっっち"
+},
+{
+"input": "xtsuxyn'",
+"args": {},
+"expected": "っっっん"
+},
+{
+"input": "dhnnoh-ltu",
+"args": {},
+"expected": "っっんおおーっ"
+},
+{
+"input": "tmvayxtsu",
+"args": {},
+"expected": "っんゔぁっっ"
+},
+{
+"input": "ohnnkyaxtsupyp",
+"args": {},
+"expected": "おおんきゃっっっっ"
+},
+{
+"input": "pvj",
+"args": {},
+"expected": "っっっ"
+},
+{
+"input": "ltuvxtsuuvax",
+"args": {},
+"expected": "っっっうゔぁっ"
+},
+{
+"input": "wikan ekyah",
+"args": {},
+"expected": "うぃかん えきゃう"
+},
+{
+"input": "wtchw",
+"args": {},
+"expected": "っっっっっ"
+},
+{
+"input": "-bvakk",
+"args": {},
+"expected": "ーっゔぁっっ"
+},
+{
+"input": "qfmh-mtsup",
+"args": {},
+"expected": "っっんっーんつっ"
+},
+{
+"input": "n'hkkuz",
+"args": {},
+"expected": "んっっくっ"
+},
+{
+"input": "-ohfakktsuu",
+"args": {},
+"expected": "ーおおふぁっっつう"
+},
+{
+"input": "umzva",
+"args": {},
+"expected": "うんっゔぁ"
+},
+{
+"input": "rkkfa",
+"args": {},
+"expected": "っっっふぁ"
+},
+{
+"input": "q'xut",
+"args": {},
+"expected": "っ'ぅっ"
+},
+{
+"input": "sn",
+"args": {},
+"expected": "っん"
+},
+{
+"input": "ffrkkwfg",
+"args": {},
+"expected": "っっっっっっっっ"
+},
+{
+"input": "ntrxrtsuzoh",
+"args": {},
+"expected": "んっっっっつぞう"
+},
+{
+"input": "lrig",
+"args": {},
+"expected": "るりっ"
+},
+{
+"input": "d -",
+"args": {},
+"expected": "っ ー"
+},
+{
+"input": " h",
+"args": {},
+"expected": " う"
+},
+{
+"input": "dl",
+"args": {},
+"expected": "っる"
+},
+{
+"input": "dhix",
+"args": {},
+"expected": "でぃっ"
+},
+{
+"input": "xtsu ohxkahr",
+"args": {},
+"expected": "っ おおヵっっ"
+},
+{
+"input": "mka",
+"args": {},
+"expected": "んか"
+},
+{
+"input": "ac'wg'j",
+"args": {},
+"expected": "あっ'っっ'っ"
+},
+{
+"input": "kyannnnnn'",
+"args": {},
+"expected": "きゃんんん'"
+},
+{
+"input": "nnxoh",
+"args": {},
+"expected": "んぉう"
+},
+{
+"input": "bmj-m",
+"args": {},
+"expected": "っんっーん"
+},
+{
+"input": "o-ltucmgkkc",
+"args": {},
+"expected": "おーっっんっっっっ"
+},
+{
+"input": "vkya",
+"args": {},
+"expected": "っきゃ"
+},
+{
+"input": "kyava'ggtsu",
+"args": {},
+"expected": "きゃゔぁ'っっつ"
+},
+{
+"input": "mvkzthiva",
+"args": {},
+"expected": "んっっってぃゔぁ"
+},
+{
+"input": "n'kkan'u",
+"args": {},
+"expected": "んっかんう"
+},
+{
+"input": "kfafminnfab",
+"args": {},
+"expected": "っふぁっみんふぁっ"
+},
+{
+"input": "'i fa",
+"args": {},
+"expected": "'い ふぁ"
+},
+{
+"input": "kya",
+"args": {},
+"expected": "きゃ"
+},
+{
+"input": "kaejwr",
+"args": {},
+"expected": "かえっっっ"
+},
+{
+"input": "'chiqkshixtsultu ",
+"args": {},
+"expected": "'ちっっしっっ "
+},
+{
+"input": "ditchoh",
+"args": {},
+"expected": "ぢっちょう"
+},
+{
+"input": "n'tchasx",
+"args": {},
+"expected": "んっちゃっっ"
+},
+{
+"input": "vahmshipxtsuo",
+"args": {},
+"expected": "ゔぁっんしっっお"
+},
+{
+"input": " x-t",
+"args": {},
+"expected": " っーっ"
+},
+{
+"input": "ir",
+"args": {},
+"expected": "いっ"
+},
+{
+"input": "ikyan'dhi",
+"args": {},
+"expected": "いきゃんでぃ"
+},
+{
+"input": "os",
+"args": {},
+"expected": "おっ"
+},
+{
+"input": "ywi",
+"args": {},
+"expected": "っうぃ"
+},
+{
+"input": "vkkwiohvakya",
+"args": {},
+"expected": "っっくぃおおゔぁきゃ"
+},
+{
+"input": "pmcvt ",
+"args": {},
+"expected": "っんっっっ "
+},
+{
+"input": "tch",
+"args": {},
+"expected": "っっう"
+},
+{
+"input": " thi",
+"args": {},
+"expected": " てぃ"
+},
+{
+"input": "vfab",
+"args": {},
+"expected": "っふぁっ"
+},
+{
+"input": "rtch",
+"args": {},
+"expected": "っっっう"
+},
+{
+"input": "ohdbv",
+"args": {},
+"expected": "おおっっっ"
+},
+{
+"input": "shiwcthitt",
+"args": {},
+"expected": "しっってぃっっ"
+},
+{
+"input": "ockshiothixw",
+"args": {},
+"expected": "おっっしおてぃっっ"
+},
+{
+"input": "ltuj",
+"args": {},
+"expected": "っっ"
+},
+{
+"input": "thi-tsu",
+"args": {},
+"expected": "てぃーつ"
+},
+{
+"input": "jh",
+"args": {},
+"expected": "っう"
+},
+{
+"input": "zkktchoh",
+"args": {},
+"expected": "っっっっちょう"
+},
+{
+"input": "ed",
+"args": {},
+"expected": "えっ"
+},
+{
+"input": "xtsupoh",
+"args": {},
+"expected": "っぽう"
+},
+{
+"input": "xtsufak",
+"args": {},
+"expected": "っふぁっ"
+},
+{
+"input": "tsuvsn'ka",
+"args": {},
+"expected": "つっっんか"
+},
+{
+"input": "jmns",
+"args": {},
+"expected": "っんんっ"
+},
+{
+"input": "thib'fachi",
+"args": {},
+"expected": "てぃっ'ふぁち"
+},
+{
+"input": "mnn",
+"args": {},
+"expected": "んん"
+},
+{
+"input": "l 'chikb",
+"args": {},
+"expected": "る 'ちっっ"
+},
+{
+"input": "mltufajv",
+"args": {},
+"expected": "んっふぁっっ"
+},
+{
+"input": "tsuvapltuq",
+"args": {},
+"expected": "つゔぁっっっ"
+},
+{
+"input": "lbkmcx",
+"args": {},
+"expected": "るっっんっっ"
+},
+{
+"input": "mnk",
+"args": {},
+"expected": "んんっ"
+},
+{
+"input": "zva",
+"args": {},
+"expected": "っゔぁ"
+},
+{
+"input": "-jdn'sn",
+"args": {},
+"expected": "ーっっんっん"
+},
+{
+"input": "jntchchiw'nnnn",
+"args": {},
+"expected": "っんっっっちっ'んん"
+},
+{
+"input": "yb",
+"args": {},
+"expected": "っっ"
+},
+{
+"input": "mf",
+"args": {},
+"expected": "んっ"
+},
+{
+"input": "ykaltushixtsudhi",
+"args": {},
+"expected": "っかっしっでぃ"
+},
+{
+"input": "fasu",
+"args": {},
+"expected": "ふぁす"
+},
+{
+"input": "knnwdhdhi",
+"args": {},
+"expected": "っんっっっでぃ"
+},
+{
+"input": "wiwvtchzzh",
+"args": {},
+"expected": "うぃっっっっっっっう"
+},
+{
+"input": "qkarka",
+"args": {},
+"expected": "っかっか"
+},
+{
+"input": "uzgrwiuwu",
+"args": {},
+"expected": "うっっっうぃうう"
+},
+{
+"input": "mnnn",
+"args": {},
+"expected": "んんん"
+},
+{
+"input": "ykknf",
+"args": {},
+"expected": "っっっんっ"
+},
+{
+"input": "q'",
+"args": {},
+"expected": "っ'"
+},
+{
+"input": "atchasa",
+"args": {},
+"expected": "あっちゃさ"
+},
+{
+"input": "s-ltu'",
+"args": {},
+"expected": "っーっ'"
+},
+{
+"input": "ka-",
+"args": {},
+"expected": "かー"
+},
+{
+"input": "tchwchipmi",
+"args": {},
+"expected": "っっっっちっみ"
+},
+{
+"input": "zc",
+"args": {},
+"expected": "っっ"
+},
+{
+"input": "-an'",
+"args": {},
+"expected": "ーあん"
+},
+{
+"input": "wmkyafcm",
+"args": {},
+"expected": "っんきゃっっん"
+},
+{
+"input": "n'pkzzu",
+"args": {},
+"expected": "んっっっず"
+},
+{
+"input": "tchnnhtsutcha",
+"args": {},
+"expected": "っっっんっつっちゃ"
+},
+{
+"input": "fasmchi",
+"args": {},
+"expected": "ふぁっんち"
+},
+{
+"input": "hvackakknnn-",
+"args": {},
+"expected": "っゔぁっかっっんんー"
+},
+{
+"input": "xtsubvashitit",
+"args": {},
+"expected": "っっゔぁしちっ"
+},
+{
+"input": "shicmwgetsu",
+"args": {},
+"expected": "しっんっげつ"
+},
+{
+"input": "mkaqn'",
+"args": {},
+"expected": "んかっん"
+},
+{
+"input": "-kkaqu ",
+"args": {},
+"expected": "ーっかく "
+},
+{
+"input": "ltujshifahwoha",
+"args": {},
+"expected": "っっしふぁふぉは"
+},
+{
+"input": "zjxtsultu",
+"args": {},
+"expected": "っっっっ"
+},
+{
+"input": "mkyag sb",
+"args": {},
+"expected": "んきゃっ っっ"
+},
+{
+"input": "nnhchivivthi",
+"args": {},
+"expected": "んっちゔぃってぃ"
+},
+{
+"input": "fawfaxtsu",
+"args": {},
+"expected": "ふぁっふぁっ"
+},
+{
+"input": "bfkkbchi",
+"args": {},
+"expected": "っっっっっち"
+},
+{
+"input": "zymabkn'n",
+"args": {},
+"expected": "っっまっっんん"
+},
+{
+"input": "vadhid",
+"args": {},
+"expected": "ゔぁでぃっ"
+},
+{
+"input": "ru'kk",
+"args": {},
+"expected": "る'っっ"
+},
+{
+"input": "yustjwikkn",
+"args": {},
+"expected": "ゆっっっうぃっっん"
+},
+{
+"input": "c pn'",
+"args": {},
+"expected": "っ っん"
+},
+{
+"input": "pkkgaftltu",
+"args": {},
+"expected": "っっっがっっっ"
+},
+{
+"input": " tsupqctchshin",
+"args": {},
+"expected": " つっっっっっっしん"
+},
+{
+"input": "kyaxtsuuy",
+"args": {},
+"expected": "きゃっうっ"
+},
+{
+"input": "rqahmwioh",
+"args": {},
+"expected": "っくぁっんうぃおう"
+},
+{
+"input": "shiohm",
+"args": {},
+"expected": "しおおん"
+},
+{
+"input": "othiboh",
+"args": {},
+"expected": "おてぃぼう"
+},
+{
+"input": "vauvikkm",
+"args": {},
+"expected": "ゔぁうゔぃっっん"
+},
+{
+"input": "ep",
+"args": {},
+"expected": "えっ"
+},
+{
+"input": "epfvaemshic",
+"args": {},
+"expected": "えっっゔぁえんしっ"
+},
+{
+"input": "ktsu'vayyg",
+"args": {},
+"expected": "っつ'ゔぁっっっ"
+},
+{
+"input": "chisu'kya",
+"args": {},
+"expected": "ちす'きゃ"
+},
+{
+"input": "'qkya jtch",
+"args": {},
+"expected": "'っきゃ っっっう"
+},
+{
+"input": "s-ohpchixtsuj",
+"args": {},
+"expected": "っーおおっちっっ"
+},
+{
+"input": "uebvan'",
+"args": {},
+"expected": "うえっゔぁん"
+},
+{
+"input": "chiqwixtsuchi",
+"args": {},
+"expected": "ちっうぃっち"
+},
+{
+"input": "h'nnkay",
+"args": {},
+"expected": "っ'んかっ"
+}
+]

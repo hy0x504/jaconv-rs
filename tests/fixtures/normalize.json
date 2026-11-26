@@ -1,0 +1,11874 @@
+[
+{
+"input": "ﾃｨﾛ･フィナ〜レ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾃｨﾛ･フィナーレ"
+},
+{
+"input": "巴",
+"args": {
+"mode": "NFC"
+},
+"expected": "巴"
+},
+{
+"input": "霞",
+"args": {
+"mode": "NFC"
+},
+"expected": "霞"
+},
+{
+"input": "関",
+"args": {
+"mode": "NFC"
+},
+"expected": "関"
+},
+{
+"input": "一",
+"args": {
+"mode": "NFC"
+},
+"expected": "一"
+},
+{
+"input": "月",
+"args": {
+"mode": "NFC"
+},
+"expected": "月"
+},
+{
+"input": "〜",
+"args": {
+"mode": "NFC"
+},
+"expected": "ー"
+},
+{
+"input": "～",
+"args": {
+"mode": "NFC"
+},
+"expected": "ー"
+},
+{
+"input": "’",
+"args": {
+"mode": "NFC"
+},
+"expected": "'"
+},
+{
+"input": "”",
+"args": {
+"mode": "NFC"
+},
+"expected": "\""
+},
+{
+"input": "“",
+"args": {
+"mode": "NFC"
+},
+"expected": "\""
+},
+{
+"input": "―",
+"args": {
+"mode": "NFC"
+},
+"expected": "-"
+},
+{
+"input": "‐",
+"args": {
+"mode": "NFC"
+},
+"expected": "-"
+},
+{
+"input": "˗",
+"args": {
+"mode": "NFC"
+},
+"expected": "-"
+},
+{
+"input": "֊",
+"args": {
+"mode": "NFC"
+},
+"expected": "-"
+},
+{
+"input": "‑",
+"args": {
+"mode": "NFC"
+},
+"expected": "-"
+},
+{
+"input": "‒",
+"args": {
+"mode": "NFC"
+},
+"expected": "-"
+},
+{
+"input": "–",
+"args": {
+"mode": "NFC"
+},
+"expected": "-"
+},
+{
+"input": "⁃",
+"args": {
+"mode": "NFC"
+},
+"expected": "-"
+},
+{
+"input": "⁻",
+"args": {
+"mode": "NFC"
+},
+"expected": "-"
+},
+{
+"input": "₋",
+"args": {
+"mode": "NFC"
+},
+"expected": "-"
+},
+{
+"input": "−",
+"args": {
+"mode": "NFC"
+},
+"expected": "-"
+},
+{
+"input": "﹣",
+"args": {
+"mode": "NFC"
+},
+"expected": "ー"
+},
+{
+"input": "－",
+"args": {
+"mode": "NFC"
+},
+"expected": "ー"
+},
+{
+"input": "—",
+"args": {
+"mode": "NFC"
+},
+"expected": "ー"
+},
+{
+"input": "━",
+"args": {
+"mode": "NFC"
+},
+"expected": "ー"
+},
+{
+"input": "─",
+"args": {
+"mode": "NFC"
+},
+"expected": "ー"
+},
+{
+"input": "゛",
+"args": {
+"mode": "NFC"
+},
+"expected": "゛"
+},
+{
+"input": "ヵ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ヵ"
+},
+{
+"input": "ヶ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ヶ"
+},
+{
+"input": "ﾊけf~な　プヨ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾊけf~な　プヨ"
+},
+{
+"input": "サjgヘぶｷヲダ=＼も",
+"args": {
+"mode": "NFC"
+},
+"expected": "サjgヘぶｷヲダ=＼も"
+},
+{
+"input": "uJ～ｶｰ＋｣･オ",
+"args": {
+"mode": "NFC"
+},
+"expected": "uJーｶｰ＋｣･オ"
+},
+{
+"input": "ｓでL＜セ５Ｔ＾",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｓでL＜セ５Ｔ＾"
+},
+{
+"input": "ヶ[",
+"args": {
+"mode": "NFC"
+},
+"expected": "ヶ["
+},
+{
+"input": "ヅ4｢デこｼベ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ヅ4｢デこｼベ"
+},
+{
+"input": "「",
+"args": {
+"mode": "NFC"
+},
+"expected": "「"
+},
+{
+"input": "ワ。ゅゆギeヱ＾",
+"args": {
+"mode": "NFC"
+},
+"expected": "ワ。ゅゆギeヱ＾"
+},
+{
+"input": "dＴワｵ\\ＪLＹ",
+"args": {
+"mode": "NFC"
+},
+"expected": "dＴワｵ\\ＪLＹ"
+},
+{
+"input": "ﾃばｓﾆ４4ぁ$",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾃばｓﾆ４4ぁ$"
+},
+{
+"input": "WqZ",
+"args": {
+"mode": "NFC"
+},
+"expected": "WqZ"
+},
+{
+"input": "7",
+"args": {
+"mode": "NFC"
+},
+"expected": "7"
+},
+{
+"input": "<“Cに",
+"args": {
+"mode": "NFC"
+},
+"expected": "<\"Cに"
+},
+{
+"input": "oＲバ．U＜ｍ",
+"args": {
+"mode": "NFC"
+},
+"expected": "oＲバ．U＜ｍ"
+},
+{
+"input": "ぼﾚyﾂJョｲG",
+"args": {
+"mode": "NFC"
+},
+"expected": "ぼﾚyﾂJョｲG"
+},
+{
+"input": "Ｕふナヘッ「レ［zッ,P",
+"args": {
+"mode": "NFC"
+},
+"expected": "Ｕふナヘッ「レ［zッ,P"
+},
+{
+"input": "]ゖギヲギBc1ヶクｬフ",
+"args": {
+"mode": "NFC"
+},
+"expected": "]ゖギヲギBc1ヶクｬフ"
+},
+{
+"input": "ﾎ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾎ"
+},
+{
+"input": "ﾋヹﾄ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾋヹﾄ"
+},
+{
+"input": "hﾃノ：ふぅｲＸ－",
+"args": {
+"mode": "NFC"
+},
+"expected": "hﾃノ：ふぅｲＸー"
+},
+{
+"input": "‒Ｏ―aざi0ョょＷ",
+"args": {
+"mode": "NFC"
+},
+"expected": "-Ｏ-aざi0ョょＷ"
+},
+{
+"input": "，りﾍコはふゆ",
+"args": {
+"mode": "NFC"
+},
+"expected": "，りﾍコはふゆ"
+},
+{
+"input": "ｒQごそh",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｒQごそh"
+},
+{
+"input": "ｎ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｎ"
+},
+{
+"input": "ﾒｊ？えFだゃｆデ、",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾒｊ？えFだゃｆデ、"
+},
+{
+"input": "lＹ.ウ6ゑっ#ﾈトュ",
+"args": {
+"mode": "NFC"
+},
+"expected": "lＹ.ウ6ゑっ#ﾈトュ"
+},
+{
+"input": "ぞく－ヶ巴",
+"args": {
+"mode": "NFC"
+},
+"expected": "ぞくーヶ巴"
+},
+{
+"input": "＼<メお=ﾇヲＶビ",
+"args": {
+"mode": "NFC"
+},
+"expected": "＼<メお=ﾇヲＶビ"
+},
+{
+"input": "｀てｄＮ｜ッひヶvｰﾘ",
+"args": {
+"mode": "NFC"
+},
+"expected": "｀てｄＮ｜ッひヶvｰﾘ"
+},
+{
+"input": "ふョｋ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ふョｋ"
+},
+{
+"input": "ﾞa",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾞa"
+},
+{
+"input": "ヵア＜Zえぁホ9━",
+"args": {
+"mode": "NFC"
+},
+"expected": "ヵア＜Zえぁホ9ー"
+},
+{
+"input": "ﾐ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾐ"
+},
+{
+"input": "ん＋ＬqB‑　@｜ｽｋ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ん＋ＬqB-　@｜ｽｋ"
+},
+{
+"input": "でダﾘっﾒホAタDpもホ",
+"args": {
+"mode": "NFC"
+},
+"expected": "でダﾘっﾒホAタDpもホ"
+},
+{
+"input": "５ﾔパゥ;～₋",
+"args": {
+"mode": "NFC"
+},
+"expected": "５ﾔパゥ;ー-"
+},
+{
+"input": "]ゕ]ゾ˗ボ",
+"args": {
+"mode": "NFC"
+},
+"expected": "]ゕ]ゾ-ボ"
+},
+{
+"input": "んク｝3ヒ",
+"args": {
+"mode": "NFC"
+},
+"expected": "んク｝3ヒ"
+},
+{
+"input": "ﾁ～わｅ━ャNゼ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾁーわｅーャNゼ"
+},
+{
+"input": "ｹ～チコざヮルﾔルゖｲ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｹーチコざヮルﾔルゖｲ"
+},
+{
+"input": "ぜなo",
+"args": {
+"mode": "NFC"
+},
+"expected": "ぜなo"
+},
+{
+"input": "＊ざ＇４ぁ|ﾜ",
+"args": {
+"mode": "NFC"
+},
+"expected": "＊ざ＇４ぁ|ﾜ"
+},
+{
+"input": "｛ゝ~＠Hぼﾐちペ＠tq",
+"args": {
+"mode": "NFC"
+},
+"expected": "｛ゝ~＠Hぼﾐちペ＠tq"
+},
+{
+"input": "ｾﾆを＂y「jみ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｾﾆを＂y「jみ"
+},
+{
+"input": "－z",
+"args": {
+"mode": "NFC"
+},
+"expected": "ーz"
+},
+{
+"input": "（Bﾐ",
+"args": {
+"mode": "NFC"
+},
+"expected": "（Bﾐ"
+},
+{
+"input": "ｇ＝アぅ＊一－ＹN%：",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｇ＝アぅ＊一ーＹN%："
+},
+{
+"input": "と｀ヶQ‑;w!ZＣＮ\\",
+"args": {
+"mode": "NFC"
+},
+"expected": "と｀ヶQ-;w!ZＣＮ\\"
+},
+{
+"input": "ｉiｰ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｉiｰ"
+},
+{
+"input": "J~Dｷﾇ６Ｄc",
+"args": {
+"mode": "NFC"
+},
+"expected": "J~Dｷﾇ６Ｄc"
+},
+{
+"input": "ヶﾞざぼ＊Ｒアイポ．ｉ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ヶﾞざぼ＊Ｒアイポ．ｉ"
+},
+{
+"input": "ﾌでNぴやごＷベぇﾓjユ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾌでNぴやごＷベぇﾓjユ"
+},
+{
+"input": "グ？＠",
+"args": {
+"mode": "NFC"
+},
+"expected": "グ？＠"
+},
+{
+"input": "ドｿマｼ？ウ．プけ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ドｿマｼ？ウ．プけ"
+},
+{
+"input": "ｵ\\　ねヴし",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｵ\\　ねヴし"
+},
+{
+"input": "ピ８",
+"args": {
+"mode": "NFC"
+},
+"expected": "ピ８"
+},
+{
+"input": ".ｋｚ!ﾛ｛｡bま",
+"args": {
+"mode": "NFC"
+},
+"expected": ".ｋｚ!ﾛ｛｡bま"
+},
+{
+"input": "くァＧぜ0ガl",
+"args": {
+"mode": "NFC"
+},
+"expected": "くァＧぜ0ガl"
+},
+{
+"input": "｛ｃハﾜ",
+"args": {
+"mode": "NFC"
+},
+"expected": "｛ｃハﾜ"
+},
+{
+"input": "でｍ｝",
+"args": {
+"mode": "NFC"
+},
+"expected": "でｍ｝"
+},
+{
+"input": "とふにﾚ0；ｇ;-＜",
+"args": {
+"mode": "NFC"
+},
+"expected": "とふにﾚ0；ｇ;-＜"
+},
+{
+"input": "9",
+"args": {
+"mode": "NFC"
+},
+"expected": "9"
+},
+{
+"input": "，｢パ巴1ロ［ｖロ＠",
+"args": {
+"mode": "NFC"
+},
+"expected": "，｢パ巴1ロ［ｖロ＠"
+},
+{
+"input": "ゑ#F^ヱﾆゆ４",
+"args": {
+"mode": "NFC"
+},
+"expected": "ゑ#F^ヱﾆゆ４"
+},
+{
+"input": "]くゝｼほ.そl",
+"args": {
+"mode": "NFC"
+},
+"expected": "]くゝｼほ.そl"
+},
+{
+"input": "＝ＴざY<U?%かょ｣;",
+"args": {
+"mode": "NFC"
+},
+"expected": "＝ＴざY<U?%かょ｣;"
+},
+{
+"input": "．ﾃヲ{kj",
+"args": {
+"mode": "NFC"
+},
+"expected": "．ﾃヲ{kj"
+},
+{
+"input": "ヺトﾌマぴな，3",
+"args": {
+"mode": "NFC"
+},
+"expected": "ヺトﾌマぴな，3"
+},
+{
+"input": "ｋ'",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｋ'"
+},
+{
+"input": "2—1ヲｊＶュＳ",
+"args": {
+"mode": "NFC"
+},
+"expected": "2ー1ヲｊＶュＳ"
+},
+{
+"input": "ゾざナ０",
+"args": {
+"mode": "NFC"
+},
+"expected": "ゾざナ０"
+},
+{
+"input": "ｓＬ一～Ｅ%ザ\"‑#ﾄね",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｓＬ一ーＥ%ザ\"-#ﾄね"
+},
+{
+"input": "クｘあぐバﾖ＜{",
+"args": {
+"mode": "NFC"
+},
+"expected": "クｘあぐバﾖ＜{"
+},
+{
+"input": "ボヸ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ボヸ"
+},
+{
+"input": "—Yっﾓ％アゅマェ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ーYっﾓ％アゅマェ"
+},
+{
+"input": "Ｖ@８5ﾅPヰ“",
+"args": {
+"mode": "NFC"
+},
+"expected": "Ｖ@８5ﾅPヰ\""
+},
+{
+"input": "!",
+"args": {
+"mode": "NFC"
+},
+"expected": "!"
+},
+{
+"input": "ワネﾍaひｎわｯビるぇ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ワネﾍaひｎわｯビるぇ"
+},
+{
+"input": "ゝれwＬP”ﾘじ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ゝれwＬP\"ﾘじ"
+},
+{
+"input": "ｋ2グやﾂ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｋ2グやﾂ"
+},
+{
+"input": "Ｕ？,ねｱて",
+"args": {
+"mode": "NFC"
+},
+"expected": "Ｕ？,ねｱて"
+},
+{
+"input": "Z4f//ヵぷあ=",
+"args": {
+"mode": "NFC"
+},
+"expected": "Z4f//ヵぷあ="
+},
+{
+"input": "ｪ～ｵＺ`64じ—こ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｪーｵＺ`64じーこ"
+},
+{
+"input": "コ＃ツヅ",
+"args": {
+"mode": "NFC"
+},
+"expected": "コ＃ツヅ"
+},
+{
+"input": "Ｓ",
+"args": {
+"mode": "NFC"
+},
+"expected": "Ｓ"
+},
+{
+"input": "ﾕ֊ヵ%シ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾕ-ヵ%シ"
+},
+{
+"input": "p％,だジ",
+"args": {
+"mode": "NFC"
+},
+"expected": "p％,だジ"
+},
+{
+"input": "ｓﾅ％ノ７て]チcー",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｓﾅ％ノ７て]チcー"
+},
+{
+"input": "キブしﾟナｨ＃",
+"args": {
+"mode": "NFC"
+},
+"expected": "キブしﾟナｨ＃"
+},
+{
+"input": "ぬゖGＤ／パャピ*ｒ>",
+"args": {
+"mode": "NFC"
+},
+"expected": "ぬゖGＤ／パャピ*ｒ>"
+},
+{
+"input": "べＴ，＾一ｄ",
+"args": {
+"mode": "NFC"
+},
+"expected": "べＴ，＾一ｄ"
+},
+{
+"input": "げも“シrQWぁあゐケ",
+"args": {
+"mode": "NFC"
+},
+"expected": "げも\"シrQWぁあゐケ"
+},
+{
+"input": "＼",
+"args": {
+"mode": "NFC"
+},
+"expected": "＼"
+},
+{
+"input": "？いubテUCぁ",
+"args": {
+"mode": "NFC"
+},
+"expected": "？いubテUCぁ"
+},
+{
+"input": "タ}Bゕ−",
+"args": {
+"mode": "NFC"
+},
+"expected": "タ}Bゕ-"
+},
+{
+"input": "ヒー．ピプエ9ゔほ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ヒー．ピプエ9ゔほ"
+},
+{
+"input": "モCｖム&ク７ﾍ",
+"args": {
+"mode": "NFC"
+},
+"expected": "モCｖム&ク７ﾍ"
+},
+{
+"input": "ﾛィQｙ゛ク",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾛィQｙ゛ク"
+},
+{
+"input": "｜}ヲﾘハｘｼすＵシｬげ",
+"args": {
+"mode": "NFC"
+},
+"expected": "｜}ヲﾘハｘｼすＵシｬげ"
+},
+{
+"input": "ヲ？‐ｂソ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ヲ？-ｂソ"
+},
+{
+"input": "せレ⁃はＳ）]Nズ",
+"args": {
+"mode": "NFC"
+},
+"expected": "せレ-はＳ）]Nズ"
+},
+{
+"input": "ゲ５vｌベぉＧｏムゥが",
+"args": {
+"mode": "NFC"
+},
+"expected": "ゲ５vｌベぉＧｏムゥが"
+},
+{
+"input": "タ",
+"args": {
+"mode": "NFC"
+},
+"expected": "タ"
+},
+{
+"input": "ぢ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ぢ"
+},
+{
+"input": "て～ﾊｚX7\\＝ﾅ",
+"args": {
+"mode": "NFC"
+},
+"expected": "てーﾊｚX7\\＝ﾅ"
+},
+{
+"input": "ﾏヵ1",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾏヵ1"
+},
+{
+"input": "ﾂべヨ–",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾂべヨ-"
+},
+{
+"input": "｡B＾ﾉア4ヮQ`ホソｳ",
+"args": {
+"mode": "NFC"
+},
+"expected": "｡B＾ﾉア4ヮQ`ホソｳ"
+},
+{
+"input": "Gヶュ〜t～ﾛR",
+"args": {
+"mode": "NFC"
+},
+"expected": "GヶューtーﾛR"
+},
+{
+"input": "˗”８デ＋ツ／ョＹ",
+"args": {
+"mode": "NFC"
+},
+"expected": "-\"８デ＋ツ／ョＹ"
+},
+{
+"input": "﹣”B",
+"args": {
+"mode": "NFC"
+},
+"expected": "ー\"B"
+},
+{
+"input": "ゑ3ンﾑガ–ぎたヰ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ゑ3ンﾑガ-ぎたヰ"
+},
+{
+"input": "う\\－i＼７ﾋおＹ",
+"args": {
+"mode": "NFC"
+},
+"expected": "う\\ーi＼７ﾋおＹ"
+},
+{
+"input": "ベヘーx4ガ－ﾓＯ‒",
+"args": {
+"mode": "NFC"
+},
+"expected": "ベヘーx4ガーﾓＯ-"
+},
+{
+"input": "D",
+"args": {
+"mode": "NFC"
+},
+"expected": "D"
+},
+{
+"input": "n２まｍCK１じユN",
+"args": {
+"mode": "NFC"
+},
+"expected": "n２まｍCK１じユN"
+},
+{
+"input": "せヂuXで",
+"args": {
+"mode": "NFC"
+},
+"expected": "せヂuXで"
+},
+{
+"input": "ｮ゛Xｕ8;CTぱﾛｻj",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｮ゛Xｕ8;CTぱﾛｻj"
+},
+{
+"input": "マＭＤぉ",
+"args": {
+"mode": "NFC"
+},
+"expected": "マＭＤぉ"
+},
+{
+"input": "さモソ＋ヒゅ(ｷい",
+"args": {
+"mode": "NFC"
+},
+"expected": "さモソ＋ヒゅ(ｷい"
+},
+{
+"input": "ぢいが７ヵLﾗパﾖ：D",
+"args": {
+"mode": "NFC"
+},
+"expected": "ぢいが７ヵLﾗパﾖ：D"
+},
+{
+"input": "ﾂハ;関０",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾂハ;関０"
+},
+{
+"input": "+ゖ＆ｖウＴあ",
+"args": {
+"mode": "NFC"
+},
+"expected": "+ゖ＆ｖウＴあ"
+},
+{
+"input": "ﾌプｧﾏ｡ず0，ｉ、わゃ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾌプｧﾏ｡ず0，ｉ、わゃ"
+},
+{
+"input": "ｆc",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｆc"
+},
+{
+"input": "＃ガじd月ｗＨゅみｗ？",
+"args": {
+"mode": "NFC"
+},
+"expected": "＃ガじd月ｗＨゅみｗ？"
+},
+{
+"input": "ｃ^uﾟj霞ｪあぜ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｃ^uﾟj霞ｪあぜ"
+},
+{
+"input": "ク",
+"args": {
+"mode": "NFC"
+},
+"expected": "ク"
+},
+{
+"input": "B",
+"args": {
+"mode": "NFC"
+},
+"expected": "B"
+},
+{
+"input": "B（",
+"args": {
+"mode": "NFC"
+},
+"expected": "B（"
+},
+{
+"input": "ギねＫめ~ィぇＡびひt─",
+"args": {
+"mode": "NFC"
+},
+"expected": "ギねＫめ~ィぇＡびひtー"
+},
+{
+"input": "％Ｈﾟツみｘギエヌ[「-",
+"args": {
+"mode": "NFC"
+},
+"expected": "％Ｈﾟツみｘギエヌ[「-"
+},
+{
+"input": "Lんｽゾ ｺ｡﹣ダゐ",
+"args": {
+"mode": "NFC"
+},
+"expected": "Lんｽゾ ｺ｡ーダゐ"
+},
+{
+"input": "～C",
+"args": {
+"mode": "NFC"
+},
+"expected": "ーC"
+},
+{
+"input": "ゔ「",
+"args": {
+"mode": "NFC"
+},
+"expected": "ゔ「"
+},
+{
+"input": "ﾞＴぼレ*ブﾄ＆よ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾞＴぼレ*ブﾄ＆よ"
+},
+{
+"input": "ねOイoリズｗ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ねOイoリズｗ"
+},
+{
+"input": "Jぁ=Ｄ＼",
+"args": {
+"mode": "NFC"
+},
+"expected": "Jぁ=Ｄ＼"
+},
+{
+"input": "ガヮTヌ＂",
+"args": {
+"mode": "NFC"
+},
+"expected": "ガヮTヌ＂"
+},
+{
+"input": ")ｧJﾕゕ―ー+る“",
+"args": {
+"mode": "NFC"
+},
+"expected": ")ｧJﾕゕ-ー+る\""
+},
+{
+"input": "」ﾉｻ一ｷｌ〜､",
+"args": {
+"mode": "NFC"
+},
+"expected": "」ﾉｻ一ｷｌー､"
+},
+{
+"input": "ａe",
+"args": {
+"mode": "NFC"
+},
+"expected": "ａe"
+},
+{
+"input": "ﾍ一だてＱ‒“エモｈ&",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾍ一だてＱ-\"エモｈ&"
+},
+{
+"input": "ぬキGせおコｗ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ぬキGせおコｗ"
+},
+{
+"input": "i",
+"args": {
+"mode": "NFC"
+},
+"expected": "i"
+},
+{
+"input": "ぽゖアょﾉＳIクａｹし＝",
+"args": {
+"mode": "NFC"
+},
+"expected": "ぽゖアょﾉＳIクａｹし＝"
+},
+{
+"input": "Ｍび",
+"args": {
+"mode": "NFC"
+},
+"expected": "Ｍび"
+},
+{
+"input": "AｚヹＫケペlsぢれ%ャ",
+"args": {
+"mode": "NFC"
+},
+"expected": "AｚヹＫケペlsぢれ%ャ"
+},
+{
+"input": "aｗ｣ｋ０ニ",
+"args": {
+"mode": "NFC"
+},
+"expected": "aｗ｣ｋ０ニ"
+},
+{
+"input": "。ヨｐＹ",
+"args": {
+"mode": "NFC"
+},
+"expected": "。ヨｐＹ"
+},
+{
+"input": "ゥぷ」ｮｅv＾のkのﾔ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ゥぷ」ｮｅv＾のkのﾔ"
+},
+{
+"input": "uＯkﾖ，゛％ﾆ",
+"args": {
+"mode": "NFC"
+},
+"expected": "uＯkﾖ，゛％ﾆ"
+},
+{
+"input": "ダﾓ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ダﾓ"
+},
+{
+"input": "─‑ヷ「ツt:rヹ'",
+"args": {
+"mode": "NFC"
+},
+"expected": "ー-ヷ「ツt:rヹ'"
+},
+{
+"input": "－n$xヮ<Wﾕ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ーn$xヮ<Wﾕ"
+},
+{
+"input": "cゑルみタ",
+"args": {
+"mode": "NFC"
+},
+"expected": "cゑルみタ"
+},
+{
+"input": "０7Nﾚh",
+"args": {
+"mode": "NFC"
+},
+"expected": "０7Nﾚh"
+},
+{
+"input": "ﾞnジボか｢ガﾝｊ−^",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾞnジボか｢ガﾝｊ-^"
+},
+{
+"input": "タケズに",
+"args": {
+"mode": "NFC"
+},
+"expected": "タケズに"
+},
+{
+"input": "Ｏ",
+"args": {
+"mode": "NFC"
+},
+"expected": "Ｏ"
+},
+{
+"input": "ｂﾐ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｂﾐ"
+},
+{
+"input": "パ",
+"args": {
+"mode": "NFC"
+},
+"expected": "パ"
+},
+{
+"input": "リぐ{べぺ！＂ﾀ",
+"args": {
+"mode": "NFC"
+},
+"expected": "リぐ{べぺ！＂ﾀ"
+},
+{
+"input": "ゲ_ば₋、ｏＷｙ‐c",
+"args": {
+"mode": "NFC"
+},
+"expected": "ゲ_ば-、ｏＷｙ-c"
+},
+{
+"input": "ｧア７Tｧゃｊぇとぴぢ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｧア７Tｧゃｊぇとぴぢ"
+},
+{
+"input": "ぜサi$ウけ霞ねｊ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ぜサi$ウけ霞ねｊ"
+},
+{
+"input": "はっｹエFﾇじ",
+"args": {
+"mode": "NFC"
+},
+"expected": "はっｹエFﾇじ"
+},
+{
+"input": "qパｶPTヲゴf",
+"args": {
+"mode": "NFC"
+},
+"expected": "qパｶPTヲゴf"
+},
+{
+"input": "シｩ",
+"args": {
+"mode": "NFC"
+},
+"expected": "シｩ"
+},
+{
+"input": "ａわ7０ヂ|ぜN",
+"args": {
+"mode": "NFC"
+},
+"expected": "ａわ7０ヂ|ぜN"
+},
+{
+"input": "－ﾔせ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ーﾔせ"
+},
+{
+"input": ">ふｘｍＤz",
+"args": {
+"mode": "NFC"
+},
+"expected": ">ふｘｍＤz"
+},
+{
+"input": "@エｌ",
+"args": {
+"mode": "NFC"
+},
+"expected": "@エｌ"
+},
+{
+"input": "ﾏギﾎ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾏギﾎ"
+},
+{
+"input": "ズ)ゝｳﾑ６",
+"args": {
+"mode": "NFC"
+},
+"expected": "ズ)ゝｳﾑ６"
+},
+{
+"input": "(＃ガ.ざﾔゞ",
+"args": {
+"mode": "NFC"
+},
+"expected": "(＃ガ.ざﾔゞ"
+},
+{
+"input": "＠━ヵヵンかムｶぞペSｧ",
+"args": {
+"mode": "NFC"
+},
+"expected": "＠ーヵヵンかムｶぞペSｧ"
+},
+{
+"input": "げ",
+"args": {
+"mode": "NFC"
+},
+"expected": "げ"
+},
+{
+"input": "5―ｦヸ＃",
+"args": {
+"mode": "NFC"
+},
+"expected": "5-ｦヸ＃"
+},
+{
+"input": "―˗０どﾕＯKヤhエゑx",
+"args": {
+"mode": "NFC"
+},
+"expected": "--０どﾕＯKヤhエゑx"
+},
+{
+"input": "メウチべＲンシｎMぴｶ",
+"args": {
+"mode": "NFC"
+},
+"expected": "メウチべＲンシｎMぴｶ"
+},
+{
+"input": "Ｌ＊Ｎ",
+"args": {
+"mode": "NFC"
+},
+"expected": "Ｌ＊Ｎ"
+},
+{
+"input": "くＶ[e",
+"args": {
+"mode": "NFC"
+},
+"expected": "くＶ[e"
+},
+{
+"input": "ｋ.ﾁン",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｋ.ﾁン"
+},
+{
+"input": "キ７i:",
+"args": {
+"mode": "NFC"
+},
+"expected": "キ７i:"
+},
+{
+"input": "｡Cヵ］オﾚＳ2i",
+"args": {
+"mode": "NFC"
+},
+"expected": "｡Cヵ］オﾚＳ2i"
+},
+{
+"input": "ｽ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｽ"
+},
+{
+"input": "Z",
+"args": {
+"mode": "NFC"
+},
+"expected": "Z"
+},
+{
+"input": "ネｳｴ。４｛",
+"args": {
+"mode": "NFC"
+},
+"expected": "ネｳｴ。４｛"
+},
+{
+"input": "も～ぽﾆ}０ケうヮ／A",
+"args": {
+"mode": "NFC"
+},
+"expected": "もーぽﾆ}０ケうヮ／A"
+},
+{
+"input": "ｼｽ”",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｼｽ\""
+},
+{
+"input": "ｚ‑ソ。iみaざキt",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｚ-ソ。iみaざキt"
+},
+{
+"input": "？ﾇグゴＶのナｈデw",
+"args": {
+"mode": "NFC"
+},
+"expected": "？ﾇグゴＶのナｈデw"
+},
+{
+"input": "ヘMＣと？、",
+"args": {
+"mode": "NFC"
+},
+"expected": "ヘMＣと？、"
+},
+{
+"input": "ﾅＦヵぬケン",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾅＦヵぬケン"
+},
+{
+"input": "ぉpペゴ,ｭﾛセﾐ2",
+"args": {
+"mode": "NFC"
+},
+"expected": "ぉpペゴ,ｭﾛセﾐ2"
+},
+{
+"input": "ごツ(ヲﾇ＇ヴテ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ごツ(ヲﾇ＇ヴテ"
+},
+{
+"input": "5ﾉ",
+"args": {
+"mode": "NFC"
+},
+"expected": "5ﾉ"
+},
+{
+"input": "Ｕｫｖ",
+"args": {
+"mode": "NFC"
+},
+"expected": "Ｕｫｖ"
+},
+{
+"input": "レ［ﾊUクﾆﾟノUｃ",
+"args": {
+"mode": "NFC"
+},
+"expected": "レ［ﾊUクﾆﾟノUｃ"
+},
+{
+"input": "Nミ[＊9７４‑Ｍ",
+"args": {
+"mode": "NFC"
+},
+"expected": "Nミ[＊9７４-Ｍ"
+},
+{
+"input": "かｑグ”メ)ヰdワ",
+"args": {
+"mode": "NFC"
+},
+"expected": "かｑグ\"メ)ヰdワ"
+},
+{
+"input": "ドゃ^／",
+"args": {
+"mode": "NFC"
+},
+"expected": "ドゃ^／"
+},
+{
+"input": "スY“もﾕごl",
+"args": {
+"mode": "NFC"
+},
+"expected": "スY\"もﾕごl"
+},
+{
+"input": "ゎゞﾁｦ」ａ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ゎゞﾁｦ」ａ"
+},
+{
+"input": "ヒ*ワﾐOっキｍ{ﾚホ＊",
+"args": {
+"mode": "NFC"
+},
+"expected": "ヒ*ワﾐOっキｍ{ﾚホ＊"
+},
+{
+"input": "Ｗェ0ばhだ֊[V}～［",
+"args": {
+"mode": "NFC"
+},
+"expected": "Ｗェ0ばhだ-[V}ー［"
+},
+{
+"input": "ギ‐ゔ＠5Dッ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ギ-ゔ＠5Dッ"
+},
+{
+"input": "ＢぺＵＭ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ＢぺＵＭ"
+},
+{
+"input": "t－。ｬcb",
+"args": {
+"mode": "NFC"
+},
+"expected": "tー。ｬcb"
+},
+{
+"input": "Jエ#トＢＸヴRｏ",
+"args": {
+"mode": "NFC"
+},
+"expected": "Jエ#トＢＸヴRｏ"
+},
+{
+"input": "ペマ&1ｊプ＃",
+"args": {
+"mode": "NFC"
+},
+"expected": "ペマ&1ｊプ＃"
+},
+{
+"input": "ォろぽ＜7ずワ%",
+"args": {
+"mode": "NFC"
+},
+"expected": "ォろぽ＜7ずワ%"
+},
+{
+"input": "ヮＳ］ｐゅヹﾕン",
+"args": {
+"mode": "NFC"
+},
+"expected": "ヮＳ］ｐゅヹﾕン"
+},
+{
+"input": "ｫﾞど",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｫﾞど"
+},
+{
+"input": "がぼＪフチ\\アわ8ケミ",
+"args": {
+"mode": "NFC"
+},
+"expected": "がぼＪフチ\\アわ8ケミ"
+},
+{
+"input": "プぐぞち–",
+"args": {
+"mode": "NFC"
+},
+"expected": "プぐぞち-"
+},
+{
+"input": "！ﾐｅサｅブ＆ＢHゔ",
+"args": {
+"mode": "NFC"
+},
+"expected": "！ﾐｅサｅブ＆ＢHゔ"
+},
+{
+"input": "Ｏpサ＊ヱぢﾚ",
+"args": {
+"mode": "NFC"
+},
+"expected": "Ｏpサ＊ヱぢﾚ"
+},
+{
+"input": "（Ｘご",
+"args": {
+"mode": "NFC"
+},
+"expected": "（Ｘご"
+},
+{
+"input": "＇エ",
+"args": {
+"mode": "NFC"
+},
+"expected": "＇エ"
+},
+{
+"input": "ぁﾗキｺ，　ＫVカグ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ぁﾗキｺ，　ＫVカグ"
+},
+{
+"input": "＃ﾕｒﾛっ・｛",
+"args": {
+"mode": "NFC"
+},
+"expected": "＃ﾕｒﾛっ・｛"
+},
+{
+"input": "やイぉぺn˗ｍ{ォ",
+"args": {
+"mode": "NFC"
+},
+"expected": "やイぉぺn-ｍ{ォ"
+},
+{
+"input": "‑ぶワヮＪ-ベ",
+"args": {
+"mode": "NFC"
+},
+"expected": "-ぶワヮＪ-ベ"
+},
+{
+"input": "ﾔ]タ｝aヺ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾔ]タ｝aヺ"
+},
+{
+"input": "˗ぢ　Ｔごｩ",
+"args": {
+"mode": "NFC"
+},
+"expected": "-ぢ　Ｔごｩ"
+},
+{
+"input": "２ア1rビワl0",
+"args": {
+"mode": "NFC"
+},
+"expected": "２ア1rビワl0"
+},
+{
+"input": "‑'ヨ",
+"args": {
+"mode": "NFC"
+},
+"expected": "-'ヨ"
+},
+{
+"input": "―ラＶけｾ˗ぞギヶ",
+"args": {
+"mode": "NFC"
+},
+"expected": "-ラＶけｾ-ぞギヶ"
+},
+{
+"input": "〜ぼスPX",
+"args": {
+"mode": "NFC"
+},
+"expected": "ーぼスPX"
+},
+{
+"input": "エ。",
+"args": {
+"mode": "NFC"
+},
+"expected": "エ。"
+},
+{
+"input": "あ",
+"args": {
+"mode": "NFC"
+},
+"expected": "あ"
+},
+{
+"input": "パｾ",
+"args": {
+"mode": "NFC"
+},
+"expected": "パｾ"
+},
+{
+"input": "らE－ゆ・ＶﾗVゞ",
+"args": {
+"mode": "NFC"
+},
+"expected": "らEーゆ・ＶﾗVゞ"
+},
+{
+"input": "Lw］yumゖ",
+"args": {
+"mode": "NFC"
+},
+"expected": "Lw］yumゖ"
+},
+{
+"input": "ｙ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｙ"
+},
+{
+"input": "ｒH＾ｯｊＩｯFとｔＬ>",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｒH＾ｯｊＩｯFとｔＬ>"
+},
+{
+"input": "ｺやmが－セモぜ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｺやmがーセモぜ"
+},
+{
+"input": "ｨラ一Pぃサ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｨラ一Pぃサ"
+},
+{
+"input": "'﹣ヲｑﾋヶＱAヺュ",
+"args": {
+"mode": "NFC"
+},
+"expected": "'ーヲｑﾋヶＱAヺュ"
+},
+{
+"input": "Ｆヮぽ［ｪ＆ほ”#s!､",
+"args": {
+"mode": "NFC"
+},
+"expected": "Ｆヮぽ［ｪ＆ほ\"#s!､"
+},
+{
+"input": "“ﾜ＿関つ７５プヵ１ｂ",
+"args": {
+"mode": "NFC"
+},
+"expected": "\"ﾜ＿関つ７５プヵ１ｂ"
+},
+{
+"input": "ゅ2ｧーcＦSめ月4",
+"args": {
+"mode": "NFC"
+},
+"expected": "ゅ2ｧーcＦSめ月4"
+},
+{
+"input": "月ｧｷｽヱQダボＧＲ",
+"args": {
+"mode": "NFC"
+},
+"expected": "月ｧｷｽヱQダボＧＲ"
+},
+{
+"input": "ｄ「ﾍ１ｅドソ,ぢ⁻ﾂｔ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｄ「ﾍ１ｅドソ,ぢ-ﾂｔ"
+},
+{
+"input": "う；",
+"args": {
+"mode": "NFC"
+},
+"expected": "う；"
+},
+{
+"input": "｣＠ヶめぁヰレＭ\"ヒ",
+"args": {
+"mode": "NFC"
+},
+"expected": "｣＠ヶめぁヰレＭ\"ヒ"
+},
+{
+"input": "たゆａＧゔ",
+"args": {
+"mode": "NFC"
+},
+"expected": "たゆａＧゔ"
+},
+{
+"input": "g",
+"args": {
+"mode": "NFC"
+},
+"expected": "g"
+},
+{
+"input": "tすぞﾊ、ｓＺｓ+V",
+"args": {
+"mode": "NFC"
+},
+"expected": "tすぞﾊ、ｓＺｓ+V"
+},
+{
+"input": "がヶこゴ",
+"args": {
+"mode": "NFC"
+},
+"expected": "がヶこゴ"
+},
+{
+"input": "゛ﾟ７ｏォＭ.",
+"args": {
+"mode": "NFC"
+},
+"expected": "゛ﾟ７ｏォＭ."
+},
+{
+"input": "ァ\"クんタが＠ゼぅへ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ァ\"クんタが＠ゼぅへ"
+},
+{
+"input": "わiﾊゖ",
+"args": {
+"mode": "NFC"
+},
+"expected": "わiﾊゖ"
+},
+{
+"input": "_ｱ",
+"args": {
+"mode": "NFC"
+},
+"expected": "_ｱ"
+},
+{
+"input": "ﾁプをペばＲエ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾁプをペばＲエ"
+},
+{
+"input": "むiがぺｕモジぉ",
+"args": {
+"mode": "NFC"
+},
+"expected": "むiがぺｕモジぉ"
+},
+{
+"input": "–mスっとa",
+"args": {
+"mode": "NFC"
+},
+"expected": "-mスっとa"
+},
+{
+"input": "ｺぜnＲきる＃＄ボ〜ﾃ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｺぜnＲきる＃＄ボーﾃ"
+},
+{
+"input": "ｻx",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｻx"
+},
+{
+"input": "Dﾍｐａルホ｀｛のｷ",
+"args": {
+"mode": "NFC"
+},
+"expected": "Dﾍｐａルホ｀｛のｷ"
+},
+{
+"input": "ｩ━ﾔ５ぉz_a",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｩーﾔ５ぉz_a"
+},
+{
+"input": "Ｓげﾊ",
+"args": {
+"mode": "NFC"
+},
+"expected": "Ｓげﾊ"
+},
+{
+"input": "ｯヷ2ＮＯﾞヸz=ヮ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｯヷ2ＮＯﾞヸz=ヮ"
+},
+{
+"input": "ｑ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｑ"
+},
+{
+"input": "とアi",
+"args": {
+"mode": "NFC"
+},
+"expected": "とアi"
+},
+{
+"input": "よﾉ！の{ヸａｧ",
+"args": {
+"mode": "NFC"
+},
+"expected": "よﾉ！の{ヸａｧ"
+},
+{
+"input": "?ネＨ(べポ｣こソ－ｫ`",
+"args": {
+"mode": "NFC"
+},
+"expected": "?ネＨ(べポ｣こソーｫ`"
+},
+{
+"input": "ペンり",
+"args": {
+"mode": "NFC"
+},
+"expected": "ペンり"
+},
+{
+"input": "ｭゑａ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｭゑａ"
+},
+{
+"input": "ッo'べＬﾑｸィっケわx",
+"args": {
+"mode": "NFC"
+},
+"expected": "ッo'べＬﾑｸィっケわx"
+},
+{
+"input": "ｧ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｧ"
+},
+{
+"input": "ﾙﾊqー−‐｜",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾙﾊqー--｜"
+},
+{
+"input": "ぜHとだ＆かゴ１ＮコｬＡ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ぜHとだ＆かゴ１ＮコｬＡ"
+},
+{
+"input": "らとザョl",
+"args": {
+"mode": "NFC"
+},
+"expected": "らとザョl"
+},
+{
+"input": "ヶ2＇の⁃ムﾉｽ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ヶ2＇の-ムﾉｽ"
+},
+{
+"input": "ヰれ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ヰれ"
+},
+{
+"input": "ﾔごＵ、ガI<［",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾔごＵ、ガI<［"
+},
+{
+"input": "ラKワピむ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ラKワピむ"
+},
+{
+"input": "ｚヌョクｴァ」さｹｷ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｚヌョクｴァ」さｹｷ"
+},
+{
+"input": "ギ|",
+"args": {
+"mode": "NFC"
+},
+"expected": "ギ|"
+},
+{
+"input": "う１？֊Wデ巴ぢヵﾍoざ",
+"args": {
+"mode": "NFC"
+},
+"expected": "う１？-Wデ巴ぢヵﾍoざ"
+},
+{
+"input": "｣ﾃＮOIｔｳねd",
+"args": {
+"mode": "NFC"
+},
+"expected": "｣ﾃＮOIｔｳねd"
+},
+{
+"input": "ﾞ＼",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾞ＼"
+},
+{
+"input": ".ｙば6֊＋ｆｂWナソ‑",
+"args": {
+"mode": "NFC"
+},
+"expected": ".ｙば6-＋ｆｂWナソ-"
+},
+{
+"input": "y",
+"args": {
+"mode": "NFC"
+},
+"expected": "y"
+},
+{
+"input": "Ｋﾚぅxぉ",
+"args": {
+"mode": "NFC"
+},
+"expected": "Ｋﾚぅxぉ"
+},
+{
+"input": "ゝヨｙｊ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ゝヨｙｊ"
+},
+{
+"input": "ｘＹ˗アﾇ!きｏ`",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｘＹ-アﾇ!きｏ`"
+},
+{
+"input": "ｵザﾓポ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｵザﾓポ"
+},
+{
+"input": "えシw3/ヨグ－・ぃべ霞",
+"args": {
+"mode": "NFC"
+},
+"expected": "えシw3/ヨグー・ぃべ霞"
+},
+{
+"input": "⁃`ぉマィ関ｳれ］２８",
+"args": {
+"mode": "NFC"
+},
+"expected": "-`ぉマィ関ｳれ］２８"
+},
+{
+"input": "．ｸｎ7Ｍ>ｪ8カニﾚ",
+"args": {
+"mode": "NFC"
+},
+"expected": "．ｸｎ7Ｍ>ｪ8カニﾚ"
+},
+{
+"input": "てそ6ｍ",
+"args": {
+"mode": "NFC"
+},
+"expected": "てそ6ｍ"
+},
+{
+"input": "rｰＩ_",
+"args": {
+"mode": "NFC"
+},
+"expected": "rｰＩ_"
+},
+{
+"input": "ヶク",
+"args": {
+"mode": "NFC"
+},
+"expected": "ヶク"
+},
+{
+"input": "そぁ＜ねも／ﾐ%マヸｦペ",
+"args": {
+"mode": "NFC"
+},
+"expected": "そぁ＜ねも／ﾐ%マヸｦペ"
+},
+{
+"input": "‐ｵせﾇ0ヺmモ－ゎ3い",
+"args": {
+"mode": "NFC"
+},
+"expected": "-ｵせﾇ0ヺmモーゎ3い"
+},
+{
+"input": "ゼRﾇ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ゼRﾇ"
+},
+{
+"input": "–&ヰれOｘセ＃",
+"args": {
+"mode": "NFC"
+},
+"expected": "-&ヰれOｘセ＃"
+},
+{
+"input": "ーぜ4<リjろ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ーぜ4<リjろ"
+},
+{
+"input": "ゥｫォぢ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ゥｫォぢ"
+},
+{
+"input": "％fAclチ",
+"args": {
+"mode": "NFC"
+},
+"expected": "％fAclチ"
+},
+{
+"input": "─う#",
+"args": {
+"mode": "NFC"
+},
+"expected": "ーう#"
+},
+{
+"input": "OキＡｵ2ヵA",
+"args": {
+"mode": "NFC"
+},
+"expected": "OキＡｵ2ヵA"
+},
+{
+"input": "ゑ＠ミ1Ｌヶヅ─7g",
+"args": {
+"mode": "NFC"
+},
+"expected": "ゑ＠ミ1Ｌヶヅー7g"
+},
+{
+"input": "バ–‒",
+"args": {
+"mode": "NFC"
+},
+"expected": "バ--"
+},
+{
+"input": " ｿ˗ヷ～ヅゞＸ/Ｂグ",
+"args": {
+"mode": "NFC"
+},
+"expected": " ｿ-ヷーヅゞＸ/Ｂグ"
+},
+{
+"input": "とあわふﾉ４ン",
+"args": {
+"mode": "NFC"
+},
+"expected": "とあわふﾉ４ン"
+},
+{
+"input": "く",
+"args": {
+"mode": "NFC"
+},
+"expected": "く"
+},
+{
+"input": "ぉ・NモＭぷタヲ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ぉ・NモＭぷタヲ"
+},
+{
+"input": "｣ボちべ",
+"args": {
+"mode": "NFC"
+},
+"expected": "｣ボちべ"
+},
+{
+"input": "ゕ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ゕ"
+},
+{
+"input": "プぅｰネ]S",
+"args": {
+"mode": "NFC"
+},
+"expected": "プぅｰネ]S"
+},
+{
+"input": "ゃヴｸ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ゃヴｸ"
+},
+{
+"input": "ぢｋ＇ナＯぴよ｣",
+"args": {
+"mode": "NFC"
+},
+"expected": "ぢｋ＇ナＯぴよ｣"
+},
+{
+"input": "ナュ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ナュ"
+},
+{
+"input": "ﾉ　Gゖ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾉ　Gゖ"
+},
+{
+"input": "ｉぇsｵﾆホ－P ｬ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｉぇsｵﾆホーP ｬ"
+},
+{
+"input": "R)ｔ&~､め。ズｪ",
+"args": {
+"mode": "NFC"
+},
+"expected": "R)ｔ&~､め。ズｪ"
+},
+{
+"input": "ｸﾓネズチﾛせＤむdク",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｸﾓネズチﾛせＤむdク"
+},
+{
+"input": "ハﾆキＵちゼａい˗n０，",
+"args": {
+"mode": "NFC"
+},
+"expected": "ハﾆキＵちゼａい-n０，"
+},
+{
+"input": "ぞｪWＰケオ−Hネ､ﾘ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ぞｪWＰケオ-Hネ､ﾘ"
+},
+{
+"input": "iＦウVＳ<ｃ＿”",
+"args": {
+"mode": "NFC"
+},
+"expected": "iＦウVＳ<ｃ＿\""
+},
+{
+"input": "ュ;エ－ﾇﾇア",
+"args": {
+"mode": "NFC"
+},
+"expected": "ュ;エーﾇﾇア"
+},
+{
+"input": "･ｿノゎﾙ",
+"args": {
+"mode": "NFC"
+},
+"expected": "･ｿノゎﾙ"
+},
+{
+"input": "ニヴぷTＵまf",
+"args": {
+"mode": "NFC"
+},
+"expected": "ニヴぷTＵまf"
+},
+{
+"input": "ﾁハ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾁハ"
+},
+{
+"input": "ホRｌゑょ」Ｆめ#<",
+"args": {
+"mode": "NFC"
+},
+"expected": "ホRｌゑょ」Ｆめ#<"
+},
+{
+"input": "ヤピＵ。",
+"args": {
+"mode": "NFC"
+},
+"expected": "ヤピＵ。"
+},
+{
+"input": "ニじo｛ｆエﾎＡﾌ３６",
+"args": {
+"mode": "NFC"
+},
+"expected": "ニじo｛ｆエﾎＡﾌ３６"
+},
+{
+"input": "ﾔｙ─@Ｌ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾔｙー@Ｌ"
+},
+{
+"input": "C｛",
+"args": {
+"mode": "NFC"
+},
+"expected": "C｛"
+},
+{
+"input": "ｰＥｅＹp（ﾂｲロ　a？",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｰＥｅＹp（ﾂｲロ　a？"
+},
+{
+"input": "JんたてフＸ6＊フろ",
+"args": {
+"mode": "NFC"
+},
+"expected": "JんたてフＸ6＊フろ"
+},
+{
+"input": "〜ゐ＠ぺ＾,$dヲレ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ーゐ＠ぺ＾,$dヲレ"
+},
+{
+"input": "７＿ぶ０ｼＶィi",
+"args": {
+"mode": "NFC"
+},
+"expected": "７＿ぶ０ｼＶィi"
+},
+{
+"input": "ざ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ざ"
+},
+{
+"input": "へ―Ｓ",
+"args": {
+"mode": "NFC"
+},
+"expected": "へ-Ｓ"
+},
+{
+"input": "ｵﾖ０ﾇｩZ/ぇオぐﾒ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｵﾖ０ﾇｩZ/ぇオぐﾒ"
+},
+{
+"input": "ﾐ｢Ｉジﾔめテ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾐ｢Ｉジﾔめテ"
+},
+{
+"input": "ゖ━＞",
+"args": {
+"mode": "NFC"
+},
+"expected": "ゖー＞"
+},
+{
+"input": "テﾙぼそ＞ざＭ",
+"args": {
+"mode": "NFC"
+},
+"expected": "テﾙぼそ＞ざＭ"
+},
+{
+"input": "ワゥヴベ7Ｓｊ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ワゥヴベ7Ｓｊ"
+},
+{
+"input": "Ｇ＿一0すｓ％セヵ",
+"args": {
+"mode": "NFC"
+},
+"expected": "Ｇ＿一0すｓ％セヵ"
+},
+{
+"input": "．",
+"args": {
+"mode": "NFC"
+},
+"expected": "．"
+},
+{
+"input": "Eプゾ　９霞&Dむwあ.",
+"args": {
+"mode": "NFC"
+},
+"expected": "Eプゾ　９霞&Dむwあ."
+},
+{
+"input": "Ｇ’ﾉヲ",
+"args": {
+"mode": "NFC"
+},
+"expected": "Ｇ'ﾉヲ"
+},
+{
+"input": "え0ピｑろ\"",
+"args": {
+"mode": "NFC"
+},
+"expected": "え0ピｑろ\""
+},
+{
+"input": "/ｉフＫＣFL＇ゾね",
+"args": {
+"mode": "NFC"
+},
+"expected": "/ｉフＫＣFL＇ゾね"
+},
+{
+"input": "‑Ｃヌ",
+"args": {
+"mode": "NFC"
+},
+"expected": "-Ｃヌ"
+},
+{
+"input": "%jソミ",
+"args": {
+"mode": "NFC"
+},
+"expected": "%jソミ"
+},
+{
+"input": "’Gｔ",
+"args": {
+"mode": "NFC"
+},
+"expected": "'Gｔ"
+},
+{
+"input": "ｋ．．ワｅ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｋ．．ワｅ"
+},
+{
+"input": "をＹ］Ｚe",
+"args": {
+"mode": "NFC"
+},
+"expected": "をＹ］Ｚe"
+},
+{
+"input": "”ｊぉ*テゞ３z",
+"args": {
+"mode": "NFC"
+},
+"expected": "\"ｊぉ*テゞ３z"
+},
+{
+"input": "J］プギｪＶャ",
+"args": {
+"mode": "NFC"
+},
+"expected": "J］プギｪＶャ"
+},
+{
+"input": "ち",
+"args": {
+"mode": "NFC"
+},
+"expected": "ち"
+},
+{
+"input": "７サ)〜ｸワｺ“",
+"args": {
+"mode": "NFC"
+},
+"expected": "７サ)ーｸワｺ\""
+},
+{
+"input": "るcq６＿ｐヮヮベゼﾝ‐",
+"args": {
+"mode": "NFC"
+},
+"expected": "るcq６＿ｐヮヮベゼﾝ-"
+},
+{
+"input": "！─わｆホゅﾛ”*",
+"args": {
+"mode": "NFC"
+},
+"expected": "！ーわｆホゅﾛ\"*"
+},
+{
+"input": "4霞＋び—",
+"args": {
+"mode": "NFC"
+},
+"expected": "4霞＋びー"
+},
+{
+"input": "Ｚヺ﹣Hよラ\"ｾ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ＺヺーHよラ\"ｾ"
+},
+{
+"input": "ﾂﾝゅKｺュcンNﾖ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾂﾝゅKｺュcンNﾖ"
+},
+{
+"input": "くﾁ",
+"args": {
+"mode": "NFC"
+},
+"expected": "くﾁ"
+},
+{
+"input": "lペ｝n}ヰツｴ",
+"args": {
+"mode": "NFC"
+},
+"expected": "lペ｝n}ヰツｴ"
+},
+{
+"input": "ン\"˗月Bゕ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ン\"-月Bゕ"
+},
+{
+"input": "＜U─るXｭべぃナ_。",
+"args": {
+"mode": "NFC"
+},
+"expected": "＜UーるXｭべぃナ_。"
+},
+{
+"input": "~ケャｐバダ]ジ",
+"args": {
+"mode": "NFC"
+},
+"expected": "~ケャｐバダ]ジ"
+},
+{
+"input": "GAＯﾘCヹFｊｔ：のs",
+"args": {
+"mode": "NFC"
+},
+"expected": "GAＯﾘCヹFｊｔ：のs"
+},
+{
+"input": "ー(＞ﾚb３せ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ー(＞ﾚb３せ"
+},
+{
+"input": "ﾅねょｃ＠ケQ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾅねょｃ＠ケQ"
+},
+{
+"input": "ゅzさｿＺヸ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ゅzさｿＺヸ"
+},
+{
+"input": "ｱﾔをぱ＂",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｱﾔをぱ＂"
+},
+{
+"input": "ゎr+！ﾝとゐミ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ゎr+！ﾝとゐミ"
+},
+{
+"input": "gsｍスヰａ ",
+"args": {
+"mode": "NFC"
+},
+"expected": "gsｍスヰａ "
+},
+{
+"input": "｛ぱﾛb6ニヒほ＂＞",
+"args": {
+"mode": "NFC"
+},
+"expected": "｛ぱﾛb6ニヒほ＂＞"
+},
+{
+"input": "ハゼニ─Eた;ゼ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ハゼニーEた;ゼ"
+},
+{
+"input": "こウふｍくォ〜zuぴＧる",
+"args": {
+"mode": "NFC"
+},
+"expected": "こウふｍくォーzuぴＧる"
+},
+{
+"input": "ャ月ｚァ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ャ月ｚァ"
+},
+{
+"input": "ﾕェゼ一月+Q>ォ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾕェゼ一月+Q>ォ"
+},
+{
+"input": "めKNﾝGゐず#",
+"args": {
+"mode": "NFC"
+},
+"expected": "めKNﾝGゐず#"
+},
+{
+"input": "ゝヨてｴCg＼ツ｣ブぐｚ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ゝヨてｴCg＼ツ｣ブぐｚ"
+},
+{
+"input": "—ｋｬ|",
+"args": {
+"mode": "NFC"
+},
+"expected": "ーｋｬ|"
+},
+{
+"input": "Ｋにちィｷ・ﾛ",
+"args": {
+"mode": "NFC"
+},
+"expected": "Ｋにちィｷ・ﾛ"
+},
+{
+"input": " Ｙ関ｗｃｩﾗスyﾚ、",
+"args": {
+"mode": "NFC"
+},
+"expected": " Ｙ関ｗｃｩﾗスyﾚ、"
+},
+{
+"input": "ヵｻノ!シ֊･ｐ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ヵｻノ!シ-･ｐ"
+},
+{
+"input": "ﾅＢぬ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ﾅＢぬ"
+},
+{
+"input": "も﹣XA",
+"args": {
+"mode": "NFC"
+},
+"expected": "もーXA"
+},
+{
+"input": "‒Ｑｿ",
+"args": {
+"mode": "NFC"
+},
+"expected": "-Ｑｿ"
+},
+{
+"input": "Ｇゐ’ォ巴Ｕ‐シﾛｐﾆＪ",
+"args": {
+"mode": "NFC"
+},
+"expected": "Ｇゐ'ォ巴Ｕ-シﾛｐﾆＪ"
+},
+{
+"input": "ｫｚ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ｫｚ"
+},
+{
+"input": "ん＇チl”Ｌ",
+"args": {
+"mode": "NFC"
+},
+"expected": "ん＇チl\"Ｌ"
+},
+{
+"input": "ﾃｨﾛ･フィナ〜レ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾃｨﾛ･フィナーレ"
+},
+{
+"input": "巴",
+"args": {
+"mode": "NFD"
+},
+"expected": "巴"
+},
+{
+"input": "霞",
+"args": {
+"mode": "NFD"
+},
+"expected": "霞"
+},
+{
+"input": "関",
+"args": {
+"mode": "NFD"
+},
+"expected": "関"
+},
+{
+"input": "一",
+"args": {
+"mode": "NFD"
+},
+"expected": "一"
+},
+{
+"input": "月",
+"args": {
+"mode": "NFD"
+},
+"expected": "月"
+},
+{
+"input": "〜",
+"args": {
+"mode": "NFD"
+},
+"expected": "ー"
+},
+{
+"input": "～",
+"args": {
+"mode": "NFD"
+},
+"expected": "ー"
+},
+{
+"input": "’",
+"args": {
+"mode": "NFD"
+},
+"expected": "'"
+},
+{
+"input": "”",
+"args": {
+"mode": "NFD"
+},
+"expected": "\""
+},
+{
+"input": "“",
+"args": {
+"mode": "NFD"
+},
+"expected": "\""
+},
+{
+"input": "―",
+"args": {
+"mode": "NFD"
+},
+"expected": "-"
+},
+{
+"input": "‐",
+"args": {
+"mode": "NFD"
+},
+"expected": "-"
+},
+{
+"input": "˗",
+"args": {
+"mode": "NFD"
+},
+"expected": "-"
+},
+{
+"input": "֊",
+"args": {
+"mode": "NFD"
+},
+"expected": "-"
+},
+{
+"input": "‑",
+"args": {
+"mode": "NFD"
+},
+"expected": "-"
+},
+{
+"input": "‒",
+"args": {
+"mode": "NFD"
+},
+"expected": "-"
+},
+{
+"input": "–",
+"args": {
+"mode": "NFD"
+},
+"expected": "-"
+},
+{
+"input": "⁃",
+"args": {
+"mode": "NFD"
+},
+"expected": "-"
+},
+{
+"input": "⁻",
+"args": {
+"mode": "NFD"
+},
+"expected": "-"
+},
+{
+"input": "₋",
+"args": {
+"mode": "NFD"
+},
+"expected": "-"
+},
+{
+"input": "−",
+"args": {
+"mode": "NFD"
+},
+"expected": "-"
+},
+{
+"input": "﹣",
+"args": {
+"mode": "NFD"
+},
+"expected": "ー"
+},
+{
+"input": "－",
+"args": {
+"mode": "NFD"
+},
+"expected": "ー"
+},
+{
+"input": "—",
+"args": {
+"mode": "NFD"
+},
+"expected": "ー"
+},
+{
+"input": "━",
+"args": {
+"mode": "NFD"
+},
+"expected": "ー"
+},
+{
+"input": "─",
+"args": {
+"mode": "NFD"
+},
+"expected": "ー"
+},
+{
+"input": "゛",
+"args": {
+"mode": "NFD"
+},
+"expected": "゛"
+},
+{
+"input": "ヵ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ヵ"
+},
+{
+"input": "ヶ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ヶ"
+},
+{
+"input": "ﾊけf~な　プヨ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾊけf~な　プヨ"
+},
+{
+"input": "サjgヘぶｷヲダ=＼も",
+"args": {
+"mode": "NFD"
+},
+"expected": "サjgヘぶｷヲダ=＼も"
+},
+{
+"input": "uJ～ｶｰ＋｣･オ",
+"args": {
+"mode": "NFD"
+},
+"expected": "uJーｶｰ＋｣･オ"
+},
+{
+"input": "ｓでL＜セ５Ｔ＾",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｓでL＜セ５Ｔ＾"
+},
+{
+"input": "ヶ[",
+"args": {
+"mode": "NFD"
+},
+"expected": "ヶ["
+},
+{
+"input": "ヅ4｢デこｼベ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ヅ4｢デこｼベ"
+},
+{
+"input": "「",
+"args": {
+"mode": "NFD"
+},
+"expected": "「"
+},
+{
+"input": "ワ。ゅゆギeヱ＾",
+"args": {
+"mode": "NFD"
+},
+"expected": "ワ。ゅゆギeヱ＾"
+},
+{
+"input": "dＴワｵ\\ＪLＹ",
+"args": {
+"mode": "NFD"
+},
+"expected": "dＴワｵ\\ＪLＹ"
+},
+{
+"input": "ﾃばｓﾆ４4ぁ$",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾃばｓﾆ４4ぁ$"
+},
+{
+"input": "WqZ",
+"args": {
+"mode": "NFD"
+},
+"expected": "WqZ"
+},
+{
+"input": "7",
+"args": {
+"mode": "NFD"
+},
+"expected": "7"
+},
+{
+"input": "<“Cに",
+"args": {
+"mode": "NFD"
+},
+"expected": "<\"Cに"
+},
+{
+"input": "oＲバ．U＜ｍ",
+"args": {
+"mode": "NFD"
+},
+"expected": "oＲバ．U＜ｍ"
+},
+{
+"input": "ぼﾚyﾂJョｲG",
+"args": {
+"mode": "NFD"
+},
+"expected": "ぼﾚyﾂJョｲG"
+},
+{
+"input": "Ｕふナヘッ「レ［zッ,P",
+"args": {
+"mode": "NFD"
+},
+"expected": "Ｕふナヘッ「レ［zッ,P"
+},
+{
+"input": "]ゖギヲギBc1ヶクｬフ",
+"args": {
+"mode": "NFD"
+},
+"expected": "]ゖギヲギBc1ヶクｬフ"
+},
+{
+"input": "ﾎ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾎ"
+},
+{
+"input": "ﾋヹﾄ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾋヹﾄ"
+},
+{
+"input": "hﾃノ：ふぅｲＸ－",
+"args": {
+"mode": "NFD"
+},
+"expected": "hﾃノ：ふぅｲＸー"
+},
+{
+"input": "‒Ｏ―aざi0ョょＷ",
+"args": {
+"mode": "NFD"
+},
+"expected": "-Ｏ-aざi0ョょＷ"
+},
+{
+"input": "，りﾍコはふゆ",
+"args": {
+"mode": "NFD"
+},
+"expected": "，りﾍコはふゆ"
+},
+{
+"input": "ｒQごそh",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｒQごそh"
+},
+{
+"input": "ｎ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｎ"
+},
+{
+"input": "ﾒｊ？えFだゃｆデ、",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾒｊ？えFだゃｆデ、"
+},
+{
+"input": "lＹ.ウ6ゑっ#ﾈトュ",
+"args": {
+"mode": "NFD"
+},
+"expected": "lＹ.ウ6ゑっ#ﾈトュ"
+},
+{
+"input": "ぞく－ヶ巴",
+"args": {
+"mode": "NFD"
+},
+"expected": "ぞくーヶ巴"
+},
+{
+"input": "＼<メお=ﾇヲＶビ",
+"args": {
+"mode": "NFD"
+},
+"expected": "＼<メお=ﾇヲＶビ"
+},
+{
+"input": "｀てｄＮ｜ッひヶvｰﾘ",
+"args": {
+"mode": "NFD"
+},
+"expected": "｀てｄＮ｜ッひヶvｰﾘ"
+},
+{
+"input": "ふョｋ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ふョｋ"
+},
+{
+"input": "ﾞa",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾞa"
+},
+{
+"input": "ヵア＜Zえぁホ9━",
+"args": {
+"mode": "NFD"
+},
+"expected": "ヵア＜Zえぁホ9ー"
+},
+{
+"input": "ﾐ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾐ"
+},
+{
+"input": "ん＋ＬqB‑　@｜ｽｋ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ん＋ＬqB-　@｜ｽｋ"
+},
+{
+"input": "でダﾘっﾒホAタDpもホ",
+"args": {
+"mode": "NFD"
+},
+"expected": "でダﾘっﾒホAタDpもホ"
+},
+{
+"input": "５ﾔパゥ;～₋",
+"args": {
+"mode": "NFD"
+},
+"expected": "５ﾔパゥ;ー-"
+},
+{
+"input": "]ゕ]ゾ˗ボ",
+"args": {
+"mode": "NFD"
+},
+"expected": "]ゕ]ゾ-ボ"
+},
+{
+"input": "んク｝3ヒ",
+"args": {
+"mode": "NFD"
+},
+"expected": "んク｝3ヒ"
+},
+{
+"input": "ﾁ～わｅ━ャNゼ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾁーわｅーャNゼ"
+},
+{
+"input": "ｹ～チコざヮルﾔルゖｲ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｹーチコざヮルﾔルゖｲ"
+},
+{
+"input": "ぜなo",
+"args": {
+"mode": "NFD"
+},
+"expected": "ぜなo"
+},
+{
+"input": "＊ざ＇４ぁ|ﾜ",
+"args": {
+"mode": "NFD"
+},
+"expected": "＊ざ＇４ぁ|ﾜ"
+},
+{
+"input": "｛ゝ~＠Hぼﾐちペ＠tq",
+"args": {
+"mode": "NFD"
+},
+"expected": "｛ゝ~＠Hぼﾐちペ＠tq"
+},
+{
+"input": "ｾﾆを＂y「jみ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｾﾆを＂y「jみ"
+},
+{
+"input": "－z",
+"args": {
+"mode": "NFD"
+},
+"expected": "ーz"
+},
+{
+"input": "（Bﾐ",
+"args": {
+"mode": "NFD"
+},
+"expected": "（Bﾐ"
+},
+{
+"input": "ｇ＝アぅ＊一－ＹN%：",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｇ＝アぅ＊一ーＹN%："
+},
+{
+"input": "と｀ヶQ‑;w!ZＣＮ\\",
+"args": {
+"mode": "NFD"
+},
+"expected": "と｀ヶQ-;w!ZＣＮ\\"
+},
+{
+"input": "ｉiｰ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｉiｰ"
+},
+{
+"input": "J~Dｷﾇ６Ｄc",
+"args": {
+"mode": "NFD"
+},
+"expected": "J~Dｷﾇ６Ｄc"
+},
+{
+"input": "ヶﾞざぼ＊Ｒアイポ．ｉ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ヶﾞざぼ＊Ｒアイポ．ｉ"
+},
+{
+"input": "ﾌでNぴやごＷベぇﾓjユ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾌでNぴやごＷベぇﾓjユ"
+},
+{
+"input": "グ？＠",
+"args": {
+"mode": "NFD"
+},
+"expected": "グ？＠"
+},
+{
+"input": "ドｿマｼ？ウ．プけ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ドｿマｼ？ウ．プけ"
+},
+{
+"input": "ｵ\\　ねヴし",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｵ\\　ねヴし"
+},
+{
+"input": "ピ８",
+"args": {
+"mode": "NFD"
+},
+"expected": "ピ８"
+},
+{
+"input": ".ｋｚ!ﾛ｛｡bま",
+"args": {
+"mode": "NFD"
+},
+"expected": ".ｋｚ!ﾛ｛｡bま"
+},
+{
+"input": "くァＧぜ0ガl",
+"args": {
+"mode": "NFD"
+},
+"expected": "くァＧぜ0ガl"
+},
+{
+"input": "｛ｃハﾜ",
+"args": {
+"mode": "NFD"
+},
+"expected": "｛ｃハﾜ"
+},
+{
+"input": "でｍ｝",
+"args": {
+"mode": "NFD"
+},
+"expected": "でｍ｝"
+},
+{
+"input": "とふにﾚ0；ｇ;-＜",
+"args": {
+"mode": "NFD"
+},
+"expected": "とふにﾚ0；ｇ;-＜"
+},
+{
+"input": "9",
+"args": {
+"mode": "NFD"
+},
+"expected": "9"
+},
+{
+"input": "，｢パ巴1ロ［ｖロ＠",
+"args": {
+"mode": "NFD"
+},
+"expected": "，｢パ巴1ロ［ｖロ＠"
+},
+{
+"input": "ゑ#F^ヱﾆゆ４",
+"args": {
+"mode": "NFD"
+},
+"expected": "ゑ#F^ヱﾆゆ４"
+},
+{
+"input": "]くゝｼほ.そl",
+"args": {
+"mode": "NFD"
+},
+"expected": "]くゝｼほ.そl"
+},
+{
+"input": "＝ＴざY<U?%かょ｣;",
+"args": {
+"mode": "NFD"
+},
+"expected": "＝ＴざY<U?%かょ｣;"
+},
+{
+"input": "．ﾃヲ{kj",
+"args": {
+"mode": "NFD"
+},
+"expected": "．ﾃヲ{kj"
+},
+{
+"input": "ヺトﾌマぴな，3",
+"args": {
+"mode": "NFD"
+},
+"expected": "ヺトﾌマぴな，3"
+},
+{
+"input": "ｋ'",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｋ'"
+},
+{
+"input": "2—1ヲｊＶュＳ",
+"args": {
+"mode": "NFD"
+},
+"expected": "2ー1ヲｊＶュＳ"
+},
+{
+"input": "ゾざナ０",
+"args": {
+"mode": "NFD"
+},
+"expected": "ゾざナ０"
+},
+{
+"input": "ｓＬ一～Ｅ%ザ\"‑#ﾄね",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｓＬ一ーＥ%ザ\"-#ﾄね"
+},
+{
+"input": "クｘあぐバﾖ＜{",
+"args": {
+"mode": "NFD"
+},
+"expected": "クｘあぐバﾖ＜{"
+},
+{
+"input": "ボヸ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ボヸ"
+},
+{
+"input": "—Yっﾓ％アゅマェ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ーYっﾓ％アゅマェ"
+},
+{
+"input": "Ｖ@８5ﾅPヰ“",
+"args": {
+"mode": "NFD"
+},
+"expected": "Ｖ@８5ﾅPヰ\""
+},
+{
+"input": "!",
+"args": {
+"mode": "NFD"
+},
+"expected": "!"
+},
+{
+"input": "ワネﾍaひｎわｯビるぇ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ワネﾍaひｎわｯビるぇ"
+},
+{
+"input": "ゝれwＬP”ﾘじ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ゝれwＬP\"ﾘじ"
+},
+{
+"input": "ｋ2グやﾂ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｋ2グやﾂ"
+},
+{
+"input": "Ｕ？,ねｱて",
+"args": {
+"mode": "NFD"
+},
+"expected": "Ｕ？,ねｱて"
+},
+{
+"input": "Z4f//ヵぷあ=",
+"args": {
+"mode": "NFD"
+},
+"expected": "Z4f//ヵぷあ="
+},
+{
+"input": "ｪ～ｵＺ`64じ—こ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｪーｵＺ`64じーこ"
+},
+{
+"input": "コ＃ツヅ",
+"args": {
+"mode": "NFD"
+},
+"expected": "コ＃ツヅ"
+},
+{
+"input": "Ｓ",
+"args": {
+"mode": "NFD"
+},
+"expected": "Ｓ"
+},
+{
+"input": "ﾕ֊ヵ%シ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾕ-ヵ%シ"
+},
+{
+"input": "p％,だジ",
+"args": {
+"mode": "NFD"
+},
+"expected": "p％,だジ"
+},
+{
+"input": "ｓﾅ％ノ７て]チcー",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｓﾅ％ノ７て]チcー"
+},
+{
+"input": "キブしﾟナｨ＃",
+"args": {
+"mode": "NFD"
+},
+"expected": "キブしﾟナｨ＃"
+},
+{
+"input": "ぬゖGＤ／パャピ*ｒ>",
+"args": {
+"mode": "NFD"
+},
+"expected": "ぬゖGＤ／パャピ*ｒ>"
+},
+{
+"input": "べＴ，＾一ｄ",
+"args": {
+"mode": "NFD"
+},
+"expected": "べＴ，＾一ｄ"
+},
+{
+"input": "げも“シrQWぁあゐケ",
+"args": {
+"mode": "NFD"
+},
+"expected": "げも\"シrQWぁあゐケ"
+},
+{
+"input": "＼",
+"args": {
+"mode": "NFD"
+},
+"expected": "＼"
+},
+{
+"input": "？いubテUCぁ",
+"args": {
+"mode": "NFD"
+},
+"expected": "？いubテUCぁ"
+},
+{
+"input": "タ}Bゕ−",
+"args": {
+"mode": "NFD"
+},
+"expected": "タ}Bゕ-"
+},
+{
+"input": "ヒー．ピプエ9ゔほ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ヒー．ピプエ9ゔほ"
+},
+{
+"input": "モCｖム&ク７ﾍ",
+"args": {
+"mode": "NFD"
+},
+"expected": "モCｖム&ク７ﾍ"
+},
+{
+"input": "ﾛィQｙ゛ク",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾛィQｙ゛ク"
+},
+{
+"input": "｜}ヲﾘハｘｼすＵシｬげ",
+"args": {
+"mode": "NFD"
+},
+"expected": "｜}ヲﾘハｘｼすＵシｬげ"
+},
+{
+"input": "ヲ？‐ｂソ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ヲ？-ｂソ"
+},
+{
+"input": "せレ⁃はＳ）]Nズ",
+"args": {
+"mode": "NFD"
+},
+"expected": "せレ-はＳ）]Nズ"
+},
+{
+"input": "ゲ５vｌベぉＧｏムゥが",
+"args": {
+"mode": "NFD"
+},
+"expected": "ゲ５vｌベぉＧｏムゥが"
+},
+{
+"input": "タ",
+"args": {
+"mode": "NFD"
+},
+"expected": "タ"
+},
+{
+"input": "ぢ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ぢ"
+},
+{
+"input": "て～ﾊｚX7\\＝ﾅ",
+"args": {
+"mode": "NFD"
+},
+"expected": "てーﾊｚX7\\＝ﾅ"
+},
+{
+"input": "ﾏヵ1",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾏヵ1"
+},
+{
+"input": "ﾂべヨ–",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾂべヨ-"
+},
+{
+"input": "｡B＾ﾉア4ヮQ`ホソｳ",
+"args": {
+"mode": "NFD"
+},
+"expected": "｡B＾ﾉア4ヮQ`ホソｳ"
+},
+{
+"input": "Gヶュ〜t～ﾛR",
+"args": {
+"mode": "NFD"
+},
+"expected": "GヶューtーﾛR"
+},
+{
+"input": "˗”８デ＋ツ／ョＹ",
+"args": {
+"mode": "NFD"
+},
+"expected": "-\"８デ＋ツ／ョＹ"
+},
+{
+"input": "﹣”B",
+"args": {
+"mode": "NFD"
+},
+"expected": "ー\"B"
+},
+{
+"input": "ゑ3ンﾑガ–ぎたヰ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ゑ3ンﾑガ-ぎたヰ"
+},
+{
+"input": "う\\－i＼７ﾋおＹ",
+"args": {
+"mode": "NFD"
+},
+"expected": "う\\ーi＼７ﾋおＹ"
+},
+{
+"input": "ベヘーx4ガ－ﾓＯ‒",
+"args": {
+"mode": "NFD"
+},
+"expected": "ベヘーx4ガーﾓＯ-"
+},
+{
+"input": "D",
+"args": {
+"mode": "NFD"
+},
+"expected": "D"
+},
+{
+"input": "n２まｍCK１じユN",
+"args": {
+"mode": "NFD"
+},
+"expected": "n２まｍCK１じユN"
+},
+{
+"input": "せヂuXで",
+"args": {
+"mode": "NFD"
+},
+"expected": "せヂuXで"
+},
+{
+"input": "ｮ゛Xｕ8;CTぱﾛｻj",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｮ゛Xｕ8;CTぱﾛｻj"
+},
+{
+"input": "マＭＤぉ",
+"args": {
+"mode": "NFD"
+},
+"expected": "マＭＤぉ"
+},
+{
+"input": "さモソ＋ヒゅ(ｷい",
+"args": {
+"mode": "NFD"
+},
+"expected": "さモソ＋ヒゅ(ｷい"
+},
+{
+"input": "ぢいが７ヵLﾗパﾖ：D",
+"args": {
+"mode": "NFD"
+},
+"expected": "ぢいが７ヵLﾗパﾖ：D"
+},
+{
+"input": "ﾂハ;関０",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾂハ;関０"
+},
+{
+"input": "+ゖ＆ｖウＴあ",
+"args": {
+"mode": "NFD"
+},
+"expected": "+ゖ＆ｖウＴあ"
+},
+{
+"input": "ﾌプｧﾏ｡ず0，ｉ、わゃ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾌプｧﾏ｡ず0，ｉ、わゃ"
+},
+{
+"input": "ｆc",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｆc"
+},
+{
+"input": "＃ガじd月ｗＨゅみｗ？",
+"args": {
+"mode": "NFD"
+},
+"expected": "＃ガじd月ｗＨゅみｗ？"
+},
+{
+"input": "ｃ^uﾟj霞ｪあぜ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｃ^uﾟj霞ｪあぜ"
+},
+{
+"input": "ク",
+"args": {
+"mode": "NFD"
+},
+"expected": "ク"
+},
+{
+"input": "B",
+"args": {
+"mode": "NFD"
+},
+"expected": "B"
+},
+{
+"input": "B（",
+"args": {
+"mode": "NFD"
+},
+"expected": "B（"
+},
+{
+"input": "ギねＫめ~ィぇＡびひt─",
+"args": {
+"mode": "NFD"
+},
+"expected": "ギねＫめ~ィぇＡびひtー"
+},
+{
+"input": "％Ｈﾟツみｘギエヌ[「-",
+"args": {
+"mode": "NFD"
+},
+"expected": "％Ｈﾟツみｘギエヌ[「-"
+},
+{
+"input": "Lんｽゾ ｺ｡﹣ダゐ",
+"args": {
+"mode": "NFD"
+},
+"expected": "Lんｽゾ ｺ｡ーダゐ"
+},
+{
+"input": "～C",
+"args": {
+"mode": "NFD"
+},
+"expected": "ーC"
+},
+{
+"input": "ゔ「",
+"args": {
+"mode": "NFD"
+},
+"expected": "ゔ「"
+},
+{
+"input": "ﾞＴぼレ*ブﾄ＆よ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾞＴぼレ*ブﾄ＆よ"
+},
+{
+"input": "ねOイoリズｗ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ねOイoリズｗ"
+},
+{
+"input": "Jぁ=Ｄ＼",
+"args": {
+"mode": "NFD"
+},
+"expected": "Jぁ=Ｄ＼"
+},
+{
+"input": "ガヮTヌ＂",
+"args": {
+"mode": "NFD"
+},
+"expected": "ガヮTヌ＂"
+},
+{
+"input": ")ｧJﾕゕ―ー+る“",
+"args": {
+"mode": "NFD"
+},
+"expected": ")ｧJﾕゕ-ー+る\""
+},
+{
+"input": "」ﾉｻ一ｷｌ〜､",
+"args": {
+"mode": "NFD"
+},
+"expected": "」ﾉｻ一ｷｌー､"
+},
+{
+"input": "ａe",
+"args": {
+"mode": "NFD"
+},
+"expected": "ａe"
+},
+{
+"input": "ﾍ一だてＱ‒“エモｈ&",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾍ一だてＱ-\"エモｈ&"
+},
+{
+"input": "ぬキGせおコｗ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ぬキGせおコｗ"
+},
+{
+"input": "i",
+"args": {
+"mode": "NFD"
+},
+"expected": "i"
+},
+{
+"input": "ぽゖアょﾉＳIクａｹし＝",
+"args": {
+"mode": "NFD"
+},
+"expected": "ぽゖアょﾉＳIクａｹし＝"
+},
+{
+"input": "Ｍび",
+"args": {
+"mode": "NFD"
+},
+"expected": "Ｍび"
+},
+{
+"input": "AｚヹＫケペlsぢれ%ャ",
+"args": {
+"mode": "NFD"
+},
+"expected": "AｚヹＫケペlsぢれ%ャ"
+},
+{
+"input": "aｗ｣ｋ０ニ",
+"args": {
+"mode": "NFD"
+},
+"expected": "aｗ｣ｋ０ニ"
+},
+{
+"input": "。ヨｐＹ",
+"args": {
+"mode": "NFD"
+},
+"expected": "。ヨｐＹ"
+},
+{
+"input": "ゥぷ」ｮｅv＾のkのﾔ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ゥぷ」ｮｅv＾のkのﾔ"
+},
+{
+"input": "uＯkﾖ，゛％ﾆ",
+"args": {
+"mode": "NFD"
+},
+"expected": "uＯkﾖ，゛％ﾆ"
+},
+{
+"input": "ダﾓ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ダﾓ"
+},
+{
+"input": "─‑ヷ「ツt:rヹ'",
+"args": {
+"mode": "NFD"
+},
+"expected": "ー-ヷ「ツt:rヹ'"
+},
+{
+"input": "－n$xヮ<Wﾕ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ーn$xヮ<Wﾕ"
+},
+{
+"input": "cゑルみタ",
+"args": {
+"mode": "NFD"
+},
+"expected": "cゑルみタ"
+},
+{
+"input": "０7Nﾚh",
+"args": {
+"mode": "NFD"
+},
+"expected": "０7Nﾚh"
+},
+{
+"input": "ﾞnジボか｢ガﾝｊ−^",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾞnジボか｢ガﾝｊ-^"
+},
+{
+"input": "タケズに",
+"args": {
+"mode": "NFD"
+},
+"expected": "タケズに"
+},
+{
+"input": "Ｏ",
+"args": {
+"mode": "NFD"
+},
+"expected": "Ｏ"
+},
+{
+"input": "ｂﾐ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｂﾐ"
+},
+{
+"input": "パ",
+"args": {
+"mode": "NFD"
+},
+"expected": "パ"
+},
+{
+"input": "リぐ{べぺ！＂ﾀ",
+"args": {
+"mode": "NFD"
+},
+"expected": "リぐ{べぺ！＂ﾀ"
+},
+{
+"input": "ゲ_ば₋、ｏＷｙ‐c",
+"args": {
+"mode": "NFD"
+},
+"expected": "ゲ_ば-、ｏＷｙ-c"
+},
+{
+"input": "ｧア７Tｧゃｊぇとぴぢ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｧア７Tｧゃｊぇとぴぢ"
+},
+{
+"input": "ぜサi$ウけ霞ねｊ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ぜサi$ウけ霞ねｊ"
+},
+{
+"input": "はっｹエFﾇじ",
+"args": {
+"mode": "NFD"
+},
+"expected": "はっｹエFﾇじ"
+},
+{
+"input": "qパｶPTヲゴf",
+"args": {
+"mode": "NFD"
+},
+"expected": "qパｶPTヲゴf"
+},
+{
+"input": "シｩ",
+"args": {
+"mode": "NFD"
+},
+"expected": "シｩ"
+},
+{
+"input": "ａわ7０ヂ|ぜN",
+"args": {
+"mode": "NFD"
+},
+"expected": "ａわ7０ヂ|ぜN"
+},
+{
+"input": "－ﾔせ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ーﾔせ"
+},
+{
+"input": ">ふｘｍＤz",
+"args": {
+"mode": "NFD"
+},
+"expected": ">ふｘｍＤz"
+},
+{
+"input": "@エｌ",
+"args": {
+"mode": "NFD"
+},
+"expected": "@エｌ"
+},
+{
+"input": "ﾏギﾎ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾏギﾎ"
+},
+{
+"input": "ズ)ゝｳﾑ６",
+"args": {
+"mode": "NFD"
+},
+"expected": "ズ)ゝｳﾑ６"
+},
+{
+"input": "(＃ガ.ざﾔゞ",
+"args": {
+"mode": "NFD"
+},
+"expected": "(＃ガ.ざﾔゞ"
+},
+{
+"input": "＠━ヵヵンかムｶぞペSｧ",
+"args": {
+"mode": "NFD"
+},
+"expected": "＠ーヵヵンかムｶぞペSｧ"
+},
+{
+"input": "げ",
+"args": {
+"mode": "NFD"
+},
+"expected": "げ"
+},
+{
+"input": "5―ｦヸ＃",
+"args": {
+"mode": "NFD"
+},
+"expected": "5-ｦヸ＃"
+},
+{
+"input": "―˗０どﾕＯKヤhエゑx",
+"args": {
+"mode": "NFD"
+},
+"expected": "--０どﾕＯKヤhエゑx"
+},
+{
+"input": "メウチべＲンシｎMぴｶ",
+"args": {
+"mode": "NFD"
+},
+"expected": "メウチべＲンシｎMぴｶ"
+},
+{
+"input": "Ｌ＊Ｎ",
+"args": {
+"mode": "NFD"
+},
+"expected": "Ｌ＊Ｎ"
+},
+{
+"input": "くＶ[e",
+"args": {
+"mode": "NFD"
+},
+"expected": "くＶ[e"
+},
+{
+"input": "ｋ.ﾁン",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｋ.ﾁン"
+},
+{
+"input": "キ７i:",
+"args": {
+"mode": "NFD"
+},
+"expected": "キ７i:"
+},
+{
+"input": "｡Cヵ］オﾚＳ2i",
+"args": {
+"mode": "NFD"
+},
+"expected": "｡Cヵ］オﾚＳ2i"
+},
+{
+"input": "ｽ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｽ"
+},
+{
+"input": "Z",
+"args": {
+"mode": "NFD"
+},
+"expected": "Z"
+},
+{
+"input": "ネｳｴ。４｛",
+"args": {
+"mode": "NFD"
+},
+"expected": "ネｳｴ。４｛"
+},
+{
+"input": "も～ぽﾆ}０ケうヮ／A",
+"args": {
+"mode": "NFD"
+},
+"expected": "もーぽﾆ}０ケうヮ／A"
+},
+{
+"input": "ｼｽ”",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｼｽ\""
+},
+{
+"input": "ｚ‑ソ。iみaざキt",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｚ-ソ。iみaざキt"
+},
+{
+"input": "？ﾇグゴＶのナｈデw",
+"args": {
+"mode": "NFD"
+},
+"expected": "？ﾇグゴＶのナｈデw"
+},
+{
+"input": "ヘMＣと？、",
+"args": {
+"mode": "NFD"
+},
+"expected": "ヘMＣと？、"
+},
+{
+"input": "ﾅＦヵぬケン",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾅＦヵぬケン"
+},
+{
+"input": "ぉpペゴ,ｭﾛセﾐ2",
+"args": {
+"mode": "NFD"
+},
+"expected": "ぉpペゴ,ｭﾛセﾐ2"
+},
+{
+"input": "ごツ(ヲﾇ＇ヴテ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ごツ(ヲﾇ＇ヴテ"
+},
+{
+"input": "5ﾉ",
+"args": {
+"mode": "NFD"
+},
+"expected": "5ﾉ"
+},
+{
+"input": "Ｕｫｖ",
+"args": {
+"mode": "NFD"
+},
+"expected": "Ｕｫｖ"
+},
+{
+"input": "レ［ﾊUクﾆﾟノUｃ",
+"args": {
+"mode": "NFD"
+},
+"expected": "レ［ﾊUクﾆﾟノUｃ"
+},
+{
+"input": "Nミ[＊9７４‑Ｍ",
+"args": {
+"mode": "NFD"
+},
+"expected": "Nミ[＊9７４-Ｍ"
+},
+{
+"input": "かｑグ”メ)ヰdワ",
+"args": {
+"mode": "NFD"
+},
+"expected": "かｑグ\"メ)ヰdワ"
+},
+{
+"input": "ドゃ^／",
+"args": {
+"mode": "NFD"
+},
+"expected": "ドゃ^／"
+},
+{
+"input": "スY“もﾕごl",
+"args": {
+"mode": "NFD"
+},
+"expected": "スY\"もﾕごl"
+},
+{
+"input": "ゎゞﾁｦ」ａ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ゎゞﾁｦ」ａ"
+},
+{
+"input": "ヒ*ワﾐOっキｍ{ﾚホ＊",
+"args": {
+"mode": "NFD"
+},
+"expected": "ヒ*ワﾐOっキｍ{ﾚホ＊"
+},
+{
+"input": "Ｗェ0ばhだ֊[V}～［",
+"args": {
+"mode": "NFD"
+},
+"expected": "Ｗェ0ばhだ-[V}ー［"
+},
+{
+"input": "ギ‐ゔ＠5Dッ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ギ-ゔ＠5Dッ"
+},
+{
+"input": "ＢぺＵＭ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ＢぺＵＭ"
+},
+{
+"input": "t－。ｬcb",
+"args": {
+"mode": "NFD"
+},
+"expected": "tー。ｬcb"
+},
+{
+"input": "Jエ#トＢＸヴRｏ",
+"args": {
+"mode": "NFD"
+},
+"expected": "Jエ#トＢＸヴRｏ"
+},
+{
+"input": "ペマ&1ｊプ＃",
+"args": {
+"mode": "NFD"
+},
+"expected": "ペマ&1ｊプ＃"
+},
+{
+"input": "ォろぽ＜7ずワ%",
+"args": {
+"mode": "NFD"
+},
+"expected": "ォろぽ＜7ずワ%"
+},
+{
+"input": "ヮＳ］ｐゅヹﾕン",
+"args": {
+"mode": "NFD"
+},
+"expected": "ヮＳ］ｐゅヹﾕン"
+},
+{
+"input": "ｫﾞど",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｫﾞど"
+},
+{
+"input": "がぼＪフチ\\アわ8ケミ",
+"args": {
+"mode": "NFD"
+},
+"expected": "がぼＪフチ\\アわ8ケミ"
+},
+{
+"input": "プぐぞち–",
+"args": {
+"mode": "NFD"
+},
+"expected": "プぐぞち-"
+},
+{
+"input": "！ﾐｅサｅブ＆ＢHゔ",
+"args": {
+"mode": "NFD"
+},
+"expected": "！ﾐｅサｅブ＆ＢHゔ"
+},
+{
+"input": "Ｏpサ＊ヱぢﾚ",
+"args": {
+"mode": "NFD"
+},
+"expected": "Ｏpサ＊ヱぢﾚ"
+},
+{
+"input": "（Ｘご",
+"args": {
+"mode": "NFD"
+},
+"expected": "（Ｘご"
+},
+{
+"input": "＇エ",
+"args": {
+"mode": "NFD"
+},
+"expected": "＇エ"
+},
+{
+"input": "ぁﾗキｺ，　ＫVカグ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ぁﾗキｺ，　ＫVカグ"
+},
+{
+"input": "＃ﾕｒﾛっ・｛",
+"args": {
+"mode": "NFD"
+},
+"expected": "＃ﾕｒﾛっ・｛"
+},
+{
+"input": "やイぉぺn˗ｍ{ォ",
+"args": {
+"mode": "NFD"
+},
+"expected": "やイぉぺn-ｍ{ォ"
+},
+{
+"input": "‑ぶワヮＪ-ベ",
+"args": {
+"mode": "NFD"
+},
+"expected": "-ぶワヮＪ-ベ"
+},
+{
+"input": "ﾔ]タ｝aヺ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾔ]タ｝aヺ"
+},
+{
+"input": "˗ぢ　Ｔごｩ",
+"args": {
+"mode": "NFD"
+},
+"expected": "-ぢ　Ｔごｩ"
+},
+{
+"input": "２ア1rビワl0",
+"args": {
+"mode": "NFD"
+},
+"expected": "２ア1rビワl0"
+},
+{
+"input": "‑'ヨ",
+"args": {
+"mode": "NFD"
+},
+"expected": "-'ヨ"
+},
+{
+"input": "―ラＶけｾ˗ぞギヶ",
+"args": {
+"mode": "NFD"
+},
+"expected": "-ラＶけｾ-ぞギヶ"
+},
+{
+"input": "〜ぼスPX",
+"args": {
+"mode": "NFD"
+},
+"expected": "ーぼスPX"
+},
+{
+"input": "エ。",
+"args": {
+"mode": "NFD"
+},
+"expected": "エ。"
+},
+{
+"input": "あ",
+"args": {
+"mode": "NFD"
+},
+"expected": "あ"
+},
+{
+"input": "パｾ",
+"args": {
+"mode": "NFD"
+},
+"expected": "パｾ"
+},
+{
+"input": "らE－ゆ・ＶﾗVゞ",
+"args": {
+"mode": "NFD"
+},
+"expected": "らEーゆ・ＶﾗVゞ"
+},
+{
+"input": "Lw］yumゖ",
+"args": {
+"mode": "NFD"
+},
+"expected": "Lw］yumゖ"
+},
+{
+"input": "ｙ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｙ"
+},
+{
+"input": "ｒH＾ｯｊＩｯFとｔＬ>",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｒH＾ｯｊＩｯFとｔＬ>"
+},
+{
+"input": "ｺやmが－セモぜ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｺやmがーセモぜ"
+},
+{
+"input": "ｨラ一Pぃサ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｨラ一Pぃサ"
+},
+{
+"input": "'﹣ヲｑﾋヶＱAヺュ",
+"args": {
+"mode": "NFD"
+},
+"expected": "'ーヲｑﾋヶＱAヺュ"
+},
+{
+"input": "Ｆヮぽ［ｪ＆ほ”#s!､",
+"args": {
+"mode": "NFD"
+},
+"expected": "Ｆヮぽ［ｪ＆ほ\"#s!､"
+},
+{
+"input": "“ﾜ＿関つ７５プヵ１ｂ",
+"args": {
+"mode": "NFD"
+},
+"expected": "\"ﾜ＿関つ７５プヵ１ｂ"
+},
+{
+"input": "ゅ2ｧーcＦSめ月4",
+"args": {
+"mode": "NFD"
+},
+"expected": "ゅ2ｧーcＦSめ月4"
+},
+{
+"input": "月ｧｷｽヱQダボＧＲ",
+"args": {
+"mode": "NFD"
+},
+"expected": "月ｧｷｽヱQダボＧＲ"
+},
+{
+"input": "ｄ「ﾍ１ｅドソ,ぢ⁻ﾂｔ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｄ「ﾍ１ｅドソ,ぢ-ﾂｔ"
+},
+{
+"input": "う；",
+"args": {
+"mode": "NFD"
+},
+"expected": "う；"
+},
+{
+"input": "｣＠ヶめぁヰレＭ\"ヒ",
+"args": {
+"mode": "NFD"
+},
+"expected": "｣＠ヶめぁヰレＭ\"ヒ"
+},
+{
+"input": "たゆａＧゔ",
+"args": {
+"mode": "NFD"
+},
+"expected": "たゆａＧゔ"
+},
+{
+"input": "g",
+"args": {
+"mode": "NFD"
+},
+"expected": "g"
+},
+{
+"input": "tすぞﾊ、ｓＺｓ+V",
+"args": {
+"mode": "NFD"
+},
+"expected": "tすぞﾊ、ｓＺｓ+V"
+},
+{
+"input": "がヶこゴ",
+"args": {
+"mode": "NFD"
+},
+"expected": "がヶこゴ"
+},
+{
+"input": "゛ﾟ７ｏォＭ.",
+"args": {
+"mode": "NFD"
+},
+"expected": "゛ﾟ７ｏォＭ."
+},
+{
+"input": "ァ\"クんタが＠ゼぅへ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ァ\"クんタが＠ゼぅへ"
+},
+{
+"input": "わiﾊゖ",
+"args": {
+"mode": "NFD"
+},
+"expected": "わiﾊゖ"
+},
+{
+"input": "_ｱ",
+"args": {
+"mode": "NFD"
+},
+"expected": "_ｱ"
+},
+{
+"input": "ﾁプをペばＲエ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾁプをペばＲエ"
+},
+{
+"input": "むiがぺｕモジぉ",
+"args": {
+"mode": "NFD"
+},
+"expected": "むiがぺｕモジぉ"
+},
+{
+"input": "–mスっとa",
+"args": {
+"mode": "NFD"
+},
+"expected": "-mスっとa"
+},
+{
+"input": "ｺぜnＲきる＃＄ボ〜ﾃ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｺぜnＲきる＃＄ボーﾃ"
+},
+{
+"input": "ｻx",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｻx"
+},
+{
+"input": "Dﾍｐａルホ｀｛のｷ",
+"args": {
+"mode": "NFD"
+},
+"expected": "Dﾍｐａルホ｀｛のｷ"
+},
+{
+"input": "ｩ━ﾔ５ぉz_a",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｩーﾔ５ぉz_a"
+},
+{
+"input": "Ｓげﾊ",
+"args": {
+"mode": "NFD"
+},
+"expected": "Ｓげﾊ"
+},
+{
+"input": "ｯヷ2ＮＯﾞヸz=ヮ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｯヷ2ＮＯﾞヸz=ヮ"
+},
+{
+"input": "ｑ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｑ"
+},
+{
+"input": "とアi",
+"args": {
+"mode": "NFD"
+},
+"expected": "とアi"
+},
+{
+"input": "よﾉ！の{ヸａｧ",
+"args": {
+"mode": "NFD"
+},
+"expected": "よﾉ！の{ヸａｧ"
+},
+{
+"input": "?ネＨ(べポ｣こソ－ｫ`",
+"args": {
+"mode": "NFD"
+},
+"expected": "?ネＨ(べポ｣こソーｫ`"
+},
+{
+"input": "ペンり",
+"args": {
+"mode": "NFD"
+},
+"expected": "ペンり"
+},
+{
+"input": "ｭゑａ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｭゑａ"
+},
+{
+"input": "ッo'べＬﾑｸィっケわx",
+"args": {
+"mode": "NFD"
+},
+"expected": "ッo'べＬﾑｸィっケわx"
+},
+{
+"input": "ｧ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｧ"
+},
+{
+"input": "ﾙﾊqー−‐｜",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾙﾊqー--｜"
+},
+{
+"input": "ぜHとだ＆かゴ１ＮコｬＡ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ぜHとだ＆かゴ１ＮコｬＡ"
+},
+{
+"input": "らとザョl",
+"args": {
+"mode": "NFD"
+},
+"expected": "らとザョl"
+},
+{
+"input": "ヶ2＇の⁃ムﾉｽ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ヶ2＇の-ムﾉｽ"
+},
+{
+"input": "ヰれ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ヰれ"
+},
+{
+"input": "ﾔごＵ、ガI<［",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾔごＵ、ガI<［"
+},
+{
+"input": "ラKワピむ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ラKワピむ"
+},
+{
+"input": "ｚヌョクｴァ」さｹｷ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｚヌョクｴァ」さｹｷ"
+},
+{
+"input": "ギ|",
+"args": {
+"mode": "NFD"
+},
+"expected": "ギ|"
+},
+{
+"input": "う１？֊Wデ巴ぢヵﾍoざ",
+"args": {
+"mode": "NFD"
+},
+"expected": "う１？-Wデ巴ぢヵﾍoざ"
+},
+{
+"input": "｣ﾃＮOIｔｳねd",
+"args": {
+"mode": "NFD"
+},
+"expected": "｣ﾃＮOIｔｳねd"
+},
+{
+"input": "ﾞ＼",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾞ＼"
+},
+{
+"input": ".ｙば6֊＋ｆｂWナソ‑",
+"args": {
+"mode": "NFD"
+},
+"expected": ".ｙば6-＋ｆｂWナソ-"
+},
+{
+"input": "y",
+"args": {
+"mode": "NFD"
+},
+"expected": "y"
+},
+{
+"input": "Ｋﾚぅxぉ",
+"args": {
+"mode": "NFD"
+},
+"expected": "Ｋﾚぅxぉ"
+},
+{
+"input": "ゝヨｙｊ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ゝヨｙｊ"
+},
+{
+"input": "ｘＹ˗アﾇ!きｏ`",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｘＹ-アﾇ!きｏ`"
+},
+{
+"input": "ｵザﾓポ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｵザﾓポ"
+},
+{
+"input": "えシw3/ヨグ－・ぃべ霞",
+"args": {
+"mode": "NFD"
+},
+"expected": "えシw3/ヨグー・ぃべ霞"
+},
+{
+"input": "⁃`ぉマィ関ｳれ］２８",
+"args": {
+"mode": "NFD"
+},
+"expected": "-`ぉマィ関ｳれ］２８"
+},
+{
+"input": "．ｸｎ7Ｍ>ｪ8カニﾚ",
+"args": {
+"mode": "NFD"
+},
+"expected": "．ｸｎ7Ｍ>ｪ8カニﾚ"
+},
+{
+"input": "てそ6ｍ",
+"args": {
+"mode": "NFD"
+},
+"expected": "てそ6ｍ"
+},
+{
+"input": "rｰＩ_",
+"args": {
+"mode": "NFD"
+},
+"expected": "rｰＩ_"
+},
+{
+"input": "ヶク",
+"args": {
+"mode": "NFD"
+},
+"expected": "ヶク"
+},
+{
+"input": "そぁ＜ねも／ﾐ%マヸｦペ",
+"args": {
+"mode": "NFD"
+},
+"expected": "そぁ＜ねも／ﾐ%マヸｦペ"
+},
+{
+"input": "‐ｵせﾇ0ヺmモ－ゎ3い",
+"args": {
+"mode": "NFD"
+},
+"expected": "-ｵせﾇ0ヺmモーゎ3い"
+},
+{
+"input": "ゼRﾇ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ゼRﾇ"
+},
+{
+"input": "–&ヰれOｘセ＃",
+"args": {
+"mode": "NFD"
+},
+"expected": "-&ヰれOｘセ＃"
+},
+{
+"input": "ーぜ4<リjろ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ーぜ4<リjろ"
+},
+{
+"input": "ゥｫォぢ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ゥｫォぢ"
+},
+{
+"input": "％fAclチ",
+"args": {
+"mode": "NFD"
+},
+"expected": "％fAclチ"
+},
+{
+"input": "─う#",
+"args": {
+"mode": "NFD"
+},
+"expected": "ーう#"
+},
+{
+"input": "OキＡｵ2ヵA",
+"args": {
+"mode": "NFD"
+},
+"expected": "OキＡｵ2ヵA"
+},
+{
+"input": "ゑ＠ミ1Ｌヶヅ─7g",
+"args": {
+"mode": "NFD"
+},
+"expected": "ゑ＠ミ1Ｌヶヅー7g"
+},
+{
+"input": "バ–‒",
+"args": {
+"mode": "NFD"
+},
+"expected": "バ--"
+},
+{
+"input": " ｿ˗ヷ～ヅゞＸ/Ｂグ",
+"args": {
+"mode": "NFD"
+},
+"expected": " ｿ-ヷーヅゞＸ/Ｂグ"
+},
+{
+"input": "とあわふﾉ４ン",
+"args": {
+"mode": "NFD"
+},
+"expected": "とあわふﾉ４ン"
+},
+{
+"input": "く",
+"args": {
+"mode": "NFD"
+},
+"expected": "く"
+},
+{
+"input": "ぉ・NモＭぷタヲ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ぉ・NモＭぷタヲ"
+},
+{
+"input": "｣ボちべ",
+"args": {
+"mode": "NFD"
+},
+"expected": "｣ボちべ"
+},
+{
+"input": "ゕ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ゕ"
+},
+{
+"input": "プぅｰネ]S",
+"args": {
+"mode": "NFD"
+},
+"expected": "プぅｰネ]S"
+},
+{
+"input": "ゃヴｸ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ゃヴｸ"
+},
+{
+"input": "ぢｋ＇ナＯぴよ｣",
+"args": {
+"mode": "NFD"
+},
+"expected": "ぢｋ＇ナＯぴよ｣"
+},
+{
+"input": "ナュ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ナュ"
+},
+{
+"input": "ﾉ　Gゖ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾉ　Gゖ"
+},
+{
+"input": "ｉぇsｵﾆホ－P ｬ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｉぇsｵﾆホーP ｬ"
+},
+{
+"input": "R)ｔ&~､め。ズｪ",
+"args": {
+"mode": "NFD"
+},
+"expected": "R)ｔ&~､め。ズｪ"
+},
+{
+"input": "ｸﾓネズチﾛせＤむdク",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｸﾓネズチﾛせＤむdク"
+},
+{
+"input": "ハﾆキＵちゼａい˗n０，",
+"args": {
+"mode": "NFD"
+},
+"expected": "ハﾆキＵちゼａい-n０，"
+},
+{
+"input": "ぞｪWＰケオ−Hネ､ﾘ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ぞｪWＰケオ-Hネ､ﾘ"
+},
+{
+"input": "iＦウVＳ<ｃ＿”",
+"args": {
+"mode": "NFD"
+},
+"expected": "iＦウVＳ<ｃ＿\""
+},
+{
+"input": "ュ;エ－ﾇﾇア",
+"args": {
+"mode": "NFD"
+},
+"expected": "ュ;エーﾇﾇア"
+},
+{
+"input": "･ｿノゎﾙ",
+"args": {
+"mode": "NFD"
+},
+"expected": "･ｿノゎﾙ"
+},
+{
+"input": "ニヴぷTＵまf",
+"args": {
+"mode": "NFD"
+},
+"expected": "ニヴぷTＵまf"
+},
+{
+"input": "ﾁハ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾁハ"
+},
+{
+"input": "ホRｌゑょ」Ｆめ#<",
+"args": {
+"mode": "NFD"
+},
+"expected": "ホRｌゑょ」Ｆめ#<"
+},
+{
+"input": "ヤピＵ。",
+"args": {
+"mode": "NFD"
+},
+"expected": "ヤピＵ。"
+},
+{
+"input": "ニじo｛ｆエﾎＡﾌ３６",
+"args": {
+"mode": "NFD"
+},
+"expected": "ニじo｛ｆエﾎＡﾌ３６"
+},
+{
+"input": "ﾔｙ─@Ｌ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾔｙー@Ｌ"
+},
+{
+"input": "C｛",
+"args": {
+"mode": "NFD"
+},
+"expected": "C｛"
+},
+{
+"input": "ｰＥｅＹp（ﾂｲロ　a？",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｰＥｅＹp（ﾂｲロ　a？"
+},
+{
+"input": "JんたてフＸ6＊フろ",
+"args": {
+"mode": "NFD"
+},
+"expected": "JんたてフＸ6＊フろ"
+},
+{
+"input": "〜ゐ＠ぺ＾,$dヲレ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ーゐ＠ぺ＾,$dヲレ"
+},
+{
+"input": "７＿ぶ０ｼＶィi",
+"args": {
+"mode": "NFD"
+},
+"expected": "７＿ぶ０ｼＶィi"
+},
+{
+"input": "ざ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ざ"
+},
+{
+"input": "へ―Ｓ",
+"args": {
+"mode": "NFD"
+},
+"expected": "へ-Ｓ"
+},
+{
+"input": "ｵﾖ０ﾇｩZ/ぇオぐﾒ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｵﾖ０ﾇｩZ/ぇオぐﾒ"
+},
+{
+"input": "ﾐ｢Ｉジﾔめテ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾐ｢Ｉジﾔめテ"
+},
+{
+"input": "ゖ━＞",
+"args": {
+"mode": "NFD"
+},
+"expected": "ゖー＞"
+},
+{
+"input": "テﾙぼそ＞ざＭ",
+"args": {
+"mode": "NFD"
+},
+"expected": "テﾙぼそ＞ざＭ"
+},
+{
+"input": "ワゥヴベ7Ｓｊ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ワゥヴベ7Ｓｊ"
+},
+{
+"input": "Ｇ＿一0すｓ％セヵ",
+"args": {
+"mode": "NFD"
+},
+"expected": "Ｇ＿一0すｓ％セヵ"
+},
+{
+"input": "．",
+"args": {
+"mode": "NFD"
+},
+"expected": "．"
+},
+{
+"input": "Eプゾ　９霞&Dむwあ.",
+"args": {
+"mode": "NFD"
+},
+"expected": "Eプゾ　９霞&Dむwあ."
+},
+{
+"input": "Ｇ’ﾉヲ",
+"args": {
+"mode": "NFD"
+},
+"expected": "Ｇ'ﾉヲ"
+},
+{
+"input": "え0ピｑろ\"",
+"args": {
+"mode": "NFD"
+},
+"expected": "え0ピｑろ\""
+},
+{
+"input": "/ｉフＫＣFL＇ゾね",
+"args": {
+"mode": "NFD"
+},
+"expected": "/ｉフＫＣFL＇ゾね"
+},
+{
+"input": "‑Ｃヌ",
+"args": {
+"mode": "NFD"
+},
+"expected": "-Ｃヌ"
+},
+{
+"input": "%jソミ",
+"args": {
+"mode": "NFD"
+},
+"expected": "%jソミ"
+},
+{
+"input": "’Gｔ",
+"args": {
+"mode": "NFD"
+},
+"expected": "'Gｔ"
+},
+{
+"input": "ｋ．．ワｅ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｋ．．ワｅ"
+},
+{
+"input": "をＹ］Ｚe",
+"args": {
+"mode": "NFD"
+},
+"expected": "をＹ］Ｚe"
+},
+{
+"input": "”ｊぉ*テゞ３z",
+"args": {
+"mode": "NFD"
+},
+"expected": "\"ｊぉ*テゞ３z"
+},
+{
+"input": "J］プギｪＶャ",
+"args": {
+"mode": "NFD"
+},
+"expected": "J］プギｪＶャ"
+},
+{
+"input": "ち",
+"args": {
+"mode": "NFD"
+},
+"expected": "ち"
+},
+{
+"input": "７サ)〜ｸワｺ“",
+"args": {
+"mode": "NFD"
+},
+"expected": "７サ)ーｸワｺ\""
+},
+{
+"input": "るcq６＿ｐヮヮベゼﾝ‐",
+"args": {
+"mode": "NFD"
+},
+"expected": "るcq６＿ｐヮヮベゼﾝ-"
+},
+{
+"input": "！─わｆホゅﾛ”*",
+"args": {
+"mode": "NFD"
+},
+"expected": "！ーわｆホゅﾛ\"*"
+},
+{
+"input": "4霞＋び—",
+"args": {
+"mode": "NFD"
+},
+"expected": "4霞＋びー"
+},
+{
+"input": "Ｚヺ﹣Hよラ\"ｾ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ＺヺーHよラ\"ｾ"
+},
+{
+"input": "ﾂﾝゅKｺュcンNﾖ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾂﾝゅKｺュcンNﾖ"
+},
+{
+"input": "くﾁ",
+"args": {
+"mode": "NFD"
+},
+"expected": "くﾁ"
+},
+{
+"input": "lペ｝n}ヰツｴ",
+"args": {
+"mode": "NFD"
+},
+"expected": "lペ｝n}ヰツｴ"
+},
+{
+"input": "ン\"˗月Bゕ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ン\"-月Bゕ"
+},
+{
+"input": "＜U─るXｭべぃナ_。",
+"args": {
+"mode": "NFD"
+},
+"expected": "＜UーるXｭべぃナ_。"
+},
+{
+"input": "~ケャｐバダ]ジ",
+"args": {
+"mode": "NFD"
+},
+"expected": "~ケャｐバダ]ジ"
+},
+{
+"input": "GAＯﾘCヹFｊｔ：のs",
+"args": {
+"mode": "NFD"
+},
+"expected": "GAＯﾘCヹFｊｔ：のs"
+},
+{
+"input": "ー(＞ﾚb３せ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ー(＞ﾚb３せ"
+},
+{
+"input": "ﾅねょｃ＠ケQ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾅねょｃ＠ケQ"
+},
+{
+"input": "ゅzさｿＺヸ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ゅzさｿＺヸ"
+},
+{
+"input": "ｱﾔをぱ＂",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｱﾔをぱ＂"
+},
+{
+"input": "ゎr+！ﾝとゐミ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ゎr+！ﾝとゐミ"
+},
+{
+"input": "gsｍスヰａ ",
+"args": {
+"mode": "NFD"
+},
+"expected": "gsｍスヰａ "
+},
+{
+"input": "｛ぱﾛb6ニヒほ＂＞",
+"args": {
+"mode": "NFD"
+},
+"expected": "｛ぱﾛb6ニヒほ＂＞"
+},
+{
+"input": "ハゼニ─Eた;ゼ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ハゼニーEた;ゼ"
+},
+{
+"input": "こウふｍくォ〜zuぴＧる",
+"args": {
+"mode": "NFD"
+},
+"expected": "こウふｍくォーzuぴＧる"
+},
+{
+"input": "ャ月ｚァ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ャ月ｚァ"
+},
+{
+"input": "ﾕェゼ一月+Q>ォ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾕェゼ一月+Q>ォ"
+},
+{
+"input": "めKNﾝGゐず#",
+"args": {
+"mode": "NFD"
+},
+"expected": "めKNﾝGゐず#"
+},
+{
+"input": "ゝヨてｴCg＼ツ｣ブぐｚ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ゝヨてｴCg＼ツ｣ブぐｚ"
+},
+{
+"input": "—ｋｬ|",
+"args": {
+"mode": "NFD"
+},
+"expected": "ーｋｬ|"
+},
+{
+"input": "Ｋにちィｷ・ﾛ",
+"args": {
+"mode": "NFD"
+},
+"expected": "Ｋにちィｷ・ﾛ"
+},
+{
+"input": " Ｙ関ｗｃｩﾗスyﾚ、",
+"args": {
+"mode": "NFD"
+},
+"expected": " Ｙ関ｗｃｩﾗスyﾚ、"
+},
+{
+"input": "ヵｻノ!シ֊･ｐ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ヵｻノ!シ-･ｐ"
+},
+{
+"input": "ﾅＢぬ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ﾅＢぬ"
+},
+{
+"input": "も﹣XA",
+"args": {
+"mode": "NFD"
+},
+"expected": "もーXA"
+},
+{
+"input": "‒Ｑｿ",
+"args": {
+"mode": "NFD"
+},
+"expected": "-Ｑｿ"
+},
+{
+"input": "Ｇゐ’ォ巴Ｕ‐シﾛｐﾆＪ",
+"args": {
+"mode": "NFD"
+},
+"expected": "Ｇゐ'ォ巴Ｕ-シﾛｐﾆＪ"
+},
+{
+"input": "ｫｚ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ｫｚ"
+},
+{
+"input": "ん＇チl”Ｌ",
+"args": {
+"mode": "NFD"
+},
+"expected": "ん＇チl\"Ｌ"
+},
+{
+"input": "ﾃｨﾛ･フィナ〜レ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ティロ・フィナーレ"
+},
+{
+"input": "巴",
+"args": {
+"mode": "NFKC"
+},
+"expected": "巴"
+},
+{
+"input": "霞",
+"args": {
+"mode": "NFKC"
+},
+"expected": "霞"
+},
+{
+"input": "関",
+"args": {
+"mode": "NFKC"
+},
+"expected": "関"
+},
+{
+"input": "一",
+"args": {
+"mode": "NFKC"
+},
+"expected": "一"
+},
+{
+"input": "月",
+"args": {
+"mode": "NFKC"
+},
+"expected": "月"
+},
+{
+"input": "〜",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ー"
+},
+{
+"input": "～",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ー"
+},
+{
+"input": "’",
+"args": {
+"mode": "NFKC"
+},
+"expected": "'"
+},
+{
+"input": "”",
+"args": {
+"mode": "NFKC"
+},
+"expected": "\""
+},
+{
+"input": "“",
+"args": {
+"mode": "NFKC"
+},
+"expected": "\""
+},
+{
+"input": "―",
+"args": {
+"mode": "NFKC"
+},
+"expected": "-"
+},
+{
+"input": "‐",
+"args": {
+"mode": "NFKC"
+},
+"expected": "-"
+},
+{
+"input": "˗",
+"args": {
+"mode": "NFKC"
+},
+"expected": "-"
+},
+{
+"input": "֊",
+"args": {
+"mode": "NFKC"
+},
+"expected": "-"
+},
+{
+"input": "‑",
+"args": {
+"mode": "NFKC"
+},
+"expected": "-"
+},
+{
+"input": "‒",
+"args": {
+"mode": "NFKC"
+},
+"expected": "-"
+},
+{
+"input": "–",
+"args": {
+"mode": "NFKC"
+},
+"expected": "-"
+},
+{
+"input": "⁃",
+"args": {
+"mode": "NFKC"
+},
+"expected": "-"
+},
+{
+"input": "⁻",
+"args": {
+"mode": "NFKC"
+},
+"expected": "-"
+},
+{
+"input": "₋",
+"args": {
+"mode": "NFKC"
+},
+"expected": "-"
+},
+{
+"input": "−",
+"args": {
+"mode": "NFKC"
+},
+"expected": "-"
+},
+{
+"input": "﹣",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ー"
+},
+{
+"input": "－",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ー"
+},
+{
+"input": "—",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ー"
+},
+{
+"input": "━",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ー"
+},
+{
+"input": "─",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ー"
+},
+{
+"input": "゛",
+"args": {
+"mode": "NFKC"
+},
+"expected": " ゙"
+},
+{
+"input": "ヵ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ヵ"
+},
+{
+"input": "ヶ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ヶ"
+},
+{
+"input": "ﾊけf~な　プヨ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ハけf~な プヨ"
+},
+{
+"input": "サjgヘぶｷヲダ=＼も",
+"args": {
+"mode": "NFKC"
+},
+"expected": "サjgヘぶキヲダ=\\も"
+},
+{
+"input": "uJ～ｶｰ＋｣･オ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "uJーカー+」・オ"
+},
+{
+"input": "ｓでL＜セ５Ｔ＾",
+"args": {
+"mode": "NFKC"
+},
+"expected": "sでL<セ5T^"
+},
+{
+"input": "ヶ[",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ヶ["
+},
+{
+"input": "ヅ4｢デこｼベ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ヅ4「デこシベ"
+},
+{
+"input": "「",
+"args": {
+"mode": "NFKC"
+},
+"expected": "「"
+},
+{
+"input": "ワ。ゅゆギeヱ＾",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ワ。ゅゆギeヱ^"
+},
+{
+"input": "dＴワｵ\\ＪLＹ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "dTワオ\\JLY"
+},
+{
+"input": "ﾃばｓﾆ４4ぁ$",
+"args": {
+"mode": "NFKC"
+},
+"expected": "テばsニ44ぁ$"
+},
+{
+"input": "WqZ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "WqZ"
+},
+{
+"input": "7",
+"args": {
+"mode": "NFKC"
+},
+"expected": "7"
+},
+{
+"input": "<“Cに",
+"args": {
+"mode": "NFKC"
+},
+"expected": "<\"Cに"
+},
+{
+"input": "oＲバ．U＜ｍ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "oRバ.U<m"
+},
+{
+"input": "ぼﾚyﾂJョｲG",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ぼレyツJョイG"
+},
+{
+"input": "Ｕふナヘッ「レ［zッ,P",
+"args": {
+"mode": "NFKC"
+},
+"expected": "Uふナヘッ「レ[zッ,P"
+},
+{
+"input": "]ゖギヲギBc1ヶクｬフ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "]ゖギヲギBc1ヶクャフ"
+},
+{
+"input": "ﾎ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ホ"
+},
+{
+"input": "ﾋヹﾄ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ヒヹト"
+},
+{
+"input": "hﾃノ：ふぅｲＸ－",
+"args": {
+"mode": "NFKC"
+},
+"expected": "hテノ:ふぅイXー"
+},
+{
+"input": "‒Ｏ―aざi0ョょＷ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "-O-aざi0ョょW"
+},
+{
+"input": "，りﾍコはふゆ",
+"args": {
+"mode": "NFKC"
+},
+"expected": ",りヘコはふゆ"
+},
+{
+"input": "ｒQごそh",
+"args": {
+"mode": "NFKC"
+},
+"expected": "rQごそh"
+},
+{
+"input": "ｎ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "n"
+},
+{
+"input": "ﾒｊ？えFだゃｆデ、",
+"args": {
+"mode": "NFKC"
+},
+"expected": "メj?えFだゃfデ、"
+},
+{
+"input": "lＹ.ウ6ゑっ#ﾈトュ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "lY.ウ6ゑっ#ネトュ"
+},
+{
+"input": "ぞく－ヶ巴",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ぞくーヶ巴"
+},
+{
+"input": "＼<メお=ﾇヲＶビ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "\\<メお=ヌヲVビ"
+},
+{
+"input": "｀てｄＮ｜ッひヶvｰﾘ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "`てdN|ッひヶvーリ"
+},
+{
+"input": "ふョｋ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ふョk"
+},
+{
+"input": "ﾞa",
+"args": {
+"mode": "NFKC"
+},
+"expected": "゙a"
+},
+{
+"input": "ヵア＜Zえぁホ9━",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ヵア<Zえぁホ9ー"
+},
+{
+"input": "ﾐ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ミ"
+},
+{
+"input": "ん＋ＬqB‑　@｜ｽｋ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ん+LqB- @|スk"
+},
+{
+"input": "でダﾘっﾒホAタDpもホ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "でダリっメホAタDpもホ"
+},
+{
+"input": "５ﾔパゥ;～₋",
+"args": {
+"mode": "NFKC"
+},
+"expected": "5ヤパゥ;ー-"
+},
+{
+"input": "]ゕ]ゾ˗ボ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "]ゕ]ゾ-ボ"
+},
+{
+"input": "んク｝3ヒ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "んク}3ヒ"
+},
+{
+"input": "ﾁ～わｅ━ャNゼ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "チーわeーャNゼ"
+},
+{
+"input": "ｹ～チコざヮルﾔルゖｲ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ケーチコざヮルヤルゖイ"
+},
+{
+"input": "ぜなo",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ぜなo"
+},
+{
+"input": "＊ざ＇４ぁ|ﾜ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "*ざ'4ぁ|ワ"
+},
+{
+"input": "｛ゝ~＠Hぼﾐちペ＠tq",
+"args": {
+"mode": "NFKC"
+},
+"expected": "{ゝ~@Hぼミちペ@tq"
+},
+{
+"input": "ｾﾆを＂y「jみ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "セニを\"y「jみ"
+},
+{
+"input": "－z",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ーz"
+},
+{
+"input": "（Bﾐ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "(Bミ"
+},
+{
+"input": "ｇ＝アぅ＊一－ＹN%：",
+"args": {
+"mode": "NFKC"
+},
+"expected": "g=アぅ*一ーYN%:"
+},
+{
+"input": "と｀ヶQ‑;w!ZＣＮ\\",
+"args": {
+"mode": "NFKC"
+},
+"expected": "と`ヶQ-;w!ZCN\\"
+},
+{
+"input": "ｉiｰ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "iiー"
+},
+{
+"input": "J~Dｷﾇ６Ｄc",
+"args": {
+"mode": "NFKC"
+},
+"expected": "J~Dキヌ6Dc"
+},
+{
+"input": "ヶﾞざぼ＊Ｒアイポ．ｉ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ヶ゙ざぼ*Rアイポ.i"
+},
+{
+"input": "ﾌでNぴやごＷベぇﾓjユ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "フでNぴやごWベぇモjユ"
+},
+{
+"input": "グ？＠",
+"args": {
+"mode": "NFKC"
+},
+"expected": "グ?@"
+},
+{
+"input": "ドｿマｼ？ウ．プけ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ドソマシ?ウ.プけ"
+},
+{
+"input": "ｵ\\　ねヴし",
+"args": {
+"mode": "NFKC"
+},
+"expected": "オ\\ ねヴし"
+},
+{
+"input": "ピ８",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ピ8"
+},
+{
+"input": ".ｋｚ!ﾛ｛｡bま",
+"args": {
+"mode": "NFKC"
+},
+"expected": ".kz!ロ{。bま"
+},
+{
+"input": "くァＧぜ0ガl",
+"args": {
+"mode": "NFKC"
+},
+"expected": "くァGぜ0ガl"
+},
+{
+"input": "｛ｃハﾜ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "{cハワ"
+},
+{
+"input": "でｍ｝",
+"args": {
+"mode": "NFKC"
+},
+"expected": "でm}"
+},
+{
+"input": "とふにﾚ0；ｇ;-＜",
+"args": {
+"mode": "NFKC"
+},
+"expected": "とふにレ0;g;-<"
+},
+{
+"input": "9",
+"args": {
+"mode": "NFKC"
+},
+"expected": "9"
+},
+{
+"input": "，｢パ巴1ロ［ｖロ＠",
+"args": {
+"mode": "NFKC"
+},
+"expected": ",「パ巴1ロ[vロ@"
+},
+{
+"input": "ゑ#F^ヱﾆゆ４",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ゑ#F^ヱニゆ4"
+},
+{
+"input": "]くゝｼほ.そl",
+"args": {
+"mode": "NFKC"
+},
+"expected": "]くゝシほ.そl"
+},
+{
+"input": "＝ＴざY<U?%かょ｣;",
+"args": {
+"mode": "NFKC"
+},
+"expected": "=TざY<U?%かょ」;"
+},
+{
+"input": "．ﾃヲ{kj",
+"args": {
+"mode": "NFKC"
+},
+"expected": ".テヲ{kj"
+},
+{
+"input": "ヺトﾌマぴな，3",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ヺトフマぴな,3"
+},
+{
+"input": "ｋ'",
+"args": {
+"mode": "NFKC"
+},
+"expected": "k'"
+},
+{
+"input": "2—1ヲｊＶュＳ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "2ー1ヲjVュS"
+},
+{
+"input": "ゾざナ０",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ゾざナ0"
+},
+{
+"input": "ｓＬ一～Ｅ%ザ\"‑#ﾄね",
+"args": {
+"mode": "NFKC"
+},
+"expected": "sL一ーE%ザ\"-#トね"
+},
+{
+"input": "クｘあぐバﾖ＜{",
+"args": {
+"mode": "NFKC"
+},
+"expected": "クxあぐバヨ<{"
+},
+{
+"input": "ボヸ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ボヸ"
+},
+{
+"input": "—Yっﾓ％アゅマェ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ーYっモ%アゅマェ"
+},
+{
+"input": "Ｖ@８5ﾅPヰ“",
+"args": {
+"mode": "NFKC"
+},
+"expected": "V@85ナPヰ\""
+},
+{
+"input": "!",
+"args": {
+"mode": "NFKC"
+},
+"expected": "!"
+},
+{
+"input": "ワネﾍaひｎわｯビるぇ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ワネヘaひnわッビるぇ"
+},
+{
+"input": "ゝれwＬP”ﾘじ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ゝれwLP\"リじ"
+},
+{
+"input": "ｋ2グやﾂ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "k2グやツ"
+},
+{
+"input": "Ｕ？,ねｱて",
+"args": {
+"mode": "NFKC"
+},
+"expected": "U?,ねアて"
+},
+{
+"input": "Z4f//ヵぷあ=",
+"args": {
+"mode": "NFKC"
+},
+"expected": "Z4f//ヵぷあ="
+},
+{
+"input": "ｪ～ｵＺ`64じ—こ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ェーオZ`64じーこ"
+},
+{
+"input": "コ＃ツヅ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "コ#ツヅ"
+},
+{
+"input": "Ｓ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "S"
+},
+{
+"input": "ﾕ֊ヵ%シ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ユ-ヵ%シ"
+},
+{
+"input": "p％,だジ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "p%,だジ"
+},
+{
+"input": "ｓﾅ％ノ７て]チcー",
+"args": {
+"mode": "NFKC"
+},
+"expected": "sナ%ノ7て]チcー"
+},
+{
+"input": "キブしﾟナｨ＃",
+"args": {
+"mode": "NFKC"
+},
+"expected": "キブし゚ナィ#"
+},
+{
+"input": "ぬゖGＤ／パャピ*ｒ>",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ぬゖGD/パャピ*r>"
+},
+{
+"input": "べＴ，＾一ｄ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "べT,^一d"
+},
+{
+"input": "げも“シrQWぁあゐケ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "げも\"シrQWぁあゐケ"
+},
+{
+"input": "＼",
+"args": {
+"mode": "NFKC"
+},
+"expected": "\\"
+},
+{
+"input": "？いubテUCぁ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "?いubテUCぁ"
+},
+{
+"input": "タ}Bゕ−",
+"args": {
+"mode": "NFKC"
+},
+"expected": "タ}Bゕ-"
+},
+{
+"input": "ヒー．ピプエ9ゔほ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ヒー.ピプエ9ゔほ"
+},
+{
+"input": "モCｖム&ク７ﾍ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "モCvム&ク7ヘ"
+},
+{
+"input": "ﾛィQｙ゛ク",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ロィQy ゙ク"
+},
+{
+"input": "｜}ヲﾘハｘｼすＵシｬげ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "|}ヲリハxシすUシャげ"
+},
+{
+"input": "ヲ？‐ｂソ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ヲ?-bソ"
+},
+{
+"input": "せレ⁃はＳ）]Nズ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "せレ-はS)]Nズ"
+},
+{
+"input": "ゲ５vｌベぉＧｏムゥが",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ゲ5vlベぉGoムゥが"
+},
+{
+"input": "タ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "タ"
+},
+{
+"input": "ぢ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ぢ"
+},
+{
+"input": "て～ﾊｚX7\\＝ﾅ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "てーハzX7\\=ナ"
+},
+{
+"input": "ﾏヵ1",
+"args": {
+"mode": "NFKC"
+},
+"expected": "マヵ1"
+},
+{
+"input": "ﾂべヨ–",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ツべヨ-"
+},
+{
+"input": "｡B＾ﾉア4ヮQ`ホソｳ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "。B^ノア4ヮQ`ホソウ"
+},
+{
+"input": "Gヶュ〜t～ﾛR",
+"args": {
+"mode": "NFKC"
+},
+"expected": "GヶューtーロR"
+},
+{
+"input": "˗”８デ＋ツ／ョＹ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "-\"8デ+ツ/ョY"
+},
+{
+"input": "﹣”B",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ー\"B"
+},
+{
+"input": "ゑ3ンﾑガ–ぎたヰ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ゑ3ンムガ-ぎたヰ"
+},
+{
+"input": "う\\－i＼７ﾋおＹ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "う\\ーi\\7ヒおY"
+},
+{
+"input": "ベヘーx4ガ－ﾓＯ‒",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ベヘーx4ガーモO-"
+},
+{
+"input": "D",
+"args": {
+"mode": "NFKC"
+},
+"expected": "D"
+},
+{
+"input": "n２まｍCK１じユN",
+"args": {
+"mode": "NFKC"
+},
+"expected": "n2まmCK1じユN"
+},
+{
+"input": "せヂuXで",
+"args": {
+"mode": "NFKC"
+},
+"expected": "せヂuXで"
+},
+{
+"input": "ｮ゛Xｕ8;CTぱﾛｻj",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ョ ゙Xu8;CTぱロサj"
+},
+{
+"input": "マＭＤぉ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "マMDぉ"
+},
+{
+"input": "さモソ＋ヒゅ(ｷい",
+"args": {
+"mode": "NFKC"
+},
+"expected": "さモソ+ヒゅ(キい"
+},
+{
+"input": "ぢいが７ヵLﾗパﾖ：D",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ぢいが7ヵLラパヨ:D"
+},
+{
+"input": "ﾂハ;関０",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ツハ;関0"
+},
+{
+"input": "+ゖ＆ｖウＴあ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "+ゖ&vウTあ"
+},
+{
+"input": "ﾌプｧﾏ｡ず0，ｉ、わゃ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "フプァマ。ず0,i、わゃ"
+},
+{
+"input": "ｆc",
+"args": {
+"mode": "NFKC"
+},
+"expected": "fc"
+},
+{
+"input": "＃ガじd月ｗＨゅみｗ？",
+"args": {
+"mode": "NFKC"
+},
+"expected": "#ガじd月wHゅみw?"
+},
+{
+"input": "ｃ^uﾟj霞ｪあぜ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "c^u゚j霞ェあぜ"
+},
+{
+"input": "ク",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ク"
+},
+{
+"input": "B",
+"args": {
+"mode": "NFKC"
+},
+"expected": "B"
+},
+{
+"input": "B（",
+"args": {
+"mode": "NFKC"
+},
+"expected": "B("
+},
+{
+"input": "ギねＫめ~ィぇＡびひt─",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ギねKめ~ィぇAびひtー"
+},
+{
+"input": "％Ｈﾟツみｘギエヌ[「-",
+"args": {
+"mode": "NFKC"
+},
+"expected": "%H゚ツみxギエヌ[「-"
+},
+{
+"input": "Lんｽゾ ｺ｡﹣ダゐ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "Lんスゾ コ。ーダゐ"
+},
+{
+"input": "～C",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ーC"
+},
+{
+"input": "ゔ「",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ゔ「"
+},
+{
+"input": "ﾞＴぼレ*ブﾄ＆よ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "゙Tぼレ*ブト&よ"
+},
+{
+"input": "ねOイoリズｗ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ねOイoリズw"
+},
+{
+"input": "Jぁ=Ｄ＼",
+"args": {
+"mode": "NFKC"
+},
+"expected": "Jぁ=D\\"
+},
+{
+"input": "ガヮTヌ＂",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ガヮTヌ\""
+},
+{
+"input": ")ｧJﾕゕ―ー+る“",
+"args": {
+"mode": "NFKC"
+},
+"expected": ")ァJユゕ-ー+る\""
+},
+{
+"input": "」ﾉｻ一ｷｌ〜､",
+"args": {
+"mode": "NFKC"
+},
+"expected": "」ノサ一キlー、"
+},
+{
+"input": "ａe",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ae"
+},
+{
+"input": "ﾍ一だてＱ‒“エモｈ&",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ヘ一だてQ-\"エモh&"
+},
+{
+"input": "ぬキGせおコｗ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ぬキGせおコw"
+},
+{
+"input": "i",
+"args": {
+"mode": "NFKC"
+},
+"expected": "i"
+},
+{
+"input": "ぽゖアょﾉＳIクａｹし＝",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ぽゖアょノSIクaケし="
+},
+{
+"input": "Ｍび",
+"args": {
+"mode": "NFKC"
+},
+"expected": "Mび"
+},
+{
+"input": "AｚヹＫケペlsぢれ%ャ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "AzヹKケペlsぢれ%ャ"
+},
+{
+"input": "aｗ｣ｋ０ニ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "aw」k0ニ"
+},
+{
+"input": "。ヨｐＹ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "。ヨpY"
+},
+{
+"input": "ゥぷ」ｮｅv＾のkのﾔ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ゥぷ」ョev^のkのヤ"
+},
+{
+"input": "uＯkﾖ，゛％ﾆ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "uOkヨ, ゙%ニ"
+},
+{
+"input": "ダﾓ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ダモ"
+},
+{
+"input": "─‑ヷ「ツt:rヹ'",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ー-ヷ「ツt:rヹ'"
+},
+{
+"input": "－n$xヮ<Wﾕ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ーn$xヮ<Wユ"
+},
+{
+"input": "cゑルみタ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "cゑルみタ"
+},
+{
+"input": "０7Nﾚh",
+"args": {
+"mode": "NFKC"
+},
+"expected": "07Nレh"
+},
+{
+"input": "ﾞnジボか｢ガﾝｊ−^",
+"args": {
+"mode": "NFKC"
+},
+"expected": "゙nジボか「ガンj-^"
+},
+{
+"input": "タケズに",
+"args": {
+"mode": "NFKC"
+},
+"expected": "タケズに"
+},
+{
+"input": "Ｏ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "O"
+},
+{
+"input": "ｂﾐ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "bミ"
+},
+{
+"input": "パ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "パ"
+},
+{
+"input": "リぐ{べぺ！＂ﾀ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "リぐ{べぺ!\"タ"
+},
+{
+"input": "ゲ_ば₋、ｏＷｙ‐c",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ゲ_ば-、oWy-c"
+},
+{
+"input": "ｧア７Tｧゃｊぇとぴぢ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ァア7Tァゃjぇとぴぢ"
+},
+{
+"input": "ぜサi$ウけ霞ねｊ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ぜサi$ウけ霞ねj"
+},
+{
+"input": "はっｹエFﾇじ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "はっケエFヌじ"
+},
+{
+"input": "qパｶPTヲゴf",
+"args": {
+"mode": "NFKC"
+},
+"expected": "qパカPTヲゴf"
+},
+{
+"input": "シｩ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "シゥ"
+},
+{
+"input": "ａわ7０ヂ|ぜN",
+"args": {
+"mode": "NFKC"
+},
+"expected": "aわ70ヂ|ぜN"
+},
+{
+"input": "－ﾔせ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ーヤせ"
+},
+{
+"input": ">ふｘｍＤz",
+"args": {
+"mode": "NFKC"
+},
+"expected": ">ふxmDz"
+},
+{
+"input": "@エｌ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "@エl"
+},
+{
+"input": "ﾏギﾎ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "マギホ"
+},
+{
+"input": "ズ)ゝｳﾑ６",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ズ)ゝウム6"
+},
+{
+"input": "(＃ガ.ざﾔゞ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "(#ガ.ざヤゞ"
+},
+{
+"input": "＠━ヵヵンかムｶぞペSｧ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "@ーヵヵンかムカぞペSァ"
+},
+{
+"input": "げ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "げ"
+},
+{
+"input": "5―ｦヸ＃",
+"args": {
+"mode": "NFKC"
+},
+"expected": "5-ヲヸ#"
+},
+{
+"input": "―˗０どﾕＯKヤhエゑx",
+"args": {
+"mode": "NFKC"
+},
+"expected": "--0どユOKヤhエゑx"
+},
+{
+"input": "メウチべＲンシｎMぴｶ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "メウチべRンシnMぴカ"
+},
+{
+"input": "Ｌ＊Ｎ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "L*N"
+},
+{
+"input": "くＶ[e",
+"args": {
+"mode": "NFKC"
+},
+"expected": "くV[e"
+},
+{
+"input": "ｋ.ﾁン",
+"args": {
+"mode": "NFKC"
+},
+"expected": "k.チン"
+},
+{
+"input": "キ７i:",
+"args": {
+"mode": "NFKC"
+},
+"expected": "キ7i:"
+},
+{
+"input": "｡Cヵ］オﾚＳ2i",
+"args": {
+"mode": "NFKC"
+},
+"expected": "。Cヵ]オレS2i"
+},
+{
+"input": "ｽ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ス"
+},
+{
+"input": "Z",
+"args": {
+"mode": "NFKC"
+},
+"expected": "Z"
+},
+{
+"input": "ネｳｴ。４｛",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ネウエ。4{"
+},
+{
+"input": "も～ぽﾆ}０ケうヮ／A",
+"args": {
+"mode": "NFKC"
+},
+"expected": "もーぽニ}0ケうヮ/A"
+},
+{
+"input": "ｼｽ”",
+"args": {
+"mode": "NFKC"
+},
+"expected": "シス\""
+},
+{
+"input": "ｚ‑ソ。iみaざキt",
+"args": {
+"mode": "NFKC"
+},
+"expected": "z-ソ。iみaざキt"
+},
+{
+"input": "？ﾇグゴＶのナｈデw",
+"args": {
+"mode": "NFKC"
+},
+"expected": "?ヌグゴVのナhデw"
+},
+{
+"input": "ヘMＣと？、",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ヘMCと?、"
+},
+{
+"input": "ﾅＦヵぬケン",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ナFヵぬケン"
+},
+{
+"input": "ぉpペゴ,ｭﾛセﾐ2",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ぉpペゴ,ュロセミ2"
+},
+{
+"input": "ごツ(ヲﾇ＇ヴテ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ごツ(ヲヌ'ヴテ"
+},
+{
+"input": "5ﾉ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "5ノ"
+},
+{
+"input": "Ｕｫｖ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "Uォv"
+},
+{
+"input": "レ［ﾊUクﾆﾟノUｃ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "レ[ハUクニ゚ノUc"
+},
+{
+"input": "Nミ[＊9７４‑Ｍ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "Nミ[*974-M"
+},
+{
+"input": "かｑグ”メ)ヰdワ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "かqグ\"メ)ヰdワ"
+},
+{
+"input": "ドゃ^／",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ドゃ^/"
+},
+{
+"input": "スY“もﾕごl",
+"args": {
+"mode": "NFKC"
+},
+"expected": "スY\"もユごl"
+},
+{
+"input": "ゎゞﾁｦ」ａ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ゎゞチヲ」a"
+},
+{
+"input": "ヒ*ワﾐOっキｍ{ﾚホ＊",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ヒ*ワミOっキm{レホ*"
+},
+{
+"input": "Ｗェ0ばhだ֊[V}～［",
+"args": {
+"mode": "NFKC"
+},
+"expected": "Wェ0ばhだ-[V}ー["
+},
+{
+"input": "ギ‐ゔ＠5Dッ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ギ-ゔ@5Dッ"
+},
+{
+"input": "ＢぺＵＭ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "BぺUM"
+},
+{
+"input": "t－。ｬcb",
+"args": {
+"mode": "NFKC"
+},
+"expected": "tー。ャcb"
+},
+{
+"input": "Jエ#トＢＸヴRｏ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "Jエ#トBXヴRo"
+},
+{
+"input": "ペマ&1ｊプ＃",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ペマ&1jプ#"
+},
+{
+"input": "ォろぽ＜7ずワ%",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ォろぽ<7ずワ%"
+},
+{
+"input": "ヮＳ］ｐゅヹﾕン",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ヮS]pゅヹユン"
+},
+{
+"input": "ｫﾞど",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ォ゙ど"
+},
+{
+"input": "がぼＪフチ\\アわ8ケミ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "がぼJフチ\\アわ8ケミ"
+},
+{
+"input": "プぐぞち–",
+"args": {
+"mode": "NFKC"
+},
+"expected": "プぐぞち-"
+},
+{
+"input": "！ﾐｅサｅブ＆ＢHゔ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "!ミeサeブ&BHゔ"
+},
+{
+"input": "Ｏpサ＊ヱぢﾚ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "Opサ*ヱぢレ"
+},
+{
+"input": "（Ｘご",
+"args": {
+"mode": "NFKC"
+},
+"expected": "(Xご"
+},
+{
+"input": "＇エ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "'エ"
+},
+{
+"input": "ぁﾗキｺ，　ＫVカグ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ぁラキコ, KVカグ"
+},
+{
+"input": "＃ﾕｒﾛっ・｛",
+"args": {
+"mode": "NFKC"
+},
+"expected": "#ユrロっ・{"
+},
+{
+"input": "やイぉぺn˗ｍ{ォ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "やイぉぺn-m{ォ"
+},
+{
+"input": "‑ぶワヮＪ-ベ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "-ぶワヮJ-ベ"
+},
+{
+"input": "ﾔ]タ｝aヺ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ヤ]タ}aヺ"
+},
+{
+"input": "˗ぢ　Ｔごｩ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "-ぢ Tごゥ"
+},
+{
+"input": "２ア1rビワl0",
+"args": {
+"mode": "NFKC"
+},
+"expected": "2ア1rビワl0"
+},
+{
+"input": "‑'ヨ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "-'ヨ"
+},
+{
+"input": "―ラＶけｾ˗ぞギヶ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "-ラVけセ-ぞギヶ"
+},
+{
+"input": "〜ぼスPX",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ーぼスPX"
+},
+{
+"input": "エ。",
+"args": {
+"mode": "NFKC"
+},
+"expected": "エ。"
+},
+{
+"input": "あ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "あ"
+},
+{
+"input": "パｾ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "パセ"
+},
+{
+"input": "らE－ゆ・ＶﾗVゞ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "らEーゆ・VラVゞ"
+},
+{
+"input": "Lw］yumゖ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "Lw]yumゖ"
+},
+{
+"input": "ｙ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "y"
+},
+{
+"input": "ｒH＾ｯｊＩｯFとｔＬ>",
+"args": {
+"mode": "NFKC"
+},
+"expected": "rH^ッjIッFとtL>"
+},
+{
+"input": "ｺやmが－セモぜ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "コやmがーセモぜ"
+},
+{
+"input": "ｨラ一Pぃサ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ィラ一Pぃサ"
+},
+{
+"input": "'﹣ヲｑﾋヶＱAヺュ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "'ーヲqヒヶQAヺュ"
+},
+{
+"input": "Ｆヮぽ［ｪ＆ほ”#s!､",
+"args": {
+"mode": "NFKC"
+},
+"expected": "Fヮぽ[ェ&ほ\"#s!、"
+},
+{
+"input": "“ﾜ＿関つ７５プヵ１ｂ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "\"ワ_関つ75プヵ1b"
+},
+{
+"input": "ゅ2ｧーcＦSめ月4",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ゅ2ァーcFSめ月4"
+},
+{
+"input": "月ｧｷｽヱQダボＧＲ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "月ァキスヱQダボGR"
+},
+{
+"input": "ｄ「ﾍ１ｅドソ,ぢ⁻ﾂｔ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "d「ヘ1eドソ,ぢ-ツt"
+},
+{
+"input": "う；",
+"args": {
+"mode": "NFKC"
+},
+"expected": "う;"
+},
+{
+"input": "｣＠ヶめぁヰレＭ\"ヒ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "」@ヶめぁヰレM\"ヒ"
+},
+{
+"input": "たゆａＧゔ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "たゆaGゔ"
+},
+{
+"input": "g",
+"args": {
+"mode": "NFKC"
+},
+"expected": "g"
+},
+{
+"input": "tすぞﾊ、ｓＺｓ+V",
+"args": {
+"mode": "NFKC"
+},
+"expected": "tすぞハ、sZs+V"
+},
+{
+"input": "がヶこゴ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "がヶこゴ"
+},
+{
+"input": "゛ﾟ７ｏォＭ.",
+"args": {
+"mode": "NFKC"
+},
+"expected": " ゙゚7oォM."
+},
+{
+"input": "ァ\"クんタが＠ゼぅへ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ァ\"クんタが@ゼぅへ"
+},
+{
+"input": "わiﾊゖ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "わiハゖ"
+},
+{
+"input": "_ｱ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "_ア"
+},
+{
+"input": "ﾁプをペばＲエ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "チプをペばRエ"
+},
+{
+"input": "むiがぺｕモジぉ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "むiがぺuモジぉ"
+},
+{
+"input": "–mスっとa",
+"args": {
+"mode": "NFKC"
+},
+"expected": "-mスっとa"
+},
+{
+"input": "ｺぜnＲきる＃＄ボ〜ﾃ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "コぜnRきる#$ボーテ"
+},
+{
+"input": "ｻx",
+"args": {
+"mode": "NFKC"
+},
+"expected": "サx"
+},
+{
+"input": "Dﾍｐａルホ｀｛のｷ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "Dヘpaルホ`{のキ"
+},
+{
+"input": "ｩ━ﾔ５ぉz_a",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ゥーヤ5ぉz_a"
+},
+{
+"input": "Ｓげﾊ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "Sげハ"
+},
+{
+"input": "ｯヷ2ＮＯﾞヸz=ヮ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ッヷ2NO゙ヸz=ヮ"
+},
+{
+"input": "ｑ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "q"
+},
+{
+"input": "とアi",
+"args": {
+"mode": "NFKC"
+},
+"expected": "とアi"
+},
+{
+"input": "よﾉ！の{ヸａｧ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "よノ!の{ヸaァ"
+},
+{
+"input": "?ネＨ(べポ｣こソ－ｫ`",
+"args": {
+"mode": "NFKC"
+},
+"expected": "?ネH(べポ」こソーォ`"
+},
+{
+"input": "ペンり",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ペンり"
+},
+{
+"input": "ｭゑａ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ュゑa"
+},
+{
+"input": "ッo'べＬﾑｸィっケわx",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ッo'べLムクィっケわx"
+},
+{
+"input": "ｧ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ァ"
+},
+{
+"input": "ﾙﾊqー−‐｜",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ルハqー--|"
+},
+{
+"input": "ぜHとだ＆かゴ１ＮコｬＡ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ぜHとだ&かゴ1NコャA"
+},
+{
+"input": "らとザョl",
+"args": {
+"mode": "NFKC"
+},
+"expected": "らとザョl"
+},
+{
+"input": "ヶ2＇の⁃ムﾉｽ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ヶ2'の-ムノス"
+},
+{
+"input": "ヰれ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ヰれ"
+},
+{
+"input": "ﾔごＵ、ガI<［",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ヤごU、ガI<["
+},
+{
+"input": "ラKワピむ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ラKワピむ"
+},
+{
+"input": "ｚヌョクｴァ」さｹｷ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "zヌョクエァ」さケキ"
+},
+{
+"input": "ギ|",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ギ|"
+},
+{
+"input": "う１？֊Wデ巴ぢヵﾍoざ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "う1?-Wデ巴ぢヵヘoざ"
+},
+{
+"input": "｣ﾃＮOIｔｳねd",
+"args": {
+"mode": "NFKC"
+},
+"expected": "」テNOItウねd"
+},
+{
+"input": "ﾞ＼",
+"args": {
+"mode": "NFKC"
+},
+"expected": "゙\\"
+},
+{
+"input": ".ｙば6֊＋ｆｂWナソ‑",
+"args": {
+"mode": "NFKC"
+},
+"expected": ".yば6-+fbWナソ-"
+},
+{
+"input": "y",
+"args": {
+"mode": "NFKC"
+},
+"expected": "y"
+},
+{
+"input": "Ｋﾚぅxぉ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "Kレぅxぉ"
+},
+{
+"input": "ゝヨｙｊ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ゝヨyj"
+},
+{
+"input": "ｘＹ˗アﾇ!きｏ`",
+"args": {
+"mode": "NFKC"
+},
+"expected": "xY-アヌ!きo`"
+},
+{
+"input": "ｵザﾓポ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "オザモポ"
+},
+{
+"input": "えシw3/ヨグ－・ぃべ霞",
+"args": {
+"mode": "NFKC"
+},
+"expected": "えシw3/ヨグー・ぃべ霞"
+},
+{
+"input": "⁃`ぉマィ関ｳれ］２８",
+"args": {
+"mode": "NFKC"
+},
+"expected": "-`ぉマィ関ウれ]28"
+},
+{
+"input": "．ｸｎ7Ｍ>ｪ8カニﾚ",
+"args": {
+"mode": "NFKC"
+},
+"expected": ".クn7M>ェ8カニレ"
+},
+{
+"input": "てそ6ｍ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "てそ6m"
+},
+{
+"input": "rｰＩ_",
+"args": {
+"mode": "NFKC"
+},
+"expected": "rーI_"
+},
+{
+"input": "ヶク",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ヶク"
+},
+{
+"input": "そぁ＜ねも／ﾐ%マヸｦペ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "そぁ<ねも/ミ%マヸヲペ"
+},
+{
+"input": "‐ｵせﾇ0ヺmモ－ゎ3い",
+"args": {
+"mode": "NFKC"
+},
+"expected": "-オせヌ0ヺmモーゎ3い"
+},
+{
+"input": "ゼRﾇ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ゼRヌ"
+},
+{
+"input": "–&ヰれOｘセ＃",
+"args": {
+"mode": "NFKC"
+},
+"expected": "-&ヰれOxセ#"
+},
+{
+"input": "ーぜ4<リjろ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ーぜ4<リjろ"
+},
+{
+"input": "ゥｫォぢ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ゥォォぢ"
+},
+{
+"input": "％fAclチ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "%fAclチ"
+},
+{
+"input": "─う#",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ーう#"
+},
+{
+"input": "OキＡｵ2ヵA",
+"args": {
+"mode": "NFKC"
+},
+"expected": "OキAオ2ヵA"
+},
+{
+"input": "ゑ＠ミ1Ｌヶヅ─7g",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ゑ@ミ1Lヶヅー7g"
+},
+{
+"input": "バ–‒",
+"args": {
+"mode": "NFKC"
+},
+"expected": "バ--"
+},
+{
+"input": " ｿ˗ヷ～ヅゞＸ/Ｂグ",
+"args": {
+"mode": "NFKC"
+},
+"expected": " ソ-ヷーヅゞX/Bグ"
+},
+{
+"input": "とあわふﾉ４ン",
+"args": {
+"mode": "NFKC"
+},
+"expected": "とあわふノ4ン"
+},
+{
+"input": "く",
+"args": {
+"mode": "NFKC"
+},
+"expected": "く"
+},
+{
+"input": "ぉ・NモＭぷタヲ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ぉ・NモMぷタヲ"
+},
+{
+"input": "｣ボちべ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "」ボちべ"
+},
+{
+"input": "ゕ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ゕ"
+},
+{
+"input": "プぅｰネ]S",
+"args": {
+"mode": "NFKC"
+},
+"expected": "プぅーネ]S"
+},
+{
+"input": "ゃヴｸ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ゃヴク"
+},
+{
+"input": "ぢｋ＇ナＯぴよ｣",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ぢk'ナOぴよ」"
+},
+{
+"input": "ナュ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ナュ"
+},
+{
+"input": "ﾉ　Gゖ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ノ Gゖ"
+},
+{
+"input": "ｉぇsｵﾆホ－P ｬ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "iぇsオニホーP ャ"
+},
+{
+"input": "R)ｔ&~､め。ズｪ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "R)t&~、め。ズェ"
+},
+{
+"input": "ｸﾓネズチﾛせＤむdク",
+"args": {
+"mode": "NFKC"
+},
+"expected": "クモネズチロせDむdク"
+},
+{
+"input": "ハﾆキＵちゼａい˗n０，",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ハニキUちゼaい-n0,"
+},
+{
+"input": "ぞｪWＰケオ−Hネ､ﾘ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ぞェWPケオ-Hネ、リ"
+},
+{
+"input": "iＦウVＳ<ｃ＿”",
+"args": {
+"mode": "NFKC"
+},
+"expected": "iFウVS<c_\""
+},
+{
+"input": "ュ;エ－ﾇﾇア",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ュ;エーヌヌア"
+},
+{
+"input": "･ｿノゎﾙ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "・ソノゎル"
+},
+{
+"input": "ニヴぷTＵまf",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ニヴぷTUまf"
+},
+{
+"input": "ﾁハ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "チハ"
+},
+{
+"input": "ホRｌゑょ」Ｆめ#<",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ホRlゑょ」Fめ#<"
+},
+{
+"input": "ヤピＵ。",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ヤピU。"
+},
+{
+"input": "ニじo｛ｆエﾎＡﾌ３６",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ニじo{fエホAフ36"
+},
+{
+"input": "ﾔｙ─@Ｌ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ヤyー@L"
+},
+{
+"input": "C｛",
+"args": {
+"mode": "NFKC"
+},
+"expected": "C{"
+},
+{
+"input": "ｰＥｅＹp（ﾂｲロ　a？",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ーEeYp(ツイロ a?"
+},
+{
+"input": "JんたてフＸ6＊フろ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "JんたてフX6*フろ"
+},
+{
+"input": "〜ゐ＠ぺ＾,$dヲレ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ーゐ@ぺ^,$dヲレ"
+},
+{
+"input": "７＿ぶ０ｼＶィi",
+"args": {
+"mode": "NFKC"
+},
+"expected": "7_ぶ0シVィi"
+},
+{
+"input": "ざ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ざ"
+},
+{
+"input": "へ―Ｓ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "へ-S"
+},
+{
+"input": "ｵﾖ０ﾇｩZ/ぇオぐﾒ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "オヨ0ヌゥZ/ぇオぐメ"
+},
+{
+"input": "ﾐ｢Ｉジﾔめテ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ミ「Iジヤめテ"
+},
+{
+"input": "ゖ━＞",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ゖー>"
+},
+{
+"input": "テﾙぼそ＞ざＭ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "テルぼそ>ざM"
+},
+{
+"input": "ワゥヴベ7Ｓｊ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ワゥヴベ7Sj"
+},
+{
+"input": "Ｇ＿一0すｓ％セヵ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "G_一0すs%セヵ"
+},
+{
+"input": "．",
+"args": {
+"mode": "NFKC"
+},
+"expected": "."
+},
+{
+"input": "Eプゾ　９霞&Dむwあ.",
+"args": {
+"mode": "NFKC"
+},
+"expected": "Eプゾ 9霞&Dむwあ."
+},
+{
+"input": "Ｇ’ﾉヲ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "G'ノヲ"
+},
+{
+"input": "え0ピｑろ\"",
+"args": {
+"mode": "NFKC"
+},
+"expected": "え0ピqろ\""
+},
+{
+"input": "/ｉフＫＣFL＇ゾね",
+"args": {
+"mode": "NFKC"
+},
+"expected": "/iフKCFL'ゾね"
+},
+{
+"input": "‑Ｃヌ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "-Cヌ"
+},
+{
+"input": "%jソミ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "%jソミ"
+},
+{
+"input": "’Gｔ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "'Gt"
+},
+{
+"input": "ｋ．．ワｅ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "k..ワe"
+},
+{
+"input": "をＹ］Ｚe",
+"args": {
+"mode": "NFKC"
+},
+"expected": "をY]Ze"
+},
+{
+"input": "”ｊぉ*テゞ３z",
+"args": {
+"mode": "NFKC"
+},
+"expected": "\"jぉ*テゞ3z"
+},
+{
+"input": "J］プギｪＶャ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "J]プギェVャ"
+},
+{
+"input": "ち",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ち"
+},
+{
+"input": "７サ)〜ｸワｺ“",
+"args": {
+"mode": "NFKC"
+},
+"expected": "7サ)ークワコ\""
+},
+{
+"input": "るcq６＿ｐヮヮベゼﾝ‐",
+"args": {
+"mode": "NFKC"
+},
+"expected": "るcq6_pヮヮベゼン-"
+},
+{
+"input": "！─わｆホゅﾛ”*",
+"args": {
+"mode": "NFKC"
+},
+"expected": "!ーわfホゅロ\"*"
+},
+{
+"input": "4霞＋び—",
+"args": {
+"mode": "NFKC"
+},
+"expected": "4霞+びー"
+},
+{
+"input": "Ｚヺ﹣Hよラ\"ｾ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ZヺーHよラ\"セ"
+},
+{
+"input": "ﾂﾝゅKｺュcンNﾖ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ツンゅKコュcンNヨ"
+},
+{
+"input": "くﾁ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "くチ"
+},
+{
+"input": "lペ｝n}ヰツｴ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "lペ}n}ヰツエ"
+},
+{
+"input": "ン\"˗月Bゕ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ン\"-月Bゕ"
+},
+{
+"input": "＜U─るXｭべぃナ_。",
+"args": {
+"mode": "NFKC"
+},
+"expected": "<UーるXュべぃナ_。"
+},
+{
+"input": "~ケャｐバダ]ジ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "~ケャpバダ]ジ"
+},
+{
+"input": "GAＯﾘCヹFｊｔ：のs",
+"args": {
+"mode": "NFKC"
+},
+"expected": "GAOリCヹFjt:のs"
+},
+{
+"input": "ー(＞ﾚb３せ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ー(>レb3せ"
+},
+{
+"input": "ﾅねょｃ＠ケQ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ナねょc@ケQ"
+},
+{
+"input": "ゅzさｿＺヸ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ゅzさソZヸ"
+},
+{
+"input": "ｱﾔをぱ＂",
+"args": {
+"mode": "NFKC"
+},
+"expected": "アヤをぱ\""
+},
+{
+"input": "ゎr+！ﾝとゐミ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ゎr+!ンとゐミ"
+},
+{
+"input": "gsｍスヰａ ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "gsmスヰa "
+},
+{
+"input": "｛ぱﾛb6ニヒほ＂＞",
+"args": {
+"mode": "NFKC"
+},
+"expected": "{ぱロb6ニヒほ\">"
+},
+{
+"input": "ハゼニ─Eた;ゼ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ハゼニーEた;ゼ"
+},
+{
+"input": "こウふｍくォ〜zuぴＧる",
+"args": {
+"mode": "NFKC"
+},
+"expected": "こウふmくォーzuぴGる"
+},
+{
+"input": "ャ月ｚァ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ャ月zァ"
+},
+{
+"input": "ﾕェゼ一月+Q>ォ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ユェゼ一月+Q>ォ"
+},
+{
+"input": "めKNﾝGゐず#",
+"args": {
+"mode": "NFKC"
+},
+"expected": "めKNンGゐず#"
+},
+{
+"input": "ゝヨてｴCg＼ツ｣ブぐｚ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ゝヨてエCg\\ツ」ブぐz"
+},
+{
+"input": "—ｋｬ|",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ーkャ|"
+},
+{
+"input": "Ｋにちィｷ・ﾛ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "Kにちィキ・ロ"
+},
+{
+"input": " Ｙ関ｗｃｩﾗスyﾚ、",
+"args": {
+"mode": "NFKC"
+},
+"expected": " Y関wcゥラスyレ、"
+},
+{
+"input": "ヵｻノ!シ֊･ｐ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ヵサノ!シ-・p"
+},
+{
+"input": "ﾅＢぬ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ナBぬ"
+},
+{
+"input": "も﹣XA",
+"args": {
+"mode": "NFKC"
+},
+"expected": "もーXA"
+},
+{
+"input": "‒Ｑｿ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "-Qソ"
+},
+{
+"input": "Ｇゐ’ォ巴Ｕ‐シﾛｐﾆＪ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "Gゐ'ォ巴U-シロpニJ"
+},
+{
+"input": "ｫｚ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ォz"
+},
+{
+"input": "ん＇チl”Ｌ",
+"args": {
+"mode": "NFKC"
+},
+"expected": "ん'チl\"L"
+},
+{
+"input": "ﾃｨﾛ･フィナ〜レ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ティロ・フィナーレ"
+},
+{
+"input": "巴",
+"args": {
+"mode": "NFKD"
+},
+"expected": "巴"
+},
+{
+"input": "霞",
+"args": {
+"mode": "NFKD"
+},
+"expected": "霞"
+},
+{
+"input": "関",
+"args": {
+"mode": "NFKD"
+},
+"expected": "関"
+},
+{
+"input": "一",
+"args": {
+"mode": "NFKD"
+},
+"expected": "一"
+},
+{
+"input": "月",
+"args": {
+"mode": "NFKD"
+},
+"expected": "月"
+},
+{
+"input": "〜",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ー"
+},
+{
+"input": "～",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ー"
+},
+{
+"input": "’",
+"args": {
+"mode": "NFKD"
+},
+"expected": "'"
+},
+{
+"input": "”",
+"args": {
+"mode": "NFKD"
+},
+"expected": "\""
+},
+{
+"input": "“",
+"args": {
+"mode": "NFKD"
+},
+"expected": "\""
+},
+{
+"input": "―",
+"args": {
+"mode": "NFKD"
+},
+"expected": "-"
+},
+{
+"input": "‐",
+"args": {
+"mode": "NFKD"
+},
+"expected": "-"
+},
+{
+"input": "˗",
+"args": {
+"mode": "NFKD"
+},
+"expected": "-"
+},
+{
+"input": "֊",
+"args": {
+"mode": "NFKD"
+},
+"expected": "-"
+},
+{
+"input": "‑",
+"args": {
+"mode": "NFKD"
+},
+"expected": "-"
+},
+{
+"input": "‒",
+"args": {
+"mode": "NFKD"
+},
+"expected": "-"
+},
+{
+"input": "–",
+"args": {
+"mode": "NFKD"
+},
+"expected": "-"
+},
+{
+"input": "⁃",
+"args": {
+"mode": "NFKD"
+},
+"expected": "-"
+},
+{
+"input": "⁻",
+"args": {
+"mode": "NFKD"
+},
+"expected": "-"
+},
+{
+"input": "₋",
+"args": {
+"mode": "NFKD"
+},
+"expected": "-"
+},
+{
+"input": "−",
+"args": {
+"mode": "NFKD"
+},
+"expected": "-"
+},
+{
+"input": "﹣",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ー"
+},
+{
+"input": "－",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ー"
+},
+{
+"input": "—",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ー"
+},
+{
+"input": "━",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ー"
+},
+{
+"input": "─",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ー"
+},
+{
+"input": "゛",
+"args": {
+"mode": "NFKD"
+},
+"expected": " ゙"
+},
+{
+"input": "ヵ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ヵ"
+},
+{
+"input": "ヶ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ヶ"
+},
+{
+"input": "ﾊけf~な　プヨ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ハけf~な プヨ"
+},
+{
+"input": "サjgヘぶｷヲダ=＼も",
+"args": {
+"mode": "NFKD"
+},
+"expected": "サjgヘぶキヲダ=\\も"
+},
+{
+"input": "uJ～ｶｰ＋｣･オ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "uJーカー+」・オ"
+},
+{
+"input": "ｓでL＜セ５Ｔ＾",
+"args": {
+"mode": "NFKD"
+},
+"expected": "sでL<セ5T^"
+},
+{
+"input": "ヶ[",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ヶ["
+},
+{
+"input": "ヅ4｢デこｼベ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ヅ4「デこシベ"
+},
+{
+"input": "「",
+"args": {
+"mode": "NFKD"
+},
+"expected": "「"
+},
+{
+"input": "ワ。ゅゆギeヱ＾",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ワ。ゅゆギeヱ^"
+},
+{
+"input": "dＴワｵ\\ＪLＹ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "dTワオ\\JLY"
+},
+{
+"input": "ﾃばｓﾆ４4ぁ$",
+"args": {
+"mode": "NFKD"
+},
+"expected": "テばsニ44ぁ$"
+},
+{
+"input": "WqZ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "WqZ"
+},
+{
+"input": "7",
+"args": {
+"mode": "NFKD"
+},
+"expected": "7"
+},
+{
+"input": "<“Cに",
+"args": {
+"mode": "NFKD"
+},
+"expected": "<\"Cに"
+},
+{
+"input": "oＲバ．U＜ｍ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "oRバ.U<m"
+},
+{
+"input": "ぼﾚyﾂJョｲG",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ぼレyツJョイG"
+},
+{
+"input": "Ｕふナヘッ「レ［zッ,P",
+"args": {
+"mode": "NFKD"
+},
+"expected": "Uふナヘッ「レ[zッ,P"
+},
+{
+"input": "]ゖギヲギBc1ヶクｬフ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "]ゖギヲギBc1ヶクャフ"
+},
+{
+"input": "ﾎ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ホ"
+},
+{
+"input": "ﾋヹﾄ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ヒヹト"
+},
+{
+"input": "hﾃノ：ふぅｲＸ－",
+"args": {
+"mode": "NFKD"
+},
+"expected": "hテノ:ふぅイXー"
+},
+{
+"input": "‒Ｏ―aざi0ョょＷ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "-O-aざi0ョょW"
+},
+{
+"input": "，りﾍコはふゆ",
+"args": {
+"mode": "NFKD"
+},
+"expected": ",りヘコはふゆ"
+},
+{
+"input": "ｒQごそh",
+"args": {
+"mode": "NFKD"
+},
+"expected": "rQごそh"
+},
+{
+"input": "ｎ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "n"
+},
+{
+"input": "ﾒｊ？えFだゃｆデ、",
+"args": {
+"mode": "NFKD"
+},
+"expected": "メj?えFだゃfデ、"
+},
+{
+"input": "lＹ.ウ6ゑっ#ﾈトュ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "lY.ウ6ゑっ#ネトュ"
+},
+{
+"input": "ぞく－ヶ巴",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ぞくーヶ巴"
+},
+{
+"input": "＼<メお=ﾇヲＶビ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "\\<メお=ヌヲVビ"
+},
+{
+"input": "｀てｄＮ｜ッひヶvｰﾘ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "`てdN|ッひヶvーリ"
+},
+{
+"input": "ふョｋ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ふョk"
+},
+{
+"input": "ﾞa",
+"args": {
+"mode": "NFKD"
+},
+"expected": "゙a"
+},
+{
+"input": "ヵア＜Zえぁホ9━",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ヵア<Zえぁホ9ー"
+},
+{
+"input": "ﾐ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ミ"
+},
+{
+"input": "ん＋ＬqB‑　@｜ｽｋ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ん+LqB- @|スk"
+},
+{
+"input": "でダﾘっﾒホAタDpもホ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "でダリっメホAタDpもホ"
+},
+{
+"input": "５ﾔパゥ;～₋",
+"args": {
+"mode": "NFKD"
+},
+"expected": "5ヤパゥ;ー-"
+},
+{
+"input": "]ゕ]ゾ˗ボ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "]ゕ]ゾ-ボ"
+},
+{
+"input": "んク｝3ヒ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "んク}3ヒ"
+},
+{
+"input": "ﾁ～わｅ━ャNゼ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "チーわeーャNゼ"
+},
+{
+"input": "ｹ～チコざヮルﾔルゖｲ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ケーチコざヮルヤルゖイ"
+},
+{
+"input": "ぜなo",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ぜなo"
+},
+{
+"input": "＊ざ＇４ぁ|ﾜ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "*ざ'4ぁ|ワ"
+},
+{
+"input": "｛ゝ~＠Hぼﾐちペ＠tq",
+"args": {
+"mode": "NFKD"
+},
+"expected": "{ゝ~@Hぼミちペ@tq"
+},
+{
+"input": "ｾﾆを＂y「jみ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "セニを\"y「jみ"
+},
+{
+"input": "－z",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ーz"
+},
+{
+"input": "（Bﾐ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "(Bミ"
+},
+{
+"input": "ｇ＝アぅ＊一－ＹN%：",
+"args": {
+"mode": "NFKD"
+},
+"expected": "g=アぅ*一ーYN%:"
+},
+{
+"input": "と｀ヶQ‑;w!ZＣＮ\\",
+"args": {
+"mode": "NFKD"
+},
+"expected": "と`ヶQ-;w!ZCN\\"
+},
+{
+"input": "ｉiｰ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "iiー"
+},
+{
+"input": "J~Dｷﾇ６Ｄc",
+"args": {
+"mode": "NFKD"
+},
+"expected": "J~Dキヌ6Dc"
+},
+{
+"input": "ヶﾞざぼ＊Ｒアイポ．ｉ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ヶ゙ざぼ*Rアイポ.i"
+},
+{
+"input": "ﾌでNぴやごＷベぇﾓjユ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "フでNぴやごWベぇモjユ"
+},
+{
+"input": "グ？＠",
+"args": {
+"mode": "NFKD"
+},
+"expected": "グ?@"
+},
+{
+"input": "ドｿマｼ？ウ．プけ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ドソマシ?ウ.プけ"
+},
+{
+"input": "ｵ\\　ねヴし",
+"args": {
+"mode": "NFKD"
+},
+"expected": "オ\\ ねヴし"
+},
+{
+"input": "ピ８",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ピ8"
+},
+{
+"input": ".ｋｚ!ﾛ｛｡bま",
+"args": {
+"mode": "NFKD"
+},
+"expected": ".kz!ロ{。bま"
+},
+{
+"input": "くァＧぜ0ガl",
+"args": {
+"mode": "NFKD"
+},
+"expected": "くァGぜ0ガl"
+},
+{
+"input": "｛ｃハﾜ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "{cハワ"
+},
+{
+"input": "でｍ｝",
+"args": {
+"mode": "NFKD"
+},
+"expected": "でm}"
+},
+{
+"input": "とふにﾚ0；ｇ;-＜",
+"args": {
+"mode": "NFKD"
+},
+"expected": "とふにレ0;g;-<"
+},
+{
+"input": "9",
+"args": {
+"mode": "NFKD"
+},
+"expected": "9"
+},
+{
+"input": "，｢パ巴1ロ［ｖロ＠",
+"args": {
+"mode": "NFKD"
+},
+"expected": ",「パ巴1ロ[vロ@"
+},
+{
+"input": "ゑ#F^ヱﾆゆ４",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ゑ#F^ヱニゆ4"
+},
+{
+"input": "]くゝｼほ.そl",
+"args": {
+"mode": "NFKD"
+},
+"expected": "]くゝシほ.そl"
+},
+{
+"input": "＝ＴざY<U?%かょ｣;",
+"args": {
+"mode": "NFKD"
+},
+"expected": "=TざY<U?%かょ」;"
+},
+{
+"input": "．ﾃヲ{kj",
+"args": {
+"mode": "NFKD"
+},
+"expected": ".テヲ{kj"
+},
+{
+"input": "ヺトﾌマぴな，3",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ヺトフマぴな,3"
+},
+{
+"input": "ｋ'",
+"args": {
+"mode": "NFKD"
+},
+"expected": "k'"
+},
+{
+"input": "2—1ヲｊＶュＳ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "2ー1ヲjVュS"
+},
+{
+"input": "ゾざナ０",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ゾざナ0"
+},
+{
+"input": "ｓＬ一～Ｅ%ザ\"‑#ﾄね",
+"args": {
+"mode": "NFKD"
+},
+"expected": "sL一ーE%ザ\"-#トね"
+},
+{
+"input": "クｘあぐバﾖ＜{",
+"args": {
+"mode": "NFKD"
+},
+"expected": "クxあぐバヨ<{"
+},
+{
+"input": "ボヸ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ボヸ"
+},
+{
+"input": "—Yっﾓ％アゅマェ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ーYっモ%アゅマェ"
+},
+{
+"input": "Ｖ@８5ﾅPヰ“",
+"args": {
+"mode": "NFKD"
+},
+"expected": "V@85ナPヰ\""
+},
+{
+"input": "!",
+"args": {
+"mode": "NFKD"
+},
+"expected": "!"
+},
+{
+"input": "ワネﾍaひｎわｯビるぇ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ワネヘaひnわッビるぇ"
+},
+{
+"input": "ゝれwＬP”ﾘじ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ゝれwLP\"リじ"
+},
+{
+"input": "ｋ2グやﾂ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "k2グやツ"
+},
+{
+"input": "Ｕ？,ねｱて",
+"args": {
+"mode": "NFKD"
+},
+"expected": "U?,ねアて"
+},
+{
+"input": "Z4f//ヵぷあ=",
+"args": {
+"mode": "NFKD"
+},
+"expected": "Z4f//ヵぷあ="
+},
+{
+"input": "ｪ～ｵＺ`64じ—こ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ェーオZ`64じーこ"
+},
+{
+"input": "コ＃ツヅ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "コ#ツヅ"
+},
+{
+"input": "Ｓ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "S"
+},
+{
+"input": "ﾕ֊ヵ%シ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ユ-ヵ%シ"
+},
+{
+"input": "p％,だジ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "p%,だジ"
+},
+{
+"input": "ｓﾅ％ノ７て]チcー",
+"args": {
+"mode": "NFKD"
+},
+"expected": "sナ%ノ7て]チcー"
+},
+{
+"input": "キブしﾟナｨ＃",
+"args": {
+"mode": "NFKD"
+},
+"expected": "キブし゚ナィ#"
+},
+{
+"input": "ぬゖGＤ／パャピ*ｒ>",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ぬゖGD/パャピ*r>"
+},
+{
+"input": "べＴ，＾一ｄ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "べT,^一d"
+},
+{
+"input": "げも“シrQWぁあゐケ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "げも\"シrQWぁあゐケ"
+},
+{
+"input": "＼",
+"args": {
+"mode": "NFKD"
+},
+"expected": "\\"
+},
+{
+"input": "？いubテUCぁ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "?いubテUCぁ"
+},
+{
+"input": "タ}Bゕ−",
+"args": {
+"mode": "NFKD"
+},
+"expected": "タ}Bゕ-"
+},
+{
+"input": "ヒー．ピプエ9ゔほ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ヒー.ピプエ9ゔほ"
+},
+{
+"input": "モCｖム&ク７ﾍ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "モCvム&ク7ヘ"
+},
+{
+"input": "ﾛィQｙ゛ク",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ロィQy ゙ク"
+},
+{
+"input": "｜}ヲﾘハｘｼすＵシｬげ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "|}ヲリハxシすUシャげ"
+},
+{
+"input": "ヲ？‐ｂソ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ヲ?-bソ"
+},
+{
+"input": "せレ⁃はＳ）]Nズ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "せレ-はS)]Nズ"
+},
+{
+"input": "ゲ５vｌベぉＧｏムゥが",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ゲ5vlベぉGoムゥが"
+},
+{
+"input": "タ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "タ"
+},
+{
+"input": "ぢ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ぢ"
+},
+{
+"input": "て～ﾊｚX7\\＝ﾅ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "てーハzX7\\=ナ"
+},
+{
+"input": "ﾏヵ1",
+"args": {
+"mode": "NFKD"
+},
+"expected": "マヵ1"
+},
+{
+"input": "ﾂべヨ–",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ツべヨ-"
+},
+{
+"input": "｡B＾ﾉア4ヮQ`ホソｳ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "。B^ノア4ヮQ`ホソウ"
+},
+{
+"input": "Gヶュ〜t～ﾛR",
+"args": {
+"mode": "NFKD"
+},
+"expected": "GヶューtーロR"
+},
+{
+"input": "˗”８デ＋ツ／ョＹ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "-\"8デ+ツ/ョY"
+},
+{
+"input": "﹣”B",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ー\"B"
+},
+{
+"input": "ゑ3ンﾑガ–ぎたヰ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ゑ3ンムガ-ぎたヰ"
+},
+{
+"input": "う\\－i＼７ﾋおＹ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "う\\ーi\\7ヒおY"
+},
+{
+"input": "ベヘーx4ガ－ﾓＯ‒",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ベヘーx4ガーモO-"
+},
+{
+"input": "D",
+"args": {
+"mode": "NFKD"
+},
+"expected": "D"
+},
+{
+"input": "n２まｍCK１じユN",
+"args": {
+"mode": "NFKD"
+},
+"expected": "n2まmCK1じユN"
+},
+{
+"input": "せヂuXで",
+"args": {
+"mode": "NFKD"
+},
+"expected": "せヂuXで"
+},
+{
+"input": "ｮ゛Xｕ8;CTぱﾛｻj",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ョ ゙Xu8;CTぱロサj"
+},
+{
+"input": "マＭＤぉ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "マMDぉ"
+},
+{
+"input": "さモソ＋ヒゅ(ｷい",
+"args": {
+"mode": "NFKD"
+},
+"expected": "さモソ+ヒゅ(キい"
+},
+{
+"input": "ぢいが７ヵLﾗパﾖ：D",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ぢいが7ヵLラパヨ:D"
+},
+{
+"input": "ﾂハ;関０",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ツハ;関0"
+},
+{
+"input": "+ゖ＆ｖウＴあ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "+ゖ&vウTあ"
+},
+{
+"input": "ﾌプｧﾏ｡ず0，ｉ、わゃ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "フプァマ。ず0,i、わゃ"
+},
+{
+"input": "ｆc",
+"args": {
+"mode": "NFKD"
+},
+"expected": "fc"
+},
+{
+"input": "＃ガじd月ｗＨゅみｗ？",
+"args": {
+"mode": "NFKD"
+},
+"expected": "#ガじd月wHゅみw?"
+},
+{
+"input": "ｃ^uﾟj霞ｪあぜ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "c^u゚j霞ェあぜ"
+},
+{
+"input": "ク",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ク"
+},
+{
+"input": "B",
+"args": {
+"mode": "NFKD"
+},
+"expected": "B"
+},
+{
+"input": "B（",
+"args": {
+"mode": "NFKD"
+},
+"expected": "B("
+},
+{
+"input": "ギねＫめ~ィぇＡびひt─",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ギねKめ~ィぇAびひtー"
+},
+{
+"input": "％Ｈﾟツみｘギエヌ[「-",
+"args": {
+"mode": "NFKD"
+},
+"expected": "%H゚ツみxギエヌ[「-"
+},
+{
+"input": "Lんｽゾ ｺ｡﹣ダゐ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "Lんスゾ コ。ーダゐ"
+},
+{
+"input": "～C",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ーC"
+},
+{
+"input": "ゔ「",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ゔ「"
+},
+{
+"input": "ﾞＴぼレ*ブﾄ＆よ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "゙Tぼレ*ブト&よ"
+},
+{
+"input": "ねOイoリズｗ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ねOイoリズw"
+},
+{
+"input": "Jぁ=Ｄ＼",
+"args": {
+"mode": "NFKD"
+},
+"expected": "Jぁ=D\\"
+},
+{
+"input": "ガヮTヌ＂",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ガヮTヌ\""
+},
+{
+"input": ")ｧJﾕゕ―ー+る“",
+"args": {
+"mode": "NFKD"
+},
+"expected": ")ァJユゕ-ー+る\""
+},
+{
+"input": "」ﾉｻ一ｷｌ〜､",
+"args": {
+"mode": "NFKD"
+},
+"expected": "」ノサ一キlー、"
+},
+{
+"input": "ａe",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ae"
+},
+{
+"input": "ﾍ一だてＱ‒“エモｈ&",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ヘ一だてQ-\"エモh&"
+},
+{
+"input": "ぬキGせおコｗ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ぬキGせおコw"
+},
+{
+"input": "i",
+"args": {
+"mode": "NFKD"
+},
+"expected": "i"
+},
+{
+"input": "ぽゖアょﾉＳIクａｹし＝",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ぽゖアょノSIクaケし="
+},
+{
+"input": "Ｍび",
+"args": {
+"mode": "NFKD"
+},
+"expected": "Mび"
+},
+{
+"input": "AｚヹＫケペlsぢれ%ャ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "AzヹKケペlsぢれ%ャ"
+},
+{
+"input": "aｗ｣ｋ０ニ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "aw」k0ニ"
+},
+{
+"input": "。ヨｐＹ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "。ヨpY"
+},
+{
+"input": "ゥぷ」ｮｅv＾のkのﾔ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ゥぷ」ョev^のkのヤ"
+},
+{
+"input": "uＯkﾖ，゛％ﾆ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "uOkヨ, ゙%ニ"
+},
+{
+"input": "ダﾓ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ダモ"
+},
+{
+"input": "─‑ヷ「ツt:rヹ'",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ー-ヷ「ツt:rヹ'"
+},
+{
+"input": "－n$xヮ<Wﾕ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ーn$xヮ<Wユ"
+},
+{
+"input": "cゑルみタ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "cゑルみタ"
+},
+{
+"input": "０7Nﾚh",
+"args": {
+"mode": "NFKD"
+},
+"expected": "07Nレh"
+},
+{
+"input": "ﾞnジボか｢ガﾝｊ−^",
+"args": {
+"mode": "NFKD"
+},
+"expected": "゙nジボか「ガンj-^"
+},
+{
+"input": "タケズに",
+"args": {
+"mode": "NFKD"
+},
+"expected": "タケズに"
+},
+{
+"input": "Ｏ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "O"
+},
+{
+"input": "ｂﾐ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "bミ"
+},
+{
+"input": "パ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "パ"
+},
+{
+"input": "リぐ{べぺ！＂ﾀ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "リぐ{べぺ!\"タ"
+},
+{
+"input": "ゲ_ば₋、ｏＷｙ‐c",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ゲ_ば-、oWy-c"
+},
+{
+"input": "ｧア７Tｧゃｊぇとぴぢ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ァア7Tァゃjぇとぴぢ"
+},
+{
+"input": "ぜサi$ウけ霞ねｊ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ぜサi$ウけ霞ねj"
+},
+{
+"input": "はっｹエFﾇじ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "はっケエFヌじ"
+},
+{
+"input": "qパｶPTヲゴf",
+"args": {
+"mode": "NFKD"
+},
+"expected": "qパカPTヲゴf"
+},
+{
+"input": "シｩ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "シゥ"
+},
+{
+"input": "ａわ7０ヂ|ぜN",
+"args": {
+"mode": "NFKD"
+},
+"expected": "aわ70ヂ|ぜN"
+},
+{
+"input": "－ﾔせ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ーヤせ"
+},
+{
+"input": ">ふｘｍＤz",
+"args": {
+"mode": "NFKD"
+},
+"expected": ">ふxmDz"
+},
+{
+"input": "@エｌ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "@エl"
+},
+{
+"input": "ﾏギﾎ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "マギホ"
+},
+{
+"input": "ズ)ゝｳﾑ６",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ズ)ゝウム6"
+},
+{
+"input": "(＃ガ.ざﾔゞ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "(#ガ.ざヤゞ"
+},
+{
+"input": "＠━ヵヵンかムｶぞペSｧ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "@ーヵヵンかムカぞペSァ"
+},
+{
+"input": "げ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "げ"
+},
+{
+"input": "5―ｦヸ＃",
+"args": {
+"mode": "NFKD"
+},
+"expected": "5-ヲヸ#"
+},
+{
+"input": "―˗０どﾕＯKヤhエゑx",
+"args": {
+"mode": "NFKD"
+},
+"expected": "--0どユOKヤhエゑx"
+},
+{
+"input": "メウチべＲンシｎMぴｶ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "メウチべRンシnMぴカ"
+},
+{
+"input": "Ｌ＊Ｎ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "L*N"
+},
+{
+"input": "くＶ[e",
+"args": {
+"mode": "NFKD"
+},
+"expected": "くV[e"
+},
+{
+"input": "ｋ.ﾁン",
+"args": {
+"mode": "NFKD"
+},
+"expected": "k.チン"
+},
+{
+"input": "キ７i:",
+"args": {
+"mode": "NFKD"
+},
+"expected": "キ7i:"
+},
+{
+"input": "｡Cヵ］オﾚＳ2i",
+"args": {
+"mode": "NFKD"
+},
+"expected": "。Cヵ]オレS2i"
+},
+{
+"input": "ｽ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ス"
+},
+{
+"input": "Z",
+"args": {
+"mode": "NFKD"
+},
+"expected": "Z"
+},
+{
+"input": "ネｳｴ。４｛",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ネウエ。4{"
+},
+{
+"input": "も～ぽﾆ}０ケうヮ／A",
+"args": {
+"mode": "NFKD"
+},
+"expected": "もーぽニ}0ケうヮ/A"
+},
+{
+"input": "ｼｽ”",
+"args": {
+"mode": "NFKD"
+},
+"expected": "シス\""
+},
+{
+"input": "ｚ‑ソ。iみaざキt",
+"args": {
+"mode": "NFKD"
+},
+"expected": "z-ソ。iみaざキt"
+},
+{
+"input": "？ﾇグゴＶのナｈデw",
+"args": {
+"mode": "NFKD"
+},
+"expected": "?ヌグゴVのナhデw"
+},
+{
+"input": "ヘMＣと？、",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ヘMCと?、"
+},
+{
+"input": "ﾅＦヵぬケン",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ナFヵぬケン"
+},
+{
+"input": "ぉpペゴ,ｭﾛセﾐ2",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ぉpペゴ,ュロセミ2"
+},
+{
+"input": "ごツ(ヲﾇ＇ヴテ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ごツ(ヲヌ'ヴテ"
+},
+{
+"input": "5ﾉ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "5ノ"
+},
+{
+"input": "Ｕｫｖ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "Uォv"
+},
+{
+"input": "レ［ﾊUクﾆﾟノUｃ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "レ[ハUクニ゚ノUc"
+},
+{
+"input": "Nミ[＊9７４‑Ｍ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "Nミ[*974-M"
+},
+{
+"input": "かｑグ”メ)ヰdワ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "かqグ\"メ)ヰdワ"
+},
+{
+"input": "ドゃ^／",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ドゃ^/"
+},
+{
+"input": "スY“もﾕごl",
+"args": {
+"mode": "NFKD"
+},
+"expected": "スY\"もユごl"
+},
+{
+"input": "ゎゞﾁｦ」ａ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ゎゞチヲ」a"
+},
+{
+"input": "ヒ*ワﾐOっキｍ{ﾚホ＊",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ヒ*ワミOっキm{レホ*"
+},
+{
+"input": "Ｗェ0ばhだ֊[V}～［",
+"args": {
+"mode": "NFKD"
+},
+"expected": "Wェ0ばhだ-[V}ー["
+},
+{
+"input": "ギ‐ゔ＠5Dッ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ギ-ゔ@5Dッ"
+},
+{
+"input": "ＢぺＵＭ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "BぺUM"
+},
+{
+"input": "t－。ｬcb",
+"args": {
+"mode": "NFKD"
+},
+"expected": "tー。ャcb"
+},
+{
+"input": "Jエ#トＢＸヴRｏ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "Jエ#トBXヴRo"
+},
+{
+"input": "ペマ&1ｊプ＃",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ペマ&1jプ#"
+},
+{
+"input": "ォろぽ＜7ずワ%",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ォろぽ<7ずワ%"
+},
+{
+"input": "ヮＳ］ｐゅヹﾕン",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ヮS]pゅヹユン"
+},
+{
+"input": "ｫﾞど",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ォ゙ど"
+},
+{
+"input": "がぼＪフチ\\アわ8ケミ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "がぼJフチ\\アわ8ケミ"
+},
+{
+"input": "プぐぞち–",
+"args": {
+"mode": "NFKD"
+},
+"expected": "プぐぞち-"
+},
+{
+"input": "！ﾐｅサｅブ＆ＢHゔ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "!ミeサeブ&BHゔ"
+},
+{
+"input": "Ｏpサ＊ヱぢﾚ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "Opサ*ヱぢレ"
+},
+{
+"input": "（Ｘご",
+"args": {
+"mode": "NFKD"
+},
+"expected": "(Xご"
+},
+{
+"input": "＇エ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "'エ"
+},
+{
+"input": "ぁﾗキｺ，　ＫVカグ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ぁラキコ, KVカグ"
+},
+{
+"input": "＃ﾕｒﾛっ・｛",
+"args": {
+"mode": "NFKD"
+},
+"expected": "#ユrロっ・{"
+},
+{
+"input": "やイぉぺn˗ｍ{ォ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "やイぉぺn-m{ォ"
+},
+{
+"input": "‑ぶワヮＪ-ベ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "-ぶワヮJ-ベ"
+},
+{
+"input": "ﾔ]タ｝aヺ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ヤ]タ}aヺ"
+},
+{
+"input": "˗ぢ　Ｔごｩ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "-ぢ Tごゥ"
+},
+{
+"input": "２ア1rビワl0",
+"args": {
+"mode": "NFKD"
+},
+"expected": "2ア1rビワl0"
+},
+{
+"input": "‑'ヨ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "-'ヨ"
+},
+{
+"input": "―ラＶけｾ˗ぞギヶ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "-ラVけセ-ぞギヶ"
+},
+{
+"input": "〜ぼスPX",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ーぼスPX"
+},
+{
+"input": "エ。",
+"args": {
+"mode": "NFKD"
+},
+"expected": "エ。"
+},
+{
+"input": "あ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "あ"
+},
+{
+"input": "パｾ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "パセ"
+},
+{
+"input": "らE－ゆ・ＶﾗVゞ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "らEーゆ・VラVゞ"
+},
+{
+"input": "Lw］yumゖ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "Lw]yumゖ"
+},
+{
+"input": "ｙ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "y"
+},
+{
+"input": "ｒH＾ｯｊＩｯFとｔＬ>",
+"args": {
+"mode": "NFKD"
+},
+"expected": "rH^ッjIッFとtL>"
+},
+{
+"input": "ｺやmが－セモぜ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "コやmがーセモぜ"
+},
+{
+"input": "ｨラ一Pぃサ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ィラ一Pぃサ"
+},
+{
+"input": "'﹣ヲｑﾋヶＱAヺュ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "'ーヲqヒヶQAヺュ"
+},
+{
+"input": "Ｆヮぽ［ｪ＆ほ”#s!､",
+"args": {
+"mode": "NFKD"
+},
+"expected": "Fヮぽ[ェ&ほ\"#s!、"
+},
+{
+"input": "“ﾜ＿関つ７５プヵ１ｂ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "\"ワ_関つ75プヵ1b"
+},
+{
+"input": "ゅ2ｧーcＦSめ月4",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ゅ2ァーcFSめ月4"
+},
+{
+"input": "月ｧｷｽヱQダボＧＲ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "月ァキスヱQダボGR"
+},
+{
+"input": "ｄ「ﾍ１ｅドソ,ぢ⁻ﾂｔ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "d「ヘ1eドソ,ぢ-ツt"
+},
+{
+"input": "う；",
+"args": {
+"mode": "NFKD"
+},
+"expected": "う;"
+},
+{
+"input": "｣＠ヶめぁヰレＭ\"ヒ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "」@ヶめぁヰレM\"ヒ"
+},
+{
+"input": "たゆａＧゔ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "たゆaGゔ"
+},
+{
+"input": "g",
+"args": {
+"mode": "NFKD"
+},
+"expected": "g"
+},
+{
+"input": "tすぞﾊ、ｓＺｓ+V",
+"args": {
+"mode": "NFKD"
+},
+"expected": "tすぞハ、sZs+V"
+},
+{
+"input": "がヶこゴ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "がヶこゴ"
+},
+{
+"input": "゛ﾟ７ｏォＭ.",
+"args": {
+"mode": "NFKD"
+},
+"expected": " ゙゚7oォM."
+},
+{
+"input": "ァ\"クんタが＠ゼぅへ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ァ\"クんタが@ゼぅへ"
+},
+{
+"input": "わiﾊゖ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "わiハゖ"
+},
+{
+"input": "_ｱ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "_ア"
+},
+{
+"input": "ﾁプをペばＲエ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "チプをペばRエ"
+},
+{
+"input": "むiがぺｕモジぉ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "むiがぺuモジぉ"
+},
+{
+"input": "–mスっとa",
+"args": {
+"mode": "NFKD"
+},
+"expected": "-mスっとa"
+},
+{
+"input": "ｺぜnＲきる＃＄ボ〜ﾃ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "コぜnRきる#$ボーテ"
+},
+{
+"input": "ｻx",
+"args": {
+"mode": "NFKD"
+},
+"expected": "サx"
+},
+{
+"input": "Dﾍｐａルホ｀｛のｷ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "Dヘpaルホ`{のキ"
+},
+{
+"input": "ｩ━ﾔ５ぉz_a",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ゥーヤ5ぉz_a"
+},
+{
+"input": "Ｓげﾊ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "Sげハ"
+},
+{
+"input": "ｯヷ2ＮＯﾞヸz=ヮ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ッヷ2NO゙ヸz=ヮ"
+},
+{
+"input": "ｑ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "q"
+},
+{
+"input": "とアi",
+"args": {
+"mode": "NFKD"
+},
+"expected": "とアi"
+},
+{
+"input": "よﾉ！の{ヸａｧ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "よノ!の{ヸaァ"
+},
+{
+"input": "?ネＨ(べポ｣こソ－ｫ`",
+"args": {
+"mode": "NFKD"
+},
+"expected": "?ネH(べポ」こソーォ`"
+},
+{
+"input": "ペンり",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ペンり"
+},
+{
+"input": "ｭゑａ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ュゑa"
+},
+{
+"input": "ッo'べＬﾑｸィっケわx",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ッo'べLムクィっケわx"
+},
+{
+"input": "ｧ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ァ"
+},
+{
+"input": "ﾙﾊqー−‐｜",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ルハqー--|"
+},
+{
+"input": "ぜHとだ＆かゴ１ＮコｬＡ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ぜHとだ&かゴ1NコャA"
+},
+{
+"input": "らとザョl",
+"args": {
+"mode": "NFKD"
+},
+"expected": "らとザョl"
+},
+{
+"input": "ヶ2＇の⁃ムﾉｽ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ヶ2'の-ムノス"
+},
+{
+"input": "ヰれ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ヰれ"
+},
+{
+"input": "ﾔごＵ、ガI<［",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ヤごU、ガI<["
+},
+{
+"input": "ラKワピむ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ラKワピむ"
+},
+{
+"input": "ｚヌョクｴァ」さｹｷ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "zヌョクエァ」さケキ"
+},
+{
+"input": "ギ|",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ギ|"
+},
+{
+"input": "う１？֊Wデ巴ぢヵﾍoざ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "う1?-Wデ巴ぢヵヘoざ"
+},
+{
+"input": "｣ﾃＮOIｔｳねd",
+"args": {
+"mode": "NFKD"
+},
+"expected": "」テNOItウねd"
+},
+{
+"input": "ﾞ＼",
+"args": {
+"mode": "NFKD"
+},
+"expected": "゙\\"
+},
+{
+"input": ".ｙば6֊＋ｆｂWナソ‑",
+"args": {
+"mode": "NFKD"
+},
+"expected": ".yば6-+fbWナソ-"
+},
+{
+"input": "y",
+"args": {
+"mode": "NFKD"
+},
+"expected": "y"
+},
+{
+"input": "Ｋﾚぅxぉ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "Kレぅxぉ"
+},
+{
+"input": "ゝヨｙｊ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ゝヨyj"
+},
+{
+"input": "ｘＹ˗アﾇ!きｏ`",
+"args": {
+"mode": "NFKD"
+},
+"expected": "xY-アヌ!きo`"
+},
+{
+"input": "ｵザﾓポ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "オザモポ"
+},
+{
+"input": "えシw3/ヨグ－・ぃべ霞",
+"args": {
+"mode": "NFKD"
+},
+"expected": "えシw3/ヨグー・ぃべ霞"
+},
+{
+"input": "⁃`ぉマィ関ｳれ］２８",
+"args": {
+"mode": "NFKD"
+},
+"expected": "-`ぉマィ関ウれ]28"
+},
+{
+"input": "．ｸｎ7Ｍ>ｪ8カニﾚ",
+"args": {
+"mode": "NFKD"
+},
+"expected": ".クn7M>ェ8カニレ"
+},
+{
+"input": "てそ6ｍ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "てそ6m"
+},
+{
+"input": "rｰＩ_",
+"args": {
+"mode": "NFKD"
+},
+"expected": "rーI_"
+},
+{
+"input": "ヶク",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ヶク"
+},
+{
+"input": "そぁ＜ねも／ﾐ%マヸｦペ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "そぁ<ねも/ミ%マヸヲペ"
+},
+{
+"input": "‐ｵせﾇ0ヺmモ－ゎ3い",
+"args": {
+"mode": "NFKD"
+},
+"expected": "-オせヌ0ヺmモーゎ3い"
+},
+{
+"input": "ゼRﾇ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ゼRヌ"
+},
+{
+"input": "–&ヰれOｘセ＃",
+"args": {
+"mode": "NFKD"
+},
+"expected": "-&ヰれOxセ#"
+},
+{
+"input": "ーぜ4<リjろ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ーぜ4<リjろ"
+},
+{
+"input": "ゥｫォぢ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ゥォォぢ"
+},
+{
+"input": "％fAclチ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "%fAclチ"
+},
+{
+"input": "─う#",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ーう#"
+},
+{
+"input": "OキＡｵ2ヵA",
+"args": {
+"mode": "NFKD"
+},
+"expected": "OキAオ2ヵA"
+},
+{
+"input": "ゑ＠ミ1Ｌヶヅ─7g",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ゑ@ミ1Lヶヅー7g"
+},
+{
+"input": "バ–‒",
+"args": {
+"mode": "NFKD"
+},
+"expected": "バ--"
+},
+{
+"input": " ｿ˗ヷ～ヅゞＸ/Ｂグ",
+"args": {
+"mode": "NFKD"
+},
+"expected": " ソ-ヷーヅゞX/Bグ"
+},
+{
+"input": "とあわふﾉ４ン",
+"args": {
+"mode": "NFKD"
+},
+"expected": "とあわふノ4ン"
+},
+{
+"input": "く",
+"args": {
+"mode": "NFKD"
+},
+"expected": "く"
+},
+{
+"input": "ぉ・NモＭぷタヲ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ぉ・NモMぷタヲ"
+},
+{
+"input": "｣ボちべ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "」ボちべ"
+},
+{
+"input": "ゕ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ゕ"
+},
+{
+"input": "プぅｰネ]S",
+"args": {
+"mode": "NFKD"
+},
+"expected": "プぅーネ]S"
+},
+{
+"input": "ゃヴｸ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ゃヴク"
+},
+{
+"input": "ぢｋ＇ナＯぴよ｣",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ぢk'ナOぴよ」"
+},
+{
+"input": "ナュ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ナュ"
+},
+{
+"input": "ﾉ　Gゖ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ノ Gゖ"
+},
+{
+"input": "ｉぇsｵﾆホ－P ｬ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "iぇsオニホーP ャ"
+},
+{
+"input": "R)ｔ&~､め。ズｪ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "R)t&~、め。ズェ"
+},
+{
+"input": "ｸﾓネズチﾛせＤむdク",
+"args": {
+"mode": "NFKD"
+},
+"expected": "クモネズチロせDむdク"
+},
+{
+"input": "ハﾆキＵちゼａい˗n０，",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ハニキUちゼaい-n0,"
+},
+{
+"input": "ぞｪWＰケオ−Hネ､ﾘ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ぞェWPケオ-Hネ、リ"
+},
+{
+"input": "iＦウVＳ<ｃ＿”",
+"args": {
+"mode": "NFKD"
+},
+"expected": "iFウVS<c_\""
+},
+{
+"input": "ュ;エ－ﾇﾇア",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ュ;エーヌヌア"
+},
+{
+"input": "･ｿノゎﾙ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "・ソノゎル"
+},
+{
+"input": "ニヴぷTＵまf",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ニヴぷTUまf"
+},
+{
+"input": "ﾁハ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "チハ"
+},
+{
+"input": "ホRｌゑょ」Ｆめ#<",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ホRlゑょ」Fめ#<"
+},
+{
+"input": "ヤピＵ。",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ヤピU。"
+},
+{
+"input": "ニじo｛ｆエﾎＡﾌ３６",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ニじo{fエホAフ36"
+},
+{
+"input": "ﾔｙ─@Ｌ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ヤyー@L"
+},
+{
+"input": "C｛",
+"args": {
+"mode": "NFKD"
+},
+"expected": "C{"
+},
+{
+"input": "ｰＥｅＹp（ﾂｲロ　a？",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ーEeYp(ツイロ a?"
+},
+{
+"input": "JんたてフＸ6＊フろ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "JんたてフX6*フろ"
+},
+{
+"input": "〜ゐ＠ぺ＾,$dヲレ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ーゐ@ぺ^,$dヲレ"
+},
+{
+"input": "７＿ぶ０ｼＶィi",
+"args": {
+"mode": "NFKD"
+},
+"expected": "7_ぶ0シVィi"
+},
+{
+"input": "ざ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ざ"
+},
+{
+"input": "へ―Ｓ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "へ-S"
+},
+{
+"input": "ｵﾖ０ﾇｩZ/ぇオぐﾒ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "オヨ0ヌゥZ/ぇオぐメ"
+},
+{
+"input": "ﾐ｢Ｉジﾔめテ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ミ「Iジヤめテ"
+},
+{
+"input": "ゖ━＞",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ゖー>"
+},
+{
+"input": "テﾙぼそ＞ざＭ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "テルぼそ>ざM"
+},
+{
+"input": "ワゥヴベ7Ｓｊ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ワゥヴベ7Sj"
+},
+{
+"input": "Ｇ＿一0すｓ％セヵ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "G_一0すs%セヵ"
+},
+{
+"input": "．",
+"args": {
+"mode": "NFKD"
+},
+"expected": "."
+},
+{
+"input": "Eプゾ　９霞&Dむwあ.",
+"args": {
+"mode": "NFKD"
+},
+"expected": "Eプゾ 9霞&Dむwあ."
+},
+{
+"input": "Ｇ’ﾉヲ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "G'ノヲ"
+},
+{
+"input": "え0ピｑろ\"",
+"args": {
+"mode": "NFKD"
+},
+"expected": "え0ピqろ\""
+},
+{
+"input": "/ｉフＫＣFL＇ゾね",
+"args": {
+"mode": "NFKD"
+},
+"expected": "/iフKCFL'ゾね"
+},
+{
+"input": "‑Ｃヌ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "-Cヌ"
+},
+{
+"input": "%jソミ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "%jソミ"
+},
+{
+"input": "’Gｔ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "'Gt"
+},
+{
+"input": "ｋ．．ワｅ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "k..ワe"
+},
+{
+"input": "をＹ］Ｚe",
+"args": {
+"mode": "NFKD"
+},
+"expected": "をY]Ze"
+},
+{
+"input": "”ｊぉ*テゞ３z",
+"args": {
+"mode": "NFKD"
+},
+"expected": "\"jぉ*テゞ3z"
+},
+{
+"input": "J］プギｪＶャ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "J]プギェVャ"
+},
+{
+"input": "ち",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ち"
+},
+{
+"input": "７サ)〜ｸワｺ“",
+"args": {
+"mode": "NFKD"
+},
+"expected": "7サ)ークワコ\""
+},
+{
+"input": "るcq６＿ｐヮヮベゼﾝ‐",
+"args": {
+"mode": "NFKD"
+},
+"expected": "るcq6_pヮヮベゼン-"
+},
+{
+"input": "！─わｆホゅﾛ”*",
+"args": {
+"mode": "NFKD"
+},
+"expected": "!ーわfホゅロ\"*"
+},
+{
+"input": "4霞＋び—",
+"args": {
+"mode": "NFKD"
+},
+"expected": "4霞+びー"
+},
+{
+"input": "Ｚヺ﹣Hよラ\"ｾ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ZヺーHよラ\"セ"
+},
+{
+"input": "ﾂﾝゅKｺュcンNﾖ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ツンゅKコュcンNヨ"
+},
+{
+"input": "くﾁ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "くチ"
+},
+{
+"input": "lペ｝n}ヰツｴ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "lペ}n}ヰツエ"
+},
+{
+"input": "ン\"˗月Bゕ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ン\"-月Bゕ"
+},
+{
+"input": "＜U─るXｭべぃナ_。",
+"args": {
+"mode": "NFKD"
+},
+"expected": "<UーるXュべぃナ_。"
+},
+{
+"input": "~ケャｐバダ]ジ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "~ケャpバダ]ジ"
+},
+{
+"input": "GAＯﾘCヹFｊｔ：のs",
+"args": {
+"mode": "NFKD"
+},
+"expected": "GAOリCヹFjt:のs"
+},
+{
+"input": "ー(＞ﾚb３せ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ー(>レb3せ"
+},
+{
+"input": "ﾅねょｃ＠ケQ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ナねょc@ケQ"
+},
+{
+"input": "ゅzさｿＺヸ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ゅzさソZヸ"
+},
+{
+"input": "ｱﾔをぱ＂",
+"args": {
+"mode": "NFKD"
+},
+"expected": "アヤをぱ\""
+},
+{
+"input": "ゎr+！ﾝとゐミ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ゎr+!ンとゐミ"
+},
+{
+"input": "gsｍスヰａ ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "gsmスヰa "
+},
+{
+"input": "｛ぱﾛb6ニヒほ＂＞",
+"args": {
+"mode": "NFKD"
+},
+"expected": "{ぱロb6ニヒほ\">"
+},
+{
+"input": "ハゼニ─Eた;ゼ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ハゼニーEた;ゼ"
+},
+{
+"input": "こウふｍくォ〜zuぴＧる",
+"args": {
+"mode": "NFKD"
+},
+"expected": "こウふmくォーzuぴGる"
+},
+{
+"input": "ャ月ｚァ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ャ月zァ"
+},
+{
+"input": "ﾕェゼ一月+Q>ォ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ユェゼ一月+Q>ォ"
+},
+{
+"input": "めKNﾝGゐず#",
+"args": {
+"mode": "NFKD"
+},
+"expected": "めKNンGゐず#"
+},
+{
+"input": "ゝヨてｴCg＼ツ｣ブぐｚ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ゝヨてエCg\\ツ」ブぐz"
+},
+{
+"input": "—ｋｬ|",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ーkャ|"
+},
+{
+"input": "Ｋにちィｷ・ﾛ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "Kにちィキ・ロ"
+},
+{
+"input": " Ｙ関ｗｃｩﾗスyﾚ、",
+"args": {
+"mode": "NFKD"
+},
+"expected": " Y関wcゥラスyレ、"
+},
+{
+"input": "ヵｻノ!シ֊･ｐ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ヵサノ!シ-・p"
+},
+{
+"input": "ﾅＢぬ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ナBぬ"
+},
+{
+"input": "も﹣XA",
+"args": {
+"mode": "NFKD"
+},
+"expected": "もーXA"
+},
+{
+"input": "‒Ｑｿ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "-Qソ"
+},
+{
+"input": "Ｇゐ’ォ巴Ｕ‐シﾛｐﾆＪ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "Gゐ'ォ巴U-シロpニJ"
+},
+{
+"input": "ｫｚ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ォz"
+},
+{
+"input": "ん＇チl”Ｌ",
+"args": {
+"mode": "NFKD"
+},
+"expected": "ん'チl\"L"
+}
+]

@@ -1,0 +1,142 @@
+//! jaconv-rs: Rust port of the Python library `jaconv`
+//! (https://github.com/ikegami-yukino/jaconv, MIT).
+//!
+//! Goal: byte-for-byte identical output to jaconv 0.5.0, verified by
+//! `tests/parity.rs` against fixtures generated from the Python original.
+//!
+//! Intentional difference from upstream: a character in `ignore` that is not
+//! in the conversion table is simply skipped (upstream raises KeyError).
+
+mod tables;
+
+use tables::*;
+
+// ---------------------------------------------------------------------------
+// Shared helper
+// ---------------------------------------------------------------------------
+
+/// Equivalent of Python's `str.translate(table)`, leaving chars in `ignore` unchanged.
+///
+/// `table` is sorted by char and looked up with a binary search.
+fn translate(text: &str, ignore: &str, table: &[(char, &str)]) -> String {
+    let mut out = String::with_capacity(text.len());
+    for c in text.chars() {
+        // Linear scan; `ignore` is expected to be short.
+        if ignore.contains(c) {
+            out.push(c);
+            continue;
+        }
+        match table.binary_search_by_key(&c, |&(k, _)| k) {
+            Ok(i) => out.push_str(table[i].1),
+            Err(_) => out.push(c),
+        }
+    }
+    out
+}
+
+// ---------------------------------------------------------------------------
+// Public API
+// ---------------------------------------------------------------------------
+
+/// Hiragana -> full-width Katakana.
+pub fn hira2kata(text: &str, ignore: &str) -> String {
+    translate(text, ignore, H2K_TABLE)
+}
+
+/// Hiragana -> half-width Katakana.
+pub fn hira2hkata(text: &str, ignore: &str) -> String {
+    todo!()
+}
+
+/// Full-width Katakana -> Hiragana.
+pub fn kata2hira(text: &str, ignore: &str) -> String {
+    todo!()
+}
+
+/// Small kana -> normal size (ゃ -> や, ッ -> ツ, ヶ -> ケ).
+pub fn enlarge_smallkana(text: &str, ignore: &str) -> String {
+    todo!()
+}
+
+/// Which character classes `h2z` / `z2h` convert.
+/// Python default: kana=True, ascii=False, digit=False.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub struct Width {
+    pub kana: bool,
+    pub ascii: bool,
+    pub digit: bool,
+}
+
+impl Default for Width {
+    fn default() -> Self {
+        Width { kana: true, ascii: false, digit: false }
+    }
+}
+
+/// Half-width -> full-width.
+///
+/// When `kana` is set, dakuten/handakuten pairs are merged first (ｶﾞ -> ガ, ﾊﾟ -> パ, ｳﾞ -> ヴ).
+/// The conversion table is chosen from the `kana` / `ascii` / `digit` flags.
+pub fn h2z(text: &str, ignore: &str, opts: Width) -> String {
+    todo!()
+}
+
+/// Full-width -> half-width.
+///
+/// The conversion table is chosen from the `kana` / `ascii` / `digit` flags.
+pub fn z2h(text: &str, ignore: &str, opts: Width) -> String {
+    todo!()
+}
+
+/// Unicode normalization form for [`normalize`].
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum NormalizeMode {
+    Nfc,
+    Nfd,
+    Nfkc,
+    Nfkd,
+}
+
+/// Replace wave dashes / hyphens / quotes, then apply Unicode normalization `mode`.
+pub fn normalize(text: &str, mode: NormalizeMode) -> String {
+    todo!()
+}
+
+/// Hiragana -> roman-input alphabet ("まみさん" -> "mamisan").
+///
+/// Applies upstream's ordered replacement chain, then handles っ: it is replaced by the
+/// character that follows it, or becomes "xtsu" at the start, at the end, or before another っ.
+pub fn kana2alphabet(text: &str) -> String {
+    todo!()
+}
+
+/// Katakana -> alphabet = kana2alphabet(kata2hira(text)).
+pub fn kata2alphabet(text: &str) -> String {
+    todo!()
+}
+
+/// Roman-input alphabet -> Hiragana ("mamisan" -> "まみさん").
+///
+/// Input is lowercased first; a trailing 'h' becomes う (if the input has two or more chars),
+/// and leftover consonants become っ.
+pub fn alphabet2kana(text: &str) -> String {
+    todo!()
+}
+
+/// Alphabet -> Katakana = hira2kata(alphabet2kana(text)).
+pub fn alphabet2kata(text: &str) -> String {
+    todo!()
+}
+
+/// Hiragana -> Julius phoneme notation ("てんき" -> "t e N k i").
+///
+/// Runs of the same vowel (`( a){2,}`) collapse into a long vowel (" a:").
+pub fn hiragana2julius(text: &str) -> String {
+    todo!()
+}
+
+// Python-compatible aliases.
+pub use h2z as han2zen;
+pub use h2z as hankaku2zenkaku;
+pub use z2h as zen2han;
+pub use z2h as zenkaku2hankaku;
