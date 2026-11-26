@@ -55,7 +55,7 @@ pub fn kata2hira(text: &str, ignore: &str) -> String {
 
 /// Small kana -> normal size (ゃ -> や, ッ -> ツ, ヶ -> ケ).
 pub fn enlarge_smallkana(text: &str, ignore: &str) -> String {
-    todo!()
+    translate(text, ignore, SMALL_KANA2NORMAL_KANA)
 }
 
 /// Which character classes `h2z` / `z2h` convert.
