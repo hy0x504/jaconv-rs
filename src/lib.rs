@@ -15,23 +15,116 @@ use tables::*;
 // Shared helper
 // ---------------------------------------------------------------------------
 
-/// Equivalent of Python's `str.translate(table)`, leaving chars in `ignore` unchanged.
+/// Direct-index lookup over one of the generated `(char, &str)` tables.
 ///
-/// `table` is sorted by char and looked up with a binary search.
-fn translate(text: &str, ignore: &str, table: &[(char, &str)]) -> String {
+/// Every table key lies in one of three 256-char blocks (U+00xx, U+30xx, U+FFxx).
+/// `index[block][low byte]` holds the position of the key in the table plus one,
+/// or 0 when the char is not in the table. The index is built at compile time;
+/// a table with a key outside these blocks fails to compile.
+struct Lut {
+    table: &'static [(char, &'static str)],
+    index: [[u16; 256]; 3],
+}
+
+impl Lut {
+    const fn new(table: &'static [(char, &'static str)]) -> Lut {
+        let mut index = [[0u16; 256]; 3];
+        let mut i = 0;
+        while i < table.len() {
+            let cp = table[i].0 as u32;
+            let Some(block) = block_of(cp) else {
+                panic!("table key outside U+00xx / U+30xx / U+FFxx");
+            };
+            index[block][(cp & 0xFF) as usize] = (i + 1) as u16;
+            i += 1;
+        }
+        Lut { table, index }
+    }
+
+    #[inline]
+    fn get(&self, c: char) -> Option<&'static str> {
+        let cp = c as u32;
+        let block = block_of(cp)?;
+        match self.index[block][(cp & 0xFF) as usize] {
+            0 => None,
+            i => Some(self.table[i as usize - 1].1),
+        }
+    }
+}
+
+#[inline]
+const fn block_of(cp: u32) -> Option<usize> {
+    match cp >> 8 {
+        0x00 => Some(0),
+        0x30 => Some(1),
+        0xFF => Some(2),
+        _ => None,
+    }
+}
+
+static H2K: Lut = Lut::new(H2K_TABLE);
+static H2HK: Lut = Lut::new(H2HK_TABLE);
+static K2H: Lut = Lut::new(K2H_TABLE);
+static SMALL2NORMAL: Lut = Lut::new(SMALL_KANA2NORMAL_KANA);
+static H2Z_LUT: [Lut; 8] = [
+    Lut::new(&[]),
+    Lut::new(H2Z_K),
+    Lut::new(H2Z_D),
+    Lut::new(H2Z_DK),
+    Lut::new(H2Z_A),
+    Lut::new(H2Z_AK),
+    Lut::new(H2Z_AD),
+    Lut::new(H2Z_ALL),
+];
+static Z2H_LUT: [Lut; 8] = [
+    Lut::new(&[]),
+    Lut::new(Z2H_K),
+    Lut::new(Z2H_D),
+    Lut::new(Z2H_DK),
+    Lut::new(Z2H_A),
+    Lut::new(Z2H_AK),
+    Lut::new(Z2H_AD),
+    Lut::new(Z2H_ALL),
+];
+static KANA2HEP_LUT: Lut = Lut::new(KANA2HEP);
+static HEP2KANA_LUT: Lut = Lut::new(HEP2KANA);
+
+/// Index into `H2Z_LUT` / `Z2H_LUT`: bit 2 = ascii, bit 1 = digit, bit 0 = kana.
+fn width_index(opts: Width) -> usize {
+    (opts.ascii as usize) << 2 | (opts.digit as usize) << 1 | opts.kana as usize
+}
+
+/// Equivalent of Python's `str.translate(table)`, leaving chars in `ignore` unchanged.
+fn translate(text: &str, ignore: &str, lut: &Lut) -> String {
+    // Same logic as `translate_char`, written out: routing this hot loop through the
+    // shared helper made the per-character functions about 1.45x slower (see
+    // bench/OPTIMIZE.md, change 6).
     let mut out = String::with_capacity(text.len());
     for c in text.chars() {
         // Linear scan; `ignore` is expected to be short.
-        if ignore.contains(c) {
+        if !ignore.is_empty() && ignore.contains(c) {
             out.push(c);
             continue;
         }
-        match table.binary_search_by_key(&c, |&(k, _)| k) {
-            Ok(i) => out.push_str(table[i].1),
-            Err(_) => out.push(c),
+        match lut.get(c) {
+            Some(s) => out.push_str(s),
+            None => out.push(c),
         }
     }
     out
+}
+
+#[inline]
+fn translate_char(out: &mut String, c: char, ignore: &str, lut: &Lut) {
+    // Linear scan; `ignore` is expected to be short.
+    if !ignore.is_empty() && ignore.contains(c) {
+        out.push(c);
+        return;
+    }
+    match lut.get(c) {
+        Some(s) => out.push_str(s),
+        None => out.push(c),
+    }
 }
 
 // ---------------------------------------------------------------------------
@@ -40,22 +133,22 @@ fn translate(text: &str, ignore: &str, table: &[(char, &str)]) -> String {
 
 /// Hiragana -> full-width Katakana.
 pub fn hira2kata(text: &str, ignore: &str) -> String {
-    translate(text, ignore, H2K_TABLE)
+    translate(text, ignore, &H2K)
 }
 
 /// Hiragana -> half-width Katakana.
 pub fn hira2hkata(text: &str, ignore: &str) -> String {
-    translate(text, ignore, H2HK_TABLE)
+    translate(text, ignore, &H2HK)
 }
 
 /// Full-width Katakana -> Hiragana.
 pub fn kata2hira(text: &str, ignore: &str) -> String {
-    translate(text, ignore, K2H_TABLE)
+    translate(text, ignore, &K2H)
 }
 
 /// Small kana -> normal size (ゃ -> や, ッ -> ツ, ヶ -> ケ).
 pub fn enlarge_smallkana(text: &str, ignore: &str) -> String {
-    translate(text, ignore, SMALL_KANA2NORMAL_KANA)
+    translate(text, ignore, &SMALL2NORMAL)
 }
 
 /// Which character classes `h2z` / `z2h` convert.
@@ -78,22 +171,36 @@ impl Default for Width {
 /// When `kana` is set, dakuten/handakuten pairs are merged first (ｶﾞ -> ガ, ﾊﾟ -> パ, ｳﾞ -> ヴ).
 /// The conversion table is chosen from the `kana` / `ascii` / `digit` flags.
 pub fn h2z(text: &str, ignore: &str, opts: Width) -> String {
-    let table: &[(char, &str)] = match (opts.ascii, opts.digit, opts.kana) {
-        (true, true, true) => H2Z_ALL,
-        (true, true, false) => H2Z_AD,
-        (true, false, true) => H2Z_AK,
-        (true, false, false) => H2Z_A,
-        (false, true, true) => H2Z_DK,
-        (false, true, false) => H2Z_D,
-        (false, false, true) => H2Z_K,
-        (false, false, false) => &[],
-    };
-    if opts.kana {
-        // Dakuten pairs are merged before `ignore` is consulted, as upstream does.
-        translate(&replace_all(text, HANKAKU_DAKUTEN), ignore, table)
-    } else {
-        translate(text, ignore, table)
+    let table = &H2Z_LUT[width_index(opts)];
+    if !opts.kana {
+        return translate(text, ignore, table);
     }
+    // Upstream first applies the HANKAKU_DAKUTEN replace chain, then translates. Each
+    // pattern is a base char followed by ﾞ or ﾟ, and no pattern's output or mark is a
+    // base, so the matches never overlap or chain: merging pairs in one left-to-right
+    // pass gives the same string (see `dakuten_patterns_are_independent`). Dakuten
+    // pairs are merged before `ignore` is consulted, as upstream does.
+    let mut out = String::with_capacity(text.len());
+    let mut chars = text.chars().peekable();
+    while let Some(c) = chars.next() {
+        if let Some(&mark @ ('ﾞ' | 'ﾟ')) = chars.peek() {
+            if let Some(merged) = merge_dakuten(c, mark) {
+                chars.next();
+                translate_char(&mut out, merged, ignore, table);
+                continue;
+            }
+        }
+        translate_char(&mut out, c, ignore, table);
+    }
+    out
+}
+
+/// The full-width char for a HANKAKU_DAKUTEN pair `base` + `mark`, if any.
+fn merge_dakuten(base: char, mark: char) -> Option<char> {
+    HANKAKU_DAKUTEN.iter().find_map(|&(from, to)| {
+        let mut f = from.chars();
+        (f.next() == Some(base) && f.next() == Some(mark)).then(|| to.chars().next().unwrap())
+    })
 }
 
 /// Upstream `h2z._conv_dakuten`, in the same order.
@@ -105,6 +212,171 @@ const HANKAKU_DAKUTEN: &[(&str, &str)] = &[
     ("ﾊﾟ", "パ"), ("ﾋﾟ", "ピ"), ("ﾌﾟ", "プ"), ("ﾍﾟ", "ペ"), ("ﾎﾟ", "ポ"),
     ("ｳﾞ", "ヴ"),
 ];
+
+/// An ordered replace chain, run as few passes as possible.
+///
+/// Consecutive pairs are merged into one pass (a `Group`) when that cannot change the
+/// result of applying them one after another with `str.replace`:
+/// 1. their sources are distinct and no two overlap (neither contains the other, and
+///    no suffix of one is a prefix of the other), so their matches in the text are
+///    disjoint and at most one source matches at any position; and
+/// 2. no output contains a char used by any source in the group, so a replacement can
+///    never create or complete a match for another pair in the group.
+/// Then each pair matches exactly where it would have matched in sequence, and a single
+/// left-to-right pass reproduces the chain. Pairs that fail the test run on their own.
+/// The plan is built once, on first use.
+struct Chain {
+    pairs: &'static [(&'static str, &'static str)],
+    steps: std::sync::OnceLock<Vec<Step>>,
+}
+
+enum Step {
+    One(&'static str, &'static str),
+    Group(Group),
+}
+
+/// Sources bucketed by their first char. `lead[b]` is true if some source starts with a
+/// char whose UTF-8 encoding starts with byte `b`, so most other chars are skipped
+/// without decoding.
+struct Group {
+    lead: [bool; 256],
+    /// First chars in U+00xx / U+30xx / U+FFxx, indexed like `Lut`.
+    blocks: Vec<Vec<(&'static str, &'static str)>>,
+    /// First chars anywhere else.
+    other: Vec<(char, Vec<(&'static str, &'static str)>)>,
+}
+
+impl Chain {
+    const fn new(pairs: &'static [(&'static str, &'static str)]) -> Chain {
+        Chain { pairs, steps: std::sync::OnceLock::new() }
+    }
+
+    fn steps(&self) -> &[Step] {
+        self.steps.get_or_init(|| plan(self.pairs))
+    }
+
+    fn apply(&self, text: &str) -> String {
+        let mut s = text.to_owned();
+        for step in self.steps() {
+            match step {
+                Step::One(from, to) => {
+                    if s.contains(from) {
+                        s = s.replace(from, to);
+                    }
+                }
+                Step::Group(g) => {
+                    if let Some(replaced) = g.apply(&s) {
+                        s = replaced;
+                    }
+                }
+            }
+        }
+        s
+    }
+}
+
+fn plan(pairs: &'static [(&'static str, &'static str)]) -> Vec<Step> {
+    let mut steps = Vec::new();
+    let mut cur: Vec<(&'static str, &'static str)> = Vec::new();
+    for &pair in pairs {
+        cur.push(pair);
+        if cur.len() > 1 && !can_merge(&cur) {
+            cur.pop();
+            steps.push(to_step(std::mem::take(&mut cur)));
+            cur.push(pair);
+        }
+    }
+    if !cur.is_empty() {
+        steps.push(to_step(cur));
+    }
+    steps
+}
+
+fn to_step(pairs: Vec<(&'static str, &'static str)>) -> Step {
+    if let [(from, to)] = pairs[..] {
+        return Step::One(from, to);
+    }
+    let mut g = Group { lead: [false; 256], blocks: vec![Vec::new(); 3 * 256], other: Vec::new() };
+    for (from, to) in pairs {
+        let c = from.chars().next().unwrap();
+        g.lead[from.as_bytes()[0] as usize] = true;
+        match block_of(c as u32) {
+            Some(block) => g.blocks[block * 256 + (c as u32 & 0xFF) as usize].push((from, to)),
+            None => match g.other.iter_mut().find(|(k, _)| *k == c) {
+                Some((_, v)) => v.push((from, to)),
+                None => g.other.push((c, vec![(from, to)])),
+            },
+        }
+    }
+    Step::Group(g)
+}
+
+fn can_merge(pairs: &[(&str, &str)]) -> bool {
+    for (i, &(a, _)) in pairs.iter().enumerate() {
+        if a.is_empty() {
+            return false;
+        }
+        for &(b, _) in &pairs[i + 1..] {
+            if a == b || overlaps(a, b) {
+                return false;
+            }
+        }
+    }
+    !pairs.iter().any(|&(_, to)| to.chars().any(|c| pairs.iter().any(|&(from, _)| from.contains(c))))
+}
+
+/// True if one string contains the other, or a suffix of one is a prefix of the other.
+fn overlaps(a: &str, b: &str) -> bool {
+    if a.contains(b) || b.contains(a) {
+        return true;
+    }
+    let ends_meet = |x: &str, y: &str| {
+        x.char_indices().skip(1).any(|(i, _)| y.starts_with(&x[i..]))
+    };
+    ends_meet(a, b) || ends_meet(b, a)
+}
+
+impl Group {
+    fn candidates(&self, c: char) -> &[(&'static str, &'static str)] {
+        match block_of(c as u32) {
+            Some(block) => &self.blocks[block * 256 + (c as u32 & 0xFF) as usize],
+            None => self.other.iter().find(|(k, _)| *k == c).map_or(&[], |(_, v)| v),
+        }
+    }
+
+    /// One left-to-right pass; `None` if nothing matched.
+    fn apply(&self, s: &str) -> Option<String> {
+        let b = s.as_bytes();
+        let mut out: Option<String> = None;
+        let (mut i, mut copied) = (0, 0);
+        while i < b.len() {
+            // A flagged byte is ASCII or a UTF-8 lead byte, so `i` is a char boundary.
+            if !self.lead[b[i] as usize] {
+                i += 1;
+                continue;
+            }
+            let c = s[i..].chars().next().unwrap();
+            let rest = &s[i..];
+            match self.candidates(c).iter().find(|(from, _)| rest.starts_with(from)) {
+                Some(&(from, to)) => {
+                    let o = out.get_or_insert_with(|| String::with_capacity(s.len() + s.len() / 2));
+                    o.push_str(&s[copied..i]);
+                    o.push_str(to);
+                    i += from.len();
+                    copied = i;
+                }
+                None => i += c.len_utf8(),
+            }
+        }
+        let mut o = out?;
+        o.push_str(&s[copied..]);
+        Some(o)
+    }
+}
+
+static KANA2ALPHABET_CHAIN: Chain = Chain::new(KANA2ALPHABET_REPLACE);
+static ALPHABET2KANA_CHAIN: Chain = Chain::new(ALPHABET2KANA_REPLACE);
+static JULIUS_CHAIN: Chain = Chain::new(JULIUS_REPLACE);
 
 /// Applies `str.replace(from, to)` for each pair, in order (an ordered replace chain).
 fn replace_all(text: &str, pairs: &[(&str, &str)]) -> String {
@@ -121,17 +393,7 @@ fn replace_all(text: &str, pairs: &[(&str, &str)]) -> String {
 ///
 /// The conversion table is chosen from the `kana` / `ascii` / `digit` flags.
 pub fn z2h(text: &str, ignore: &str, opts: Width) -> String {
-    let table: &[(char, &str)] = match (opts.ascii, opts.digit, opts.kana) {
-        (true, true, true) => Z2H_ALL,
-        (true, true, false) => Z2H_AD,
-        (true, false, true) => Z2H_AK,
-        (true, false, false) => Z2H_A,
-        (false, true, true) => Z2H_DK,
-        (false, true, false) => Z2H_D,
-        (false, false, true) => Z2H_K,
-        (false, false, false) => &[],
-    };
-    translate(text, ignore, table)
+    translate(text, ignore, &Z2H_LUT[width_index(opts)])
 }
 
 /// Unicode normalization form for [`normalize`].
@@ -146,12 +408,70 @@ pub enum NormalizeMode {
 /// Replace wave dashes / hyphens / quotes, then apply Unicode normalization `mode`.
 pub fn normalize(text: &str, mode: NormalizeMode) -> String {
     use unicode_normalization::UnicodeNormalization;
-    let text = replace_all(text, NORMALIZE_REPLACE);
+    // NORMALIZE_REPLACE maps single chars, and no replacement is itself a source, so
+    // the chain is a per-char map where the first matching rule wins (see
+    // `normalize_rules_are_a_char_map`). One pass instead of 23.
+    let mut buf = String::with_capacity(text.len());
+    for c in text.chars() {
+        match normalize_char(c) {
+            Some(s) => buf.push_str(s),
+            None => buf.push(c),
+        }
+    }
+    let text = buf;
     match mode {
         NormalizeMode::Nfc => text.nfc().collect(),
         NormalizeMode::Nfd => text.nfd().collect(),
         NormalizeMode::Nfkc => text.nfkc().collect(),
         NormalizeMode::Nfkd => text.nfkd().collect(),
+    }
+}
+
+/// First matching NORMALIZE_REPLACE rule for `c`. All sources are at or above U+02D7.
+#[inline]
+fn normalize_char(c: char) -> Option<&'static str> {
+    if c < '\u{2D7}' {
+        return None;
+    }
+    let i = NORMALIZE_INDEX.binary_search_by_key(&(c as u32), |&(k, _)| k).ok()?;
+    Some(NORMALIZE_REPLACE[NORMALIZE_INDEX[i].1 as usize].1)
+}
+
+/// `(source code point, rule index)` for NORMALIZE_REPLACE, sorted by code point, keeping
+/// only the first rule for each source. Unused slots at the end hold `u32::MAX`.
+static NORMALIZE_INDEX: [(u32, u8); NORMALIZE_REPLACE.len()] = {
+    let mut out = [(u32::MAX, 0u8); NORMALIZE_REPLACE.len()];
+    let mut n = 0;
+    let mut i = 0;
+    while i < NORMALIZE_REPLACE.len() {
+        let key = first_char_const(NORMALIZE_REPLACE[i].0);
+        // Insertion sort; a later rule for the same source is skipped (first rule wins).
+        let mut j = 0;
+        while j < n && out[j].0 < key {
+            j += 1;
+        }
+        if j == n || out[j].0 != key {
+            let mut k = n;
+            while k > j {
+                out[k] = out[k - 1];
+                k -= 1;
+            }
+            out[j] = (key, i as u8);
+            n += 1;
+        }
+        i += 1;
+    }
+    out
+};
+
+/// Code point of a one-char string, decoded at compile time.
+const fn first_char_const(s: &str) -> u32 {
+    let b = s.as_bytes();
+    match b.len() {
+        1 => b[0] as u32,
+        2 => ((b[0] & 0x1F) as u32) << 6 | (b[1] & 0x3F) as u32,
+        3 => ((b[0] & 0x0F) as u32) << 12 | ((b[1] & 0x3F) as u32) << 6 | (b[2] & 0x3F) as u32,
+        _ => panic!("expected a one-char string of at most 3 UTF-8 bytes"),
     }
 }
 
@@ -188,22 +508,36 @@ const NORMALIZE_REPLACE: &[(&str, &str)] = &[
 /// Applies upstream's ordered replacement chain, then handles っ: it is replaced by the
 /// character that follows it, or becomes "xtsu" at the start, at the end, or before another っ.
 pub fn kana2alphabet(text: &str) -> String {
-    let mut text = translate(&replace_all(text, KANA2ALPHABET_REPLACE), "", KANA2HEP);
-    // Resolve っ one at a time, always the first remaining one, as upstream does.
-    while let Some(pos) = text.find('っ') {
-        let after = pos + 'っ'.len_utf8();
-        match text[after..].chars().next() {
-            // Last char: upstream returns immediately.
-            None => {
-                text.replace_range(pos.., "xtsu");
-                return text;
+    let text = translate(&KANA2ALPHABET_CHAIN.apply(text), "", &KANA2HEP_LUT);
+    resolve_sokuon(&text)
+}
+
+/// Upstream resolves っ in a loop: take the first remaining っ, and replace it with
+/// "xtsu" if it is the last char, the first char, or followed by another っ;
+/// otherwise with a copy of the following char.
+///
+/// Everything before the first remaining っ is already resolved, and everything
+/// after it is still the original text, so the same result comes from one
+/// left-to-right pass that looks at the original next char. This is O(n), where
+/// upstream's loop (and a direct port of it) is O(number of っ × n).
+fn resolve_sokuon(text: &str) -> String {
+    let mut out = String::with_capacity(text.len() + text.len() / 4);
+    let mut chars = text.chars().peekable();
+    let mut first = true;
+    while let Some(c) = chars.next() {
+        if c != 'っ' {
+            out.push(c);
+        } else {
+            match chars.peek() {
+                None => out.push_str("xtsu"),
+                Some(_) if first => out.push_str("xtsu"),
+                Some('っ') => out.push_str("xtsu"),
+                Some(&next) => out.push(next),
             }
-            Some(_) if pos == 0 => text.replace_range(pos..after, "xtsu"),
-            Some('っ') => text.replace_range(pos..after, "xtsu"),
-            Some(next) => text.replace_range(pos..after, next.encode_utf8(&mut [0; 4])),
         }
+        first = false;
     }
-    text
+    out
 }
 
 /// Upstream `kana2alphabet` replace chain, in the same order
@@ -349,7 +683,7 @@ pub fn alphabet2kana(text: &str) -> String {
         text.pop();
         text.push('う');
     }
-    translate(&replace_all(&text, ALPHABET2KANA_REPLACE), "", HEP2KANA)
+    translate(&ALPHABET2KANA_CHAIN.apply(&text), "", &HEP2KANA_LUT)
         .chars()
         .map(|c| if CONSONANTS.contains(c) { 'っ' } else { c })
         .collect()
@@ -677,7 +1011,7 @@ pub fn alphabet2kata(text: &str) -> String {
 ///
 /// Runs of the same vowel (`( a){2,}`) collapse into a long vowel (" a:").
 pub fn hiragana2julius(text: &str) -> String {
-    let mut text = replace_all(text, JULIUS_REPLACE);
+    let mut text = JULIUS_CHAIN.apply(text);
     // Upstream JULIUS_LONG_VOWEL: re.sub('( a){2,}', ' a:'), then i, u, e, o.
     for vowel in ['a', 'i', 'u', 'e', 'o'] {
         text = collapse_long_vowel(&text, vowel);
@@ -1023,6 +1357,88 @@ pub use z2h as zenkaku2hankaku;
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    /// Small deterministic PRNG (xorshift64), so the test needs no extra crates.
+    struct Rng(u64);
+    impl Rng {
+        fn next(&mut self) -> u64 {
+            self.0 ^= self.0 << 13;
+            self.0 ^= self.0 >> 7;
+            self.0 ^= self.0 << 17;
+            self.0
+        }
+    }
+
+    /// Number of passes after grouping (pairs -> steps). Documents the plan; if the
+    /// tables change, update the numbers after checking parity.
+    #[test]
+    fn chain_plans() {
+        let count = |c: &Chain| {
+            let groups = c.steps().iter().filter(|s| matches!(s, Step::Group(_))).count();
+            (c.pairs.len(), c.steps().len(), groups)
+        };
+        // (pairs, passes, of which merged groups)
+        assert_eq!(count(&KANA2ALPHABET_CHAIN), (120, 3, 3));
+        assert_eq!(count(&ALPHABET2KANA_CHAIN), (305, 28, 7));
+        assert_eq!(count(&JULIUS_CHAIN), (282, 5, 5));
+    }
+
+    /// The grouped chains must give exactly what the plain ordered replace chain gives,
+    /// on random strings built from pieces of the sources plus other chars.
+    #[test]
+    fn grouped_chains_match_plain_replace() {
+        for (chain, extra) in [
+            (&KANA2ALPHABET_CHAIN, "あア漢 ー!"),
+            (&ALPHABET2KANA_CHAIN, "あ-' !"),
+            (&JULIUS_CHAIN, "ア漢 ー:-"),
+        ] {
+            let mut pieces: Vec<String> = chain.pairs.iter().map(|(f, _)| f.to_string()).collect();
+            pieces.extend(chain.pairs.iter().flat_map(|(f, _)| f.chars().map(String::from)));
+            pieces.extend(extra.chars().map(String::from));
+            let mut rng = Rng(0x9E37_79B9_7F4A_7C15);
+            for _ in 0..20_000 {
+                let n = (rng.next() % 12) as usize;
+                let s: String = (0..n).map(|_| pieces[(rng.next() % pieces.len() as u64) as usize].as_str()).collect();
+                assert_eq!(chain.apply(&s), replace_all(&s, chain.pairs), "input={s:?}");
+            }
+        }
+    }
+
+    /// h2z merges dakuten pairs in one pass; that equals the ordered replace chain only
+    /// if every pattern is base + ﾞ/ﾟ, and no output or mark is a base.
+    #[test]
+    fn dakuten_patterns_are_independent() {
+        let bases: Vec<char> = HANKAKU_DAKUTEN.iter().map(|(f, _)| f.chars().next().unwrap()).collect();
+        for &(from, to) in HANKAKU_DAKUTEN {
+            let f: Vec<char> = from.chars().collect();
+            assert_eq!(f.len(), 2, "{from}");
+            assert!(f[1] == 'ﾞ' || f[1] == 'ﾟ', "{from}");
+            assert!(!bases.contains(&f[1]));
+            assert_eq!(to.chars().count(), 1, "{to}");
+            assert!(!bases.contains(&to.chars().next().unwrap()), "{to}");
+        }
+        assert_eq!(h2z("ｶﾞｷﾞﾊﾟﾊｳﾞﾞ", "", Width::default()), replace_then_translate("ｶﾞｷﾞﾊﾟﾊｳﾞﾞ"));
+    }
+
+    fn replace_then_translate(s: &str) -> String {
+        translate(&replace_all(s, HANKAKU_DAKUTEN), "", &H2Z_LUT[width_index(Width::default())])
+    }
+
+    /// normalize applies NORMALIZE_REPLACE as a per-char map (first rule wins); that equals
+    /// the ordered replace chain only if every source is one char and no output is a source.
+    #[test]
+    fn normalize_rules_are_a_char_map() {
+        let sources: Vec<char> = NORMALIZE_REPLACE.iter().map(|(f, _)| f.chars().next().unwrap()).collect();
+        for &(from, to) in NORMALIZE_REPLACE {
+            assert_eq!(from.chars().count(), 1, "{from}");
+            assert!(from.chars().next().unwrap() >= '\u{2D7}', "{from}");
+            assert!(to.chars().all(|c| !sources.contains(&c)), "{to}");
+        }
+        let all: String = sources.iter().collect::<String>() + "a-ー";
+        let chain = replace_all(&all, NORMALIZE_REPLACE);
+        let map: String = all.chars().map(|c| normalize_char(c).map_or(c.to_string(), str::to_string)).collect();
+        assert_eq!(map, chain);
+    }
 
     /// Case-mapping edge cases not covered by the fixtures.
     /// Expected values come from upstream jaconv 0.5.0 (Python 3.15).

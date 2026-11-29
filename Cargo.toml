@@ -12,7 +12,7 @@ categories = ["text-processing", "internationalization"]
 repository = "https://github.com/hy0x504/jaconv-rs"
 
 # Whitelist what ships to crates.io (fixtures, tools, CLAUDE.md etc. stay out).
-include = ["src/**/*.rs", "Cargo.toml", "README.md", "LICENSE"]
+include = ["/src/**/*.rs", "/Cargo.toml", "/README.md", "/LICENSE"]
 
 [lib]
 name = "jaconv"

@@ -13,6 +13,10 @@ Method (timeit, median of repeats, with warm-up):
      separately for each library.
   4. Run `repeat` repeats (7 for short/medium, 5 for long; 3 if one call takes
      longer than 10 s) and report the median time per call.
+
+--rs-only times jaconv_rs only and takes the jaconv times from --jaconv-json
+(a previous --json output, e.g. bench/results/python-baseline.json). jaconv's
+own speed does not change, and its long inputs take about a minute per call.
 """
 
 import argparse
@@ -64,7 +68,14 @@ def main():
     ap.add_argument("--inputs", default=os.path.join("target", "bench-inputs"))
     ap.add_argument("--json")
     ap.add_argument("--only", nargs="*", help="limit to these functions")
+    ap.add_argument("--rs-only", action="store_true", help="time jaconv_rs only (see module docstring)")
+    ap.add_argument("--jaconv-json", default=os.path.join("bench", "results", "python-baseline.json"))
+    ap.add_argument("--no-check", action="store_true", help="skip the output comparison with jaconv")
     args = ap.parse_args()
+    prev = {}
+    if args.rs_only:
+        with open(args.jaconv_json, encoding="utf-8") as f:
+            prev = {(r["function"], r["size"]): r for r in json.load(f)["rows"]}
 
     rows = []
     for name in args.only or FUNCTIONS:
@@ -73,9 +84,13 @@ def main():
             with open(path, encoding="utf-8", newline="") as f:
                 text = f.read()
             up, rs = getattr(jaconv, name), getattr(jaconv_rs, name)
-            if up(text) != rs(text):
+            if not args.no_check and up(text) != rs(text):
                 sys.exit(f"output mismatch: {name} {size}")
-            t_up, n_up, r_up = measure(up, text, size)
+            if args.rs_only:
+                p = prev[(name, size)]
+                t_up, (n_up, r_up) = p["jaconv_s"], p["jaconv_runs"].split("x")
+            else:
+                t_up, n_up, r_up = measure(up, text, size)
             t_rs, n_rs, r_rs = measure(rs, text, size)
             row = {
                 "function": name, "size": size, "chars": len(text), "bytes": len(text.encode("utf-8")),

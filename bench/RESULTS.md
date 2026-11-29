@@ -1,8 +1,11 @@
 # Benchmark results
 
-Measured on 2026-11-29. No optimization has been done yet: these numbers are the
-baseline of the straight port (same ordered replace chains as upstream).
+Measured on 2026-11-29, on the machine and with the settings listed below.
 How to reproduce: [bench/README.md](README.md).
+
+- Sections 1–3: the baseline of the straight port, before any optimization (PR #3).
+- Section 4: after the optimizations in PR #4. Each change and its own before/after
+  numbers are in [OPTIMIZE.md](OPTIMIZE.md).
 
 ## Environment
 
@@ -196,3 +199,70 @@ it is not verified yet and should be checked with a profiler before optimizing.
   halving experiment showed exactly linear growth for `alphabet2kana` and `hira2kata`.
 - **Hypothesis:** the excess above 1,024 comes from the 1 MB working set not fitting in
   cache, not from the algorithms.
+
+## 4. After optimization (PR #4)
+
+Same machine, settings and inputs as above. All parity tests pass. The full Python
+run again checked that jaconv and jaconv_rs return identical output for all 36 inputs,
+including the 1 MB ones. jaconv's own times in this run were within 0.97–1.06x of
+the baseline run.
+
+### Python level: speedup over jaconv, before → after
+
+| function | short | medium | long |
+|---|---:|---:|---:|
+| hira2kata | 1.38x → **2.07x** | 1.52x → **2.85x** | 1.49x → **2.59x** |
+| hira2hkata | 1.25x → **1.86x** | 1.46x → **3.38x** | 1.28x → **2.50x** |
+| kata2hira | 1.36x → **1.99x** | 1.49x → **2.77x** | 1.45x → **2.51x** |
+| enlarge_smallkana | 1.31x → **1.63x** | 1.28x → **2.62x** | 1.23x → **2.33x** |
+| h2z | 1.40x → **3.32x** | 1.27x → **4.83x** | 1.19x → **5.46x** |
+| z2h | 1.26x → **1.85x** | 1.41x → **3.37x** | 1.24x → **2.44x** |
+| normalize | 1.98x → **2.51x** | 1.99x → **2.62x** | 1.43x → **1.99x** |
+| kana2alphabet | 1.59x → **7.12x** | 2.72x → **17.14x** | 292.09x → **6643.66x** |
+| kata2alphabet | 1.78x → **5.12x** | 2.23x → **12.09x** | 290.92x → **5831.32x** |
+| alphabet2kana | 3.79x → **8.68x** | 4.89x → **8.23x** | 4.21x → **9.86x** |
+| alphabet2kata | 4.18x → **8.55x** | 4.59x → **8.23x** | 3.97x → **9.48x** |
+| hiragana2julius | 2.37x → **4.68x** | 2.44x → **4.72x** | 1.61x → **4.26x** |
+
+jaconv_rs is faster than jaconv in all 36 cases. The smallest speedup is now 1.63x
+(`enlarge_smallkana`, short); before, it was 1.19x (`h2z`, long). Raw results:
+`bench/results/python-baseline.json` (before) and `bench/results/python-optimized.json`
+(after).
+
+### Rust level (criterion): median per call, before → after
+
+| function | short | medium | long |
+|---|---:|---:|---:|
+| hira2kata | 201 ns → 92 ns (2.2x) | 3.75 µs → 1.56 µs (2.4x) | 3.80 ms → 1.65 ms (2.3x) |
+| hira2hkata | 250 ns → 124 ns (2.0x) | 5.28 µs → 1.65 µs (3.2x) | 6.33 ms → 2.62 ms (2.4x) |
+| kata2hira | 198 ns → 96 ns (2.1x) | 3.70 µs → 1.54 µs (2.4x) | 3.84 ms → 1.66 ms (2.3x) |
+| enlarge_smallkana | 136 ns → 78 ns (1.7x) | 3.67 µs → 1.22 µs (3.0x) | 5.60 ms → 2.45 ms (2.3x) |
+| h2z | 583 ns → 170 ns (3.4x) | 13.98 µs → 2.97 µs (4.7x) | 22.07 ms → 4.00 ms (5.5x) |
+| z2h | 246 ns → 122 ns (2.0x) | 5.55 µs → 1.69 µs (3.3x) | 6.37 ms → 2.78 ms (2.3x) |
+| normalize | 527 ns → 400 ns (1.3x) | 11.50 µs → 8.47 µs (1.4x) | 16.37 ms → 11.93 ms (1.4x) |
+| kana2alphabet | 2.06 µs → 396 ns (5.2x) | 38.19 µs → 5.64 µs (6.8x) | 213.89 ms → 9.43 ms (22.7x) |
+| kata2alphabet | 2.53 µs → 538 ns (4.7x) | 36.92 µs → 7.27 µs (5.1x) | 218.36 ms → 10.32 ms (21.2x) |
+| alphabet2kana | 2.06 µs → 900 ns (2.3x) | 57.71 µs → 37.22 µs (1.6x) | 100.22 ms → 43.26 ms (2.3x) |
+| alphabet2kata | 2.23 µs → 1.12 µs (2.0x) | 65.67 µs → 38.67 µs (1.7x) | 105.77 ms → 47.31 ms (2.2x) |
+| hiragana2julius | 5.50 µs → 2.70 µs (2.0x) | 76.68 µs → 39.10 µs (2.0x) | 121.96 ms → 48.54 ms (2.5x) |
+
+After optimization (full table):
+
+| function | short | medium | long | long ÷ medium (bytes ratio ≈ 1024) | throughput (long) |
+|---|---:|---:|---:|---:|---:|
+| hira2kata | 92 ns | 1.56 µs | 1.65 ms | 1,062x | 634.5 MB/s |
+| hira2hkata | 124 ns | 1.65 µs | 2.62 ms | 1,585x | 400.2 MB/s |
+| kata2hira | 96 ns | 1.54 µs | 1.66 ms | 1,082x | 630.8 MB/s |
+| enlarge_smallkana | 78 ns | 1.22 µs | 2.45 ms | 2,014x | 428.0 MB/s |
+| h2z | 170 ns | 2.97 µs | 4.00 ms | 1,349x | 262.2 MB/s |
+| z2h | 122 ns | 1.69 µs | 2.78 ms | 1,647x | 377.8 MB/s |
+| normalize | 400 ns | 8.47 µs | 11.93 ms | 1,409x | 87.9 MB/s |
+| kana2alphabet | 396 ns | 5.64 µs | 9.43 ms | 1,670x | 111.2 MB/s |
+| kata2alphabet | 538 ns | 7.27 µs | 10.32 ms | 1,421x | 101.6 MB/s |
+| alphabet2kana | 900 ns | 37.22 µs | 43.26 ms | 1,162x | 24.2 MB/s |
+| alphabet2kata | 1.12 µs | 38.67 µs | 47.31 ms | 1,223x | 22.2 MB/s |
+| hiragana2julius | 2.70 µs | 39.10 µs | 48.54 ms | 1,242x | 21.6 MB/s |
+
+`kana2alphabet` and `kata2alphabet` no longer grow faster than the input: long ÷
+medium is 1,670x and 1,421x, against 5,600x and 5,915x before. A size sweep is in
+OPTIMIZE.md, change 1.
