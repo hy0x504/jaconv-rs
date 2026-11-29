@@ -1,0 +1,109 @@
+"""Compare upstream jaconv 0.5.0 with jaconv_rs on the same inputs.
+
+Usage (see bench/README.md):
+    python bench/python/bench.py [--inputs target/bench-inputs] [--json OUT.json]
+
+Both packages must be installed in the running interpreter. Inputs come from
+bench/gen_inputs.py. Every function is called with its default arguments.
+
+Method (timeit, median of repeats, with warm-up):
+  1. Check that both libraries return the same output for the input.
+  2. Warm up: one call of each library.
+  3. Pick `number` with timeit.Timer.autorange() (total >= 0.2 s per repeat),
+     separately for each library.
+  4. Run `repeat` repeats (7 for short/medium, 5 for long; 3 if one call takes
+     longer than 10 s) and report the median time per call.
+"""
+
+import argparse
+import json
+import os
+import platform
+import statistics
+import sys
+import time
+import timeit
+
+import jaconv
+import jaconv_rs
+
+FUNCTIONS = [
+    "hira2kata", "hira2hkata", "kata2hira", "enlarge_smallkana", "h2z", "z2h", "normalize",
+    "kana2alphabet", "kata2alphabet", "alphabet2kana", "alphabet2kata", "hiragana2julius",
+]
+SIZES = ["short", "medium", "long"]
+
+
+def measure(fn, text, size):
+    fn(text)  # warm-up
+    timer = timeit.Timer(lambda: fn(text))
+    start = time.perf_counter()
+    fn(text)
+    one = time.perf_counter() - start
+    if one > 10:
+        number, repeat = 1, 3
+    else:
+        number, _ = timer.autorange()
+        repeat = 5 if size == "long" else 7
+    times = [t / number for t in timer.repeat(repeat=repeat, number=number)]
+    return statistics.median(times), number, repeat
+
+
+def fmt_time(sec):
+    if sec >= 1:
+        return f"{sec:.2f} s"
+    if sec >= 1e-3:
+        return f"{sec * 1e3:.2f} ms"
+    if sec >= 1e-6:
+        return f"{sec * 1e6:.2f} µs"
+    return f"{sec * 1e9:.0f} ns"
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--inputs", default=os.path.join("target", "bench-inputs"))
+    ap.add_argument("--json")
+    ap.add_argument("--only", nargs="*", help="limit to these functions")
+    args = ap.parse_args()
+
+    rows = []
+    for name in args.only or FUNCTIONS:
+        for size in SIZES:
+            path = os.path.join(args.inputs, f"{name}-{size}.txt")
+            with open(path, encoding="utf-8", newline="") as f:
+                text = f.read()
+            up, rs = getattr(jaconv, name), getattr(jaconv_rs, name)
+            if up(text) != rs(text):
+                sys.exit(f"output mismatch: {name} {size}")
+            t_up, n_up, r_up = measure(up, text, size)
+            t_rs, n_rs, r_rs = measure(rs, text, size)
+            row = {
+                "function": name, "size": size, "chars": len(text), "bytes": len(text.encode("utf-8")),
+                "jaconv_s": t_up, "jaconv_rs_s": t_rs, "speedup": t_up / t_rs,
+                "jaconv_runs": f"{n_up}x{r_up}", "jaconv_rs_runs": f"{n_rs}x{r_rs}",
+            }
+            rows.append(row)
+            print(f"{name:18} {size:6} jaconv={fmt_time(t_up):>10}  jaconv_rs={fmt_time(t_rs):>10}  "
+                  f"x{row['speedup']:.2f}", flush=True)
+
+    env = {
+        "python": sys.version.split()[0],
+        "implementation": platform.python_implementation(),
+        "platform": platform.platform(),
+        "machine": platform.machine(),
+        "jaconv": jaconv.__version__,
+        "jaconv_rs": jaconv_rs.__version__,
+    }
+    print()
+    print("| function | size | jaconv | jaconv_rs | speedup (jaconv ÷ jaconv_rs) |")
+    print("|---|---|---:|---:|---:|")
+    for r in rows:
+        print(f"| {r['function']} | {r['size']} | {fmt_time(r['jaconv_s'])} | {fmt_time(r['jaconv_rs_s'])} "
+              f"| {r['speedup']:.2f}x |")
+    if args.json:
+        with open(args.json, "w", encoding="utf-8") as f:
+            json.dump({"env": env, "rows": rows}, f, ensure_ascii=False, indent=1)
+
+
+if __name__ == "__main__":
+    main()
