@@ -4,6 +4,14 @@ All notable changes to this project are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project follows
 [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+
+- **Releases publish to crates.io automatically.** Pushing a `vX.Y.Z` tag now publishes the
+  crate to crates.io with Trusted Publishing, after the PyPI release succeeds. The Python
+  package is published to PyPI as before. 0.1.0 was published to crates.io by hand.
+
 ## [0.1.0] - 2026-11-30
 
 First release. Both the Rust crate `jaconv-rs` and the Python package `jaconv-rs` are
@@ -35,4 +43,5 @@ version 0.1.0.
 - Python only: strings with lone surrogates raise `UnicodeEncodeError`. jaconv passes
   them through.
 
+[Unreleased]: https://github.com/hy0x504/jaconv-rs/compare/v0.1.0...HEAD
 [0.1.0]: https://github.com/hy0x504/jaconv-rs/releases/tag/v0.1.0

@@ -24,6 +24,10 @@ Rust port of Python jaconv 0.5.0. Output must be **byte-for-byte identical** to 
     `--rs-only` reuses jaconv times from `bench/results/`
   - `cargo bench --manifest-path bench/criterion/Cargo.toml` then
     `python3 -I bench/summarize_criterion.py` — criterion, a standalone crate
+- Release: pushing a `vX.Y.Z` tag runs `.github/workflows/release.yml`, which publishes to PyPI, then
+  to crates.io (Trusted Publishing). The owner creates and pushes tags; never push tags, run
+  `cargo publish`, or upload to PyPI yourself. Keep `Cargo.toml` and `bindings/python/Cargo.toml`
+  at the same version.
 
 ## Rules
 

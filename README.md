@@ -126,6 +126,19 @@ Measured from Python, jaconv 0.5.0 vs jaconv_rs, on Apple M3 with CPython 3.15.
 Full tables, the environment and how to reproduce: [bench/RESULTS.md](bench/RESULTS.md).
 The optimization log: [bench/OPTIMIZE.md](bench/OPTIMIZE.md).
 
+## Releasing
+
+Releases are published by `.github/workflows/release.yml` when a `vX.Y.Z` tag is pushed:
+
+1. Set the same version in `Cargo.toml` and `bindings/python/Cargo.toml`, and move the
+   `Unreleased` entries in `CHANGELOG.md` under the new version.
+2. Merge to `main`, then tag that commit and push the tag:
+   `git tag -a vX.Y.Z -m vX.Y.Z && git push origin vX.Y.Z`.
+3. The workflow builds the wheels and the sdist and publishes them to PyPI (environment
+   `pypi`). If that succeeds, it publishes the crate to crates.io (environment
+   `crates-io`). Both use Trusted Publishing, so no API tokens are stored. Each publish job
+   first checks that the tag matches the package version.
+
 ## Related project
 
 [kelp](https://github.com/panther-king/kelp) by panther-king has been porting jaconv to

@@ -123,6 +123,19 @@ Python から jaconv 0.5.0 と jaconv_rs を比べた結果です（Apple M3、C
 詳しい表、計測環境、再現手順は [bench/RESULTS.md](bench/RESULTS.md) に、高速化の記録は
 [bench/OPTIMIZE.md](bench/OPTIMIZE.md) にあります（どちらも英語）。
 
+## リリースの手順
+
+`vX.Y.Z` のタグを push すると、`.github/workflows/release.yml` が公開します。
+
+1. `Cargo.toml` と `bindings/python/Cargo.toml` のバージョンを同じ値にし、`CHANGELOG.md` の
+   `Unreleased` の内容を新しいバージョンの見出しの下に移します。
+2. `main` にマージしたら、そのコミットにタグを付けて push します:
+   `git tag -a vX.Y.Z -m vX.Y.Z && git push origin vX.Y.Z`
+3. ワークフローが wheel と sdist をビルドして PyPI に公開し（environment `pypi`）、それが成功したら
+   crates.io にクレートを公開します（environment `crates-io`）。どちらも Trusted Publishing なので、
+   API トークンは保存していません。それぞれの公開ジョブは、最初にタグとパッケージのバージョンが
+   一致することを確かめます。
+
 ## 関連プロジェクト
 
 panther-king さんの [kelp](https://github.com/panther-king/kelp) は、2017 年から jaconv を Rust に
