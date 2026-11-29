@@ -1,0 +1,27 @@
+[build-system]
+requires = ["maturin>=1.9.4,<2"]
+build-backend = "maturin"
+
+[project]
+name = "jaconv-rs"
+description = "Rust port of jaconv: Japanese kana / width converter (hiragana, katakana, hankaku, zenkaku, romaji)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["japanese", "kana", "hiragana", "katakana", "zenkaku"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Rust",
+    "Natural Language :: Japanese",
+    "Topic :: Text Processing",
+    "Typing :: Typed",
+]
+dynamic = ["version"]
+
+[project.urls]
+Repository = "https://github.com/hy0x504/jaconv-rs"
+
+[tool.maturin]
+module-name = "jaconv_rs._jaconv_rs"
+python-source = "python"
+bindings = "pyo3"
