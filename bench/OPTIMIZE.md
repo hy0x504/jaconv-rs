@@ -202,3 +202,72 @@ in order for every char at or above U+02D7, which covers all kana and kanji. It 
 slower than the 23-pass chain on short and medium inputs: 0.88x and 0.86x in
 criterion (520 → 593 ns, 11.35 → 13.17 µs), and only 1.06x faster on long input. The
 sorted index replaced it before committing.
+
+## 5. Fewer passes for the long replace chains (kana2alphabet, alphabet2kana, hiragana2julius)
+
+Consecutive pairs of a chain are merged into one left-to-right pass when that provably
+cannot change the result:
+
+1. **The sources are distinct and no two overlap.** Neither contains the other, and no
+   suffix of one is a prefix of the other. So their matches in the text are disjoint,
+   and at most one source can match at any position.
+2. **No output contains a char used by any source in the group.** So a replacement can
+   never create or complete a match for another pair of the group.
+
+Under these two conditions, each pair matches exactly where it would have matched when
+the pairs run one after another. A pair that breaks the conditions runs on its own,
+as before. An example is `bb` → `っb`, whose output still contains `b`. The plan is
+computed from the upstream tables on first use (`OnceLock`, std only). No pair was
+reordered or rewritten by hand.
+
+| chain | pairs | passes before | passes after (merged groups + single pairs) |
+|---|---:|---:|---:|
+| kana2alphabet | 120 | 120 | 3 (3 + 0) |
+| alphabet2kana | 305 | 305 | 28 (7 + 21) |
+| hiragana2julius | 282 | 282 | 5 (5 + 0) |
+
+Checked:
+- All parity tests pass.
+- Unit test `grouped_chains_match_plain_replace` compares the grouped chains with the
+  plain chain on 60,000 random strings built from source pieces.
+- `chain_plans` pins the pass counts above.
+- 200,000 random calls of the five affected functions matched upstream jaconv.
+
+| function / size | criterion before → after | Python (jaconv_rs) before → after | speedup vs jaconv before → after |
+|---|---:|---:|---:|
+| kana2alphabet/short | 2.16 µs → 439 ns (4.93x) | 2.26 µs → 557 ns (4.06x) | 1.59x → 6.46x |
+| kana2alphabet/medium | 38.64 µs → 6.35 µs (6.08x) | 38.77 µs → 6.97 µs (5.56x) | 2.72x → 15.11x |
+| kana2alphabet/long | 62.21 ms → 9.59 ms (6.49x) | 62.76 ms → 10.00 ms (6.28x) | 996.85x → 6255.26x |
+| kata2alphabet/short | 2.46 µs → 579 ns (4.25x) | 2.59 µs → 707 ns (3.66x) | 1.81x → 6.61x |
+| kata2alphabet/medium | 35.93 µs → 8.12 µs (4.42x) | 36.66 µs → 8.54 µs (4.29x) | 2.30x → 9.87x |
+| kata2alphabet/long | 63.66 ms → 11.44 ms (5.56x) | 64.94 ms → 11.87 ms (5.47x) | 986.48x → 5398.16x |
+| alphabet2kana/short | 2.08 µs → 900 ns (2.31x) | 2.18 µs → 1.01 µs (2.15x) | 3.87x → 8.35x |
+| alphabet2kana/medium | 58.29 µs → 37.51 µs (1.55x) | 60.52 µs → 37.38 µs (1.62x) | 4.77x → 7.73x |
+| alphabet2kana/long | 100.51 ms → 44.13 ms (2.28x) | 100.51 ms → 45.22 ms (2.22x) | 4.20x → 9.33x |
+| alphabet2kata/short | 2.19 µs → 1.08 µs (2.02x) | 2.28 µs → 1.20 µs (1.90x) | 4.31x → 8.20x |
+| alphabet2kata/medium | 63.27 µs → 39.64 µs (1.60x) | 65.24 µs → 40.29 µs (1.62x) | 4.77x → 7.72x |
+| alphabet2kata/long | 103.74 ms → 47.67 ms (2.18x) | 104.85 ms → 48.60 ms (2.16x) | 4.14x → 8.94x |
+| hiragana2julius/short | 5.59 µs → 2.51 µs (2.23x) | 5.78 µs → 2.62 µs (2.21x) | 2.32x → 5.13x |
+| hiragana2julius/medium | 77.52 µs → 38.68 µs (2.00x) | 78.11 µs → 39.23 µs (1.99x) | 2.41x → 4.81x |
+| hiragana2julius/long | 122.72 ms → 45.44 ms (2.70x) | 123.65 ms → 46.22 ms (2.68x) | 1.61x → 4.31x |
+
+Tried and not adopted: the first version bucketed the sources by their first **byte**.
+Every hiragana and katakana char starts with byte `0xE3` in UTF-8. So all kana sources
+of a group (up to 114) shared one bucket, and every kana char was compared against
+all of them. That made the kana chains slower, and `hiragana2julius` became slower
+than upstream jaconv:
+
+| function / size | criterion before → after | Python (jaconv_rs) before → after | speedup vs jaconv before → after |
+|---|---:|---:|---:|
+| kana2alphabet/short | 2.16 µs → 2.87 µs (0.75x) | 2.26 µs → 3.00 µs (0.75x) | 1.59x → 1.20x |
+| kana2alphabet/medium | 38.64 µs → 63.25 µs (0.61x) | 38.77 µs → 63.05 µs (0.61x) | 2.72x → 1.67x |
+| kana2alphabet/long | 62.21 ms → 64.28 ms (0.97x) | 62.76 ms → 64.43 ms (0.97x) | 996.85x → 971.11x |
+| kata2alphabet/short | 2.46 µs → 3.66 µs (0.67x) | 2.59 µs → 3.80 µs (0.68x) | 1.81x → 1.23x |
+| kata2alphabet/medium | 35.93 µs → 55.19 µs (0.65x) | 36.66 µs → 55.53 µs (0.66x) | 2.30x → 1.52x |
+| kata2alphabet/long | 63.66 ms → 66.18 ms (0.96x) | 64.94 ms → 66.53 ms (0.98x) | 986.48x → 962.84x |
+| hiragana2julius/short | 5.59 µs → 12.52 µs (0.45x) | 5.78 µs → 12.56 µs (0.46x) | 2.32x → 1.07x |
+| hiragana2julius/medium | 77.52 µs → 209.70 µs (0.37x) | 78.11 µs → 209.41 µs (0.37x) | 2.41x → 0.90x |
+| hiragana2julius/long | 122.72 ms → 213.47 ms (0.57x) | 123.65 ms → 212.44 ms (0.58x) | 1.61x → 0.94x |
+
+Bucketing by the first **char** (direct index over the same three blocks as `Lut`)
+fixed it before committing.

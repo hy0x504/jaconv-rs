@@ -202,6 +202,171 @@ const HANKAKU_DAKUTEN: &[(&str, &str)] = &[
     ("ｳﾞ", "ヴ"),
 ];
 
+/// An ordered replace chain, run as few passes as possible.
+///
+/// Consecutive pairs are merged into one pass (a `Group`) when that cannot change the
+/// result of applying them one after another with `str.replace`:
+/// 1. their sources are distinct and no two overlap (neither contains the other, and
+///    no suffix of one is a prefix of the other), so their matches in the text are
+///    disjoint and at most one source matches at any position; and
+/// 2. no output contains a char used by any source in the group, so a replacement can
+///    never create or complete a match for another pair in the group.
+/// Then each pair matches exactly where it would have matched in sequence, and a single
+/// left-to-right pass reproduces the chain. Pairs that fail the test run on their own.
+/// The plan is built once, on first use.
+struct Chain {
+    pairs: &'static [(&'static str, &'static str)],
+    steps: std::sync::OnceLock<Vec<Step>>,
+}
+
+enum Step {
+    One(&'static str, &'static str),
+    Group(Group),
+}
+
+/// Sources bucketed by their first char. `lead[b]` is true if some source starts with a
+/// char whose UTF-8 encoding starts with byte `b`, so most other chars are skipped
+/// without decoding.
+struct Group {
+    lead: [bool; 256],
+    /// First chars in U+00xx / U+30xx / U+FFxx, indexed like `Lut`.
+    blocks: Vec<Vec<(&'static str, &'static str)>>,
+    /// First chars anywhere else.
+    other: Vec<(char, Vec<(&'static str, &'static str)>)>,
+}
+
+impl Chain {
+    const fn new(pairs: &'static [(&'static str, &'static str)]) -> Chain {
+        Chain { pairs, steps: std::sync::OnceLock::new() }
+    }
+
+    fn steps(&self) -> &[Step] {
+        self.steps.get_or_init(|| plan(self.pairs))
+    }
+
+    fn apply(&self, text: &str) -> String {
+        let mut s = text.to_owned();
+        for step in self.steps() {
+            match step {
+                Step::One(from, to) => {
+                    if s.contains(from) {
+                        s = s.replace(from, to);
+                    }
+                }
+                Step::Group(g) => {
+                    if let Some(replaced) = g.apply(&s) {
+                        s = replaced;
+                    }
+                }
+            }
+        }
+        s
+    }
+}
+
+fn plan(pairs: &'static [(&'static str, &'static str)]) -> Vec<Step> {
+    let mut steps = Vec::new();
+    let mut cur: Vec<(&'static str, &'static str)> = Vec::new();
+    for &pair in pairs {
+        cur.push(pair);
+        if cur.len() > 1 && !can_merge(&cur) {
+            cur.pop();
+            steps.push(to_step(std::mem::take(&mut cur)));
+            cur.push(pair);
+        }
+    }
+    if !cur.is_empty() {
+        steps.push(to_step(cur));
+    }
+    steps
+}
+
+fn to_step(pairs: Vec<(&'static str, &'static str)>) -> Step {
+    if let [(from, to)] = pairs[..] {
+        return Step::One(from, to);
+    }
+    let mut g = Group { lead: [false; 256], blocks: vec![Vec::new(); 3 * 256], other: Vec::new() };
+    for (from, to) in pairs {
+        let c = from.chars().next().unwrap();
+        g.lead[from.as_bytes()[0] as usize] = true;
+        match block_of(c as u32) {
+            Some(block) => g.blocks[block * 256 + (c as u32 & 0xFF) as usize].push((from, to)),
+            None => match g.other.iter_mut().find(|(k, _)| *k == c) {
+                Some((_, v)) => v.push((from, to)),
+                None => g.other.push((c, vec![(from, to)])),
+            },
+        }
+    }
+    Step::Group(g)
+}
+
+fn can_merge(pairs: &[(&str, &str)]) -> bool {
+    for (i, &(a, _)) in pairs.iter().enumerate() {
+        if a.is_empty() {
+            return false;
+        }
+        for &(b, _) in &pairs[i + 1..] {
+            if a == b || overlaps(a, b) {
+                return false;
+            }
+        }
+    }
+    !pairs.iter().any(|&(_, to)| to.chars().any(|c| pairs.iter().any(|&(from, _)| from.contains(c))))
+}
+
+/// True if one string contains the other, or a suffix of one is a prefix of the other.
+fn overlaps(a: &str, b: &str) -> bool {
+    if a.contains(b) || b.contains(a) {
+        return true;
+    }
+    let ends_meet = |x: &str, y: &str| {
+        x.char_indices().skip(1).any(|(i, _)| y.starts_with(&x[i..]))
+    };
+    ends_meet(a, b) || ends_meet(b, a)
+}
+
+impl Group {
+    fn candidates(&self, c: char) -> &[(&'static str, &'static str)] {
+        match block_of(c as u32) {
+            Some(block) => &self.blocks[block * 256 + (c as u32 & 0xFF) as usize],
+            None => self.other.iter().find(|(k, _)| *k == c).map_or(&[], |(_, v)| v),
+        }
+    }
+
+    /// One left-to-right pass; `None` if nothing matched.
+    fn apply(&self, s: &str) -> Option<String> {
+        let b = s.as_bytes();
+        let mut out: Option<String> = None;
+        let (mut i, mut copied) = (0, 0);
+        while i < b.len() {
+            // A flagged byte is ASCII or a UTF-8 lead byte, so `i` is a char boundary.
+            if !self.lead[b[i] as usize] {
+                i += 1;
+                continue;
+            }
+            let c = s[i..].chars().next().unwrap();
+            let rest = &s[i..];
+            match self.candidates(c).iter().find(|(from, _)| rest.starts_with(from)) {
+                Some(&(from, to)) => {
+                    let o = out.get_or_insert_with(|| String::with_capacity(s.len() + s.len() / 2));
+                    o.push_str(&s[copied..i]);
+                    o.push_str(to);
+                    i += from.len();
+                    copied = i;
+                }
+                None => i += c.len_utf8(),
+            }
+        }
+        let mut o = out?;
+        o.push_str(&s[copied..]);
+        Some(o)
+    }
+}
+
+static KANA2ALPHABET_CHAIN: Chain = Chain::new(KANA2ALPHABET_REPLACE);
+static ALPHABET2KANA_CHAIN: Chain = Chain::new(ALPHABET2KANA_REPLACE);
+static JULIUS_CHAIN: Chain = Chain::new(JULIUS_REPLACE);
+
 /// Applies `str.replace(from, to)` for each pair, in order (an ordered replace chain).
 fn replace_all(text: &str, pairs: &[(&str, &str)]) -> String {
     let mut s = text.to_owned();
@@ -332,7 +497,7 @@ const NORMALIZE_REPLACE: &[(&str, &str)] = &[
 /// Applies upstream's ordered replacement chain, then handles っ: it is replaced by the
 /// character that follows it, or becomes "xtsu" at the start, at the end, or before another っ.
 pub fn kana2alphabet(text: &str) -> String {
-    let text = translate(&replace_all(text, KANA2ALPHABET_REPLACE), "", &KANA2HEP_LUT);
+    let text = translate(&KANA2ALPHABET_CHAIN.apply(text), "", &KANA2HEP_LUT);
     resolve_sokuon(&text)
 }
 
@@ -507,7 +672,7 @@ pub fn alphabet2kana(text: &str) -> String {
         text.pop();
         text.push('う');
     }
-    translate(&replace_all(&text, ALPHABET2KANA_REPLACE), "", &HEP2KANA_LUT)
+    translate(&ALPHABET2KANA_CHAIN.apply(&text), "", &HEP2KANA_LUT)
         .chars()
         .map(|c| if CONSONANTS.contains(c) { 'っ' } else { c })
         .collect()
@@ -835,7 +1000,7 @@ pub fn alphabet2kata(text: &str) -> String {
 ///
 /// Runs of the same vowel (`( a){2,}`) collapse into a long vowel (" a:").
 pub fn hiragana2julius(text: &str) -> String {
-    let mut text = replace_all(text, JULIUS_REPLACE);
+    let mut text = JULIUS_CHAIN.apply(text);
     // Upstream JULIUS_LONG_VOWEL: re.sub('( a){2,}', ' a:'), then i, u, e, o.
     for vowel in ['a', 'i', 'u', 'e', 'o'] {
         text = collapse_long_vowel(&text, vowel);
@@ -1181,6 +1346,52 @@ pub use z2h as zenkaku2hankaku;
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    /// Small deterministic PRNG (xorshift64), so the test needs no extra crates.
+    struct Rng(u64);
+    impl Rng {
+        fn next(&mut self) -> u64 {
+            self.0 ^= self.0 << 13;
+            self.0 ^= self.0 >> 7;
+            self.0 ^= self.0 << 17;
+            self.0
+        }
+    }
+
+    /// Number of passes after grouping (pairs -> steps). Documents the plan; if the
+    /// tables change, update the numbers after checking parity.
+    #[test]
+    fn chain_plans() {
+        let count = |c: &Chain| {
+            let groups = c.steps().iter().filter(|s| matches!(s, Step::Group(_))).count();
+            (c.pairs.len(), c.steps().len(), groups)
+        };
+        // (pairs, passes, of which merged groups)
+        assert_eq!(count(&KANA2ALPHABET_CHAIN), (120, 3, 3));
+        assert_eq!(count(&ALPHABET2KANA_CHAIN), (305, 28, 7));
+        assert_eq!(count(&JULIUS_CHAIN), (282, 5, 5));
+    }
+
+    /// The grouped chains must give exactly what the plain ordered replace chain gives,
+    /// on random strings built from pieces of the sources plus other chars.
+    #[test]
+    fn grouped_chains_match_plain_replace() {
+        for (chain, extra) in [
+            (&KANA2ALPHABET_CHAIN, "あア漢 ー!"),
+            (&ALPHABET2KANA_CHAIN, "あ-' !"),
+            (&JULIUS_CHAIN, "ア漢 ー:-"),
+        ] {
+            let mut pieces: Vec<String> = chain.pairs.iter().map(|(f, _)| f.to_string()).collect();
+            pieces.extend(chain.pairs.iter().flat_map(|(f, _)| f.chars().map(String::from)));
+            pieces.extend(extra.chars().map(String::from));
+            let mut rng = Rng(0x9E37_79B9_7F4A_7C15);
+            for _ in 0..20_000 {
+                let n = (rng.next() % 12) as usize;
+                let s: String = (0..n).map(|_| pieces[(rng.next() % pieces.len() as u64) as usize].as_str()).collect();
+                assert_eq!(chain.apply(&s), replace_all(&s, chain.pairs), "input={s:?}");
+            }
+        }
+    }
 
     /// h2z merges dakuten pairs in one pass; that equals the ordered replace chain only
     /// if every pattern is base + ﾞ/ﾟ, and no output or mark is a base.
