@@ -15,20 +15,97 @@ use tables::*;
 // Shared helper
 // ---------------------------------------------------------------------------
 
-/// Equivalent of Python's `str.translate(table)`, leaving chars in `ignore` unchanged.
+/// Direct-index lookup over one of the generated `(char, &str)` tables.
 ///
-/// `table` is sorted by char and looked up with a binary search.
-fn translate(text: &str, ignore: &str, table: &[(char, &str)]) -> String {
+/// Every table key lies in one of three 256-char blocks (U+00xx, U+30xx, U+FFxx).
+/// `index[block][low byte]` holds the position of the key in the table plus one,
+/// or 0 when the char is not in the table. The index is built at compile time;
+/// a table with a key outside these blocks fails to compile.
+struct Lut {
+    table: &'static [(char, &'static str)],
+    index: [[u16; 256]; 3],
+}
+
+impl Lut {
+    const fn new(table: &'static [(char, &'static str)]) -> Lut {
+        let mut index = [[0u16; 256]; 3];
+        let mut i = 0;
+        while i < table.len() {
+            let cp = table[i].0 as u32;
+            let Some(block) = block_of(cp) else {
+                panic!("table key outside U+00xx / U+30xx / U+FFxx");
+            };
+            index[block][(cp & 0xFF) as usize] = (i + 1) as u16;
+            i += 1;
+        }
+        Lut { table, index }
+    }
+
+    #[inline]
+    fn get(&self, c: char) -> Option<&'static str> {
+        let cp = c as u32;
+        let block = block_of(cp)?;
+        match self.index[block][(cp & 0xFF) as usize] {
+            0 => None,
+            i => Some(self.table[i as usize - 1].1),
+        }
+    }
+}
+
+#[inline]
+const fn block_of(cp: u32) -> Option<usize> {
+    match cp >> 8 {
+        0x00 => Some(0),
+        0x30 => Some(1),
+        0xFF => Some(2),
+        _ => None,
+    }
+}
+
+static H2K: Lut = Lut::new(H2K_TABLE);
+static H2HK: Lut = Lut::new(H2HK_TABLE);
+static K2H: Lut = Lut::new(K2H_TABLE);
+static SMALL2NORMAL: Lut = Lut::new(SMALL_KANA2NORMAL_KANA);
+static H2Z_LUT: [Lut; 8] = [
+    Lut::new(&[]),
+    Lut::new(H2Z_K),
+    Lut::new(H2Z_D),
+    Lut::new(H2Z_DK),
+    Lut::new(H2Z_A),
+    Lut::new(H2Z_AK),
+    Lut::new(H2Z_AD),
+    Lut::new(H2Z_ALL),
+];
+static Z2H_LUT: [Lut; 8] = [
+    Lut::new(&[]),
+    Lut::new(Z2H_K),
+    Lut::new(Z2H_D),
+    Lut::new(Z2H_DK),
+    Lut::new(Z2H_A),
+    Lut::new(Z2H_AK),
+    Lut::new(Z2H_AD),
+    Lut::new(Z2H_ALL),
+];
+static KANA2HEP_LUT: Lut = Lut::new(KANA2HEP);
+static HEP2KANA_LUT: Lut = Lut::new(HEP2KANA);
+
+/// Index into `H2Z_LUT` / `Z2H_LUT`: bit 2 = ascii, bit 1 = digit, bit 0 = kana.
+fn width_index(opts: Width) -> usize {
+    (opts.ascii as usize) << 2 | (opts.digit as usize) << 1 | opts.kana as usize
+}
+
+/// Equivalent of Python's `str.translate(table)`, leaving chars in `ignore` unchanged.
+fn translate(text: &str, ignore: &str, lut: &Lut) -> String {
     let mut out = String::with_capacity(text.len());
     for c in text.chars() {
         // Linear scan; `ignore` is expected to be short.
-        if ignore.contains(c) {
+        if !ignore.is_empty() && ignore.contains(c) {
             out.push(c);
             continue;
         }
-        match table.binary_search_by_key(&c, |&(k, _)| k) {
-            Ok(i) => out.push_str(table[i].1),
-            Err(_) => out.push(c),
+        match lut.get(c) {
+            Some(s) => out.push_str(s),
+            None => out.push(c),
         }
     }
     out
@@ -40,22 +117,22 @@ fn translate(text: &str, ignore: &str, table: &[(char, &str)]) -> String {
 
 /// Hiragana -> full-width Katakana.
 pub fn hira2kata(text: &str, ignore: &str) -> String {
-    translate(text, ignore, H2K_TABLE)
+    translate(text, ignore, &H2K)
 }
 
 /// Hiragana -> half-width Katakana.
 pub fn hira2hkata(text: &str, ignore: &str) -> String {
-    translate(text, ignore, H2HK_TABLE)
+    translate(text, ignore, &H2HK)
 }
 
 /// Full-width Katakana -> Hiragana.
 pub fn kata2hira(text: &str, ignore: &str) -> String {
-    translate(text, ignore, K2H_TABLE)
+    translate(text, ignore, &K2H)
 }
 
 /// Small kana -> normal size (ゃ -> や, ッ -> ツ, ヶ -> ケ).
 pub fn enlarge_smallkana(text: &str, ignore: &str) -> String {
-    translate(text, ignore, SMALL_KANA2NORMAL_KANA)
+    translate(text, ignore, &SMALL2NORMAL)
 }
 
 /// Which character classes `h2z` / `z2h` convert.
@@ -78,16 +155,7 @@ impl Default for Width {
 /// When `kana` is set, dakuten/handakuten pairs are merged first (ｶﾞ -> ガ, ﾊﾟ -> パ, ｳﾞ -> ヴ).
 /// The conversion table is chosen from the `kana` / `ascii` / `digit` flags.
 pub fn h2z(text: &str, ignore: &str, opts: Width) -> String {
-    let table: &[(char, &str)] = match (opts.ascii, opts.digit, opts.kana) {
-        (true, true, true) => H2Z_ALL,
-        (true, true, false) => H2Z_AD,
-        (true, false, true) => H2Z_AK,
-        (true, false, false) => H2Z_A,
-        (false, true, true) => H2Z_DK,
-        (false, true, false) => H2Z_D,
-        (false, false, true) => H2Z_K,
-        (false, false, false) => &[],
-    };
+    let table = &H2Z_LUT[width_index(opts)];
     if opts.kana {
         // Dakuten pairs are merged before `ignore` is consulted, as upstream does.
         translate(&replace_all(text, HANKAKU_DAKUTEN), ignore, table)
@@ -121,17 +189,7 @@ fn replace_all(text: &str, pairs: &[(&str, &str)]) -> String {
 ///
 /// The conversion table is chosen from the `kana` / `ascii` / `digit` flags.
 pub fn z2h(text: &str, ignore: &str, opts: Width) -> String {
-    let table: &[(char, &str)] = match (opts.ascii, opts.digit, opts.kana) {
-        (true, true, true) => Z2H_ALL,
-        (true, true, false) => Z2H_AD,
-        (true, false, true) => Z2H_AK,
-        (true, false, false) => Z2H_A,
-        (false, true, true) => Z2H_DK,
-        (false, true, false) => Z2H_D,
-        (false, false, true) => Z2H_K,
-        (false, false, false) => &[],
-    };
-    translate(text, ignore, table)
+    translate(text, ignore, &Z2H_LUT[width_index(opts)])
 }
 
 /// Unicode normalization form for [`normalize`].
@@ -188,7 +246,7 @@ const NORMALIZE_REPLACE: &[(&str, &str)] = &[
 /// Applies upstream's ordered replacement chain, then handles っ: it is replaced by the
 /// character that follows it, or becomes "xtsu" at the start, at the end, or before another っ.
 pub fn kana2alphabet(text: &str) -> String {
-    let text = translate(&replace_all(text, KANA2ALPHABET_REPLACE), "", KANA2HEP);
+    let text = translate(&replace_all(text, KANA2ALPHABET_REPLACE), "", &KANA2HEP_LUT);
     resolve_sokuon(&text)
 }
 
@@ -363,7 +421,7 @@ pub fn alphabet2kana(text: &str) -> String {
         text.pop();
         text.push('う');
     }
-    translate(&replace_all(&text, ALPHABET2KANA_REPLACE), "", HEP2KANA)
+    translate(&replace_all(&text, ALPHABET2KANA_REPLACE), "", &HEP2KANA_LUT)
         .chars()
         .map(|c| if CONSONANTS.contains(c) { 'っ' } else { c })
         .collect()

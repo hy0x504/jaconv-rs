@@ -125,3 +125,46 @@ Findings:
 - **Benchmark caveat:** `bench.py` reuses one str object, so with abi3-py310 it would
   show the cached case. It would overstate the gain for code that converts each text
   once.
+
+## 3. Direct-index lookup for the per-character tables
+
+`translate` used to binary-search the sorted `(char, &str)` table for every char
+(about 7 comparisons for 94 entries). Every key of every table lies in one of three
+256-char blocks (U+00xx, U+30xx, U+FFxx). So each table now gets a `[[u16; 256]; 3]`
+index, built at compile time by a `const fn`. An entry holds the key's position in
+the table plus one. A table with a key outside these blocks fails to compile. The
+index adds 1.5 KB per table, for 20 tables. `translate` also skips the `ignore` scan
+when `ignore` is empty. No new dependencies.
+
+| function / size | criterion before → after | Python (jaconv_rs) before → after | speedup vs jaconv before → after |
+|---|---:|---:|---:|
+| hira2kata/short | 201 ns → 90 ns (2.23x) | 370 ns → 241 ns (1.53x) | 1.35x → 2.07x |
+| hira2kata/medium | 3.76 µs → 1.56 µs (2.42x) | 4.95 µs → 2.66 µs (1.86x) | 1.52x → 2.83x |
+| hira2kata/long | 3.81 ms → 1.63 ms (2.33x) | 5.10 ms → 2.96 ms (1.72x) | 1.48x → 2.54x |
+| hira2hkata/short | 251 ns → 123 ns (2.05x) | 431 ns → 286 ns (1.50x) | 1.26x → 1.89x |
+| hira2hkata/medium | 5.31 µs → 1.62 µs (3.28x) | 6.58 µs → 2.81 µs (2.34x) | 1.45x → 3.39x |
+| hira2hkata/long | 6.34 ms → 2.56 ms (2.47x) | 7.79 ms → 4.01 ms (1.94x) | 1.28x → 2.49x |
+| kata2hira/short | 199 ns → 94 ns (2.11x) | 365 ns → 246 ns (1.48x) | 1.36x → 2.01x |
+| kata2hira/medium | 3.69 µs → 1.53 µs (2.41x) | 4.81 µs → 2.61 µs (1.84x) | 1.51x → 2.79x |
+| kata2hira/long | 3.82 ms → 1.65 ms (2.32x) | 5.06 ms → 2.90 ms (1.75x) | 1.44x → 2.52x |
+| enlarge_smallkana/short | 139 ns → 77 ns (1.80x) | 308 ns → 237 ns (1.30x) | 1.27x → 1.66x |
+| enlarge_smallkana/medium | 3.69 µs → 1.22 µs (3.03x) | 4.83 µs → 2.34 µs (2.06x) | 1.28x → 2.64x |
+| enlarge_smallkana/long | 5.60 ms → 2.41 ms (2.32x) | 7.14 ms → 3.98 ms (1.79x) | 1.24x → 2.22x |
+| h2z/short | 597 ns → 519 ns (1.15x) | 765 ns → 667 ns (1.15x) | 1.37x → 1.58x |
+| h2z/medium | 13.89 µs → 11.21 µs (1.24x) | 15.06 µs → 12.25 µs (1.23x) | 1.25x → 1.54x |
+| h2z/long | 22.03 ms → 19.01 ms (1.16x) | 23.48 ms → 20.54 ms (1.14x) | 1.18x → 1.35x |
+| z2h/short | 273 ns → 117 ns (2.34x) | 427 ns → 282 ns (1.51x) | 1.24x → 1.87x |
+| z2h/medium | 5.55 µs → 1.65 µs (3.36x) | 6.74 µs → 2.86 µs (2.36x) | 1.41x → 3.33x |
+| z2h/long | 6.37 ms → 2.56 ms (2.49x) | 7.77 ms → 4.01 ms (1.94x) | 1.26x → 2.43x |
+| kana2alphabet/short | 2.12 µs → 2.02 µs (1.05x) | 2.23 µs → 2.14 µs (1.05x) | 1.61x → 1.68x |
+| kana2alphabet/medium | 38.50 µs → 36.78 µs (1.05x) | 38.93 µs → 37.56 µs (1.04x) | 2.71x → 2.80x |
+| kana2alphabet/long | 62.72 ms → 64.84 ms (0.97x) | 63.94 ms → 62.04 ms (1.03x) | 978.44x → 1008.39x |
+| alphabet2kana/short | 2.07 µs → 2.02 µs (1.03x) | 2.21 µs → 2.09 µs (1.05x) | 3.82x → 4.03x |
+| alphabet2kana/medium | 58.92 µs → 56.39 µs (1.04x) | 60.38 µs → 57.67 µs (1.05x) | 4.78x → 5.01x |
+| alphabet2kana/long | 100.00 ms → 97.46 ms (1.03x) | 100.94 ms → 97.98 ms (1.03x) | 4.18x → 4.31x |
+
+The per-character functions are 2.0–3.4x faster in Rust and 1.3–2.4x faster from
+Python. Compared with jaconv, they went from 1.2–1.5x to 1.7–3.4x. `h2z` gains less
+(1.15–1.24x), because most of its time is the dakuten replace chain (see change 4).
+`kana2alphabet` and `alphabet2kana` use `translate` for one small table and change
+by ≤ 5%.
