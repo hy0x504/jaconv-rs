@@ -1,6 +1,7 @@
 [package]
 name = "jaconv-rs"
 version = "0.1.0"
+authors = ["Hiroaki Yamamoto"]
 edition = "2024"
 rust-version = "1.85"
 description = "Rust port of jaconv: Japanese kana / width converter (hiragana, katakana, hankaku, zenkaku, romaji)"

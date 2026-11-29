@@ -4,6 +4,7 @@ build-backend = "maturin"
 
 [project]
 name = "jaconv-rs"
+authors = [{ name = "Hiroaki Yamamoto" }]
 description = "Rust port of jaconv: Japanese kana / width converter (hiragana, katakana, hankaku, zenkaku, romaji)"
 readme = "README.md"
 requires-python = ">=3.9"
