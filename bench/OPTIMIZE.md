@@ -168,3 +168,37 @@ Python. Compared with jaconv, they went from 1.2–1.5x to 1.7–3.4x. `h2z` gai
 (1.15–1.24x), because most of its time is the dakuten replace chain (see change 4).
 `kana2alphabet` and `alphabet2kana` use `translate` for one small table and change
 by ≤ 5%.
+
+## 4. One pass for the h2z dakuten merge and the normalize prefix
+
+**h2z.** Before the table lookup, upstream runs a 26-pair replace chain (`ｶﾞ` → `ガ`, ...).
+Every pattern is a half-width base followed by ﾞ or ﾟ. No mark and no output is a base,
+so matches cannot overlap or chain. That makes the chain equal to one left-to-right
+pass that merges a base with the following mark. The merged char then goes through the
+same `ignore` check and table lookup as before. The merge still happens before
+`ignore` is consulted, as upstream does.
+
+**normalize.** The 23 rules each map one char, and no output is a source. So the chain
+is a per-char map where the first rule for a char wins. (U+2010 has two rules. U+2015
+maps to `-`, so its later `ー` rule never applies.) The map is a compile-time sorted
+index, `(code point, rule)`, that keeps only the first rule per source.
+
+Unit tests `dakuten_patterns_are_independent` and `normalize_rules_are_a_char_map` check
+these conditions on the tables, and compare the one-pass result with the replace
+chain. Beyond the parity tests, 360,000 random h2z calls (all 8 flag combinations, 4
+`ignore` values) and 120,000 random normalize calls (all 4 modes) matched upstream.
+
+| function / size | criterion before → after | Python (jaconv_rs) before → after | speedup vs jaconv before → after |
+|---|---:|---:|---:|
+| h2z/short | 525 ns → 172 ns (3.06x) | 716 ns → 323 ns (2.21x) | 1.47x → 3.25x |
+| h2z/medium | 11.30 µs → 3.01 µs (3.75x) | 12.75 µs → 3.95 µs (3.23x) | 1.48x → 4.76x |
+| h2z/long | 19.31 ms → 4.04 ms (4.78x) | 20.61 ms → 5.19 ms (3.97x) | 1.35x → 5.35x |
+| normalize/short | 520 ns → 379 ns (1.37x) | 704 ns → 557 ns (1.26x) | 1.96x → 2.48x |
+| normalize/medium | 11.35 µs → 8.35 µs (1.36x) | 12.75 µs → 9.63 µs (1.32x) | 1.95x → 2.58x |
+| normalize/long | 16.31 ms → 10.95 ms (1.49x) | 18.77 ms → 13.23 ms (1.42x) | 1.42x → 2.02x |
+
+Tried and not adopted: the first version of the normalize map searched the 23 rules
+in order for every char at or above U+02D7, which covers all kana and kanji. It was
+slower than the 23-pass chain on short and medium inputs: 0.88x and 0.86x in
+criterion (520 → 593 ns, 11.35 → 13.17 µs), and only 1.06x faster on long input. The
+sorted index replaced it before committing.

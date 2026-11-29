@@ -98,17 +98,22 @@ fn width_index(opts: Width) -> usize {
 fn translate(text: &str, ignore: &str, lut: &Lut) -> String {
     let mut out = String::with_capacity(text.len());
     for c in text.chars() {
-        // Linear scan; `ignore` is expected to be short.
-        if !ignore.is_empty() && ignore.contains(c) {
-            out.push(c);
-            continue;
-        }
-        match lut.get(c) {
-            Some(s) => out.push_str(s),
-            None => out.push(c),
-        }
+        translate_char(&mut out, c, ignore, lut);
     }
     out
+}
+
+#[inline]
+fn translate_char(out: &mut String, c: char, ignore: &str, lut: &Lut) {
+    // Linear scan; `ignore` is expected to be short.
+    if !ignore.is_empty() && ignore.contains(c) {
+        out.push(c);
+        return;
+    }
+    match lut.get(c) {
+        Some(s) => out.push_str(s),
+        None => out.push(c),
+    }
 }
 
 // ---------------------------------------------------------------------------
@@ -156,12 +161,35 @@ impl Default for Width {
 /// The conversion table is chosen from the `kana` / `ascii` / `digit` flags.
 pub fn h2z(text: &str, ignore: &str, opts: Width) -> String {
     let table = &H2Z_LUT[width_index(opts)];
-    if opts.kana {
-        // Dakuten pairs are merged before `ignore` is consulted, as upstream does.
-        translate(&replace_all(text, HANKAKU_DAKUTEN), ignore, table)
-    } else {
-        translate(text, ignore, table)
+    if !opts.kana {
+        return translate(text, ignore, table);
     }
+    // Upstream first applies the HANKAKU_DAKUTEN replace chain, then translates. Each
+    // pattern is a base char followed by ﾞ or ﾟ, and no pattern's output or mark is a
+    // base, so the matches never overlap or chain: merging pairs in one left-to-right
+    // pass gives the same string (see `dakuten_patterns_are_independent`). Dakuten
+    // pairs are merged before `ignore` is consulted, as upstream does.
+    let mut out = String::with_capacity(text.len());
+    let mut chars = text.chars().peekable();
+    while let Some(c) = chars.next() {
+        if let Some(&mark @ ('ﾞ' | 'ﾟ')) = chars.peek() {
+            if let Some(merged) = merge_dakuten(c, mark) {
+                chars.next();
+                translate_char(&mut out, merged, ignore, table);
+                continue;
+            }
+        }
+        translate_char(&mut out, c, ignore, table);
+    }
+    out
+}
+
+/// The full-width char for a HANKAKU_DAKUTEN pair `base` + `mark`, if any.
+fn merge_dakuten(base: char, mark: char) -> Option<char> {
+    HANKAKU_DAKUTEN.iter().find_map(|&(from, to)| {
+        let mut f = from.chars();
+        (f.next() == Some(base) && f.next() == Some(mark)).then(|| to.chars().next().unwrap())
+    })
 }
 
 /// Upstream `h2z._conv_dakuten`, in the same order.
@@ -204,12 +232,70 @@ pub enum NormalizeMode {
 /// Replace wave dashes / hyphens / quotes, then apply Unicode normalization `mode`.
 pub fn normalize(text: &str, mode: NormalizeMode) -> String {
     use unicode_normalization::UnicodeNormalization;
-    let text = replace_all(text, NORMALIZE_REPLACE);
+    // NORMALIZE_REPLACE maps single chars, and no replacement is itself a source, so
+    // the chain is a per-char map where the first matching rule wins (see
+    // `normalize_rules_are_a_char_map`). One pass instead of 23.
+    let mut buf = String::with_capacity(text.len());
+    for c in text.chars() {
+        match normalize_char(c) {
+            Some(s) => buf.push_str(s),
+            None => buf.push(c),
+        }
+    }
+    let text = buf;
     match mode {
         NormalizeMode::Nfc => text.nfc().collect(),
         NormalizeMode::Nfd => text.nfd().collect(),
         NormalizeMode::Nfkc => text.nfkc().collect(),
         NormalizeMode::Nfkd => text.nfkd().collect(),
+    }
+}
+
+/// First matching NORMALIZE_REPLACE rule for `c`. All sources are at or above U+02D7.
+#[inline]
+fn normalize_char(c: char) -> Option<&'static str> {
+    if c < '\u{2D7}' {
+        return None;
+    }
+    let i = NORMALIZE_INDEX.binary_search_by_key(&(c as u32), |&(k, _)| k).ok()?;
+    Some(NORMALIZE_REPLACE[NORMALIZE_INDEX[i].1 as usize].1)
+}
+
+/// `(source code point, rule index)` for NORMALIZE_REPLACE, sorted by code point, keeping
+/// only the first rule for each source. Unused slots at the end hold `u32::MAX`.
+static NORMALIZE_INDEX: [(u32, u8); NORMALIZE_REPLACE.len()] = {
+    let mut out = [(u32::MAX, 0u8); NORMALIZE_REPLACE.len()];
+    let mut n = 0;
+    let mut i = 0;
+    while i < NORMALIZE_REPLACE.len() {
+        let key = first_char_const(NORMALIZE_REPLACE[i].0);
+        // Insertion sort; a later rule for the same source is skipped (first rule wins).
+        let mut j = 0;
+        while j < n && out[j].0 < key {
+            j += 1;
+        }
+        if j == n || out[j].0 != key {
+            let mut k = n;
+            while k > j {
+                out[k] = out[k - 1];
+                k -= 1;
+            }
+            out[j] = (key, i as u8);
+            n += 1;
+        }
+        i += 1;
+    }
+    out
+};
+
+/// Code point of a one-char string, decoded at compile time.
+const fn first_char_const(s: &str) -> u32 {
+    let b = s.as_bytes();
+    match b.len() {
+        1 => b[0] as u32,
+        2 => ((b[0] & 0x1F) as u32) << 6 | (b[1] & 0x3F) as u32,
+        3 => ((b[0] & 0x0F) as u32) << 12 | ((b[1] & 0x3F) as u32) << 6 | (b[2] & 0x3F) as u32,
+        _ => panic!("expected a one-char string of at most 3 UTF-8 bytes"),
     }
 }
 
@@ -1095,6 +1181,42 @@ pub use z2h as zenkaku2hankaku;
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    /// h2z merges dakuten pairs in one pass; that equals the ordered replace chain only
+    /// if every pattern is base + ﾞ/ﾟ, and no output or mark is a base.
+    #[test]
+    fn dakuten_patterns_are_independent() {
+        let bases: Vec<char> = HANKAKU_DAKUTEN.iter().map(|(f, _)| f.chars().next().unwrap()).collect();
+        for &(from, to) in HANKAKU_DAKUTEN {
+            let f: Vec<char> = from.chars().collect();
+            assert_eq!(f.len(), 2, "{from}");
+            assert!(f[1] == 'ﾞ' || f[1] == 'ﾟ', "{from}");
+            assert!(!bases.contains(&f[1]));
+            assert_eq!(to.chars().count(), 1, "{to}");
+            assert!(!bases.contains(&to.chars().next().unwrap()), "{to}");
+        }
+        assert_eq!(h2z("ｶﾞｷﾞﾊﾟﾊｳﾞﾞ", "", Width::default()), replace_then_translate("ｶﾞｷﾞﾊﾟﾊｳﾞﾞ"));
+    }
+
+    fn replace_then_translate(s: &str) -> String {
+        translate(&replace_all(s, HANKAKU_DAKUTEN), "", &H2Z_LUT[width_index(Width::default())])
+    }
+
+    /// normalize applies NORMALIZE_REPLACE as a per-char map (first rule wins); that equals
+    /// the ordered replace chain only if every source is one char and no output is a source.
+    #[test]
+    fn normalize_rules_are_a_char_map() {
+        let sources: Vec<char> = NORMALIZE_REPLACE.iter().map(|(f, _)| f.chars().next().unwrap()).collect();
+        for &(from, to) in NORMALIZE_REPLACE {
+            assert_eq!(from.chars().count(), 1, "{from}");
+            assert!(from.chars().next().unwrap() >= '\u{2D7}', "{from}");
+            assert!(to.chars().all(|c| !sources.contains(&c)), "{to}");
+        }
+        let all: String = sources.iter().collect::<String>() + "a-ー";
+        let chain = replace_all(&all, NORMALIZE_REPLACE);
+        let map: String = all.chars().map(|c| normalize_char(c).map_or(c.to_string(), str::to_string)).collect();
+        assert_eq!(map, chain);
+    }
 
     /// Case-mapping edge cases not covered by the fixtures.
     /// Expected values come from upstream jaconv 0.5.0 (Python 3.15).
