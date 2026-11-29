@@ -22,6 +22,7 @@ not run the Python and Rust benchmarks at the same time.
 python3 -I bench/gen_inputs.py
 
 # 2. Python level: jaconv 0.5.0 from PyPI vs jaconv_rs built in release mode
+#    (Python >= 3.11; every call gets a fresh str object, see bench/python/bench.py)
 python3 -m venv .venv-bench
 .venv-bench/bin/pip install "jaconv==0.5.0" "maturin>=1.9.4,<2"
 .venv-bench/bin/maturin build --release -m bindings/python/Cargo.toml --out target/wheels-bench

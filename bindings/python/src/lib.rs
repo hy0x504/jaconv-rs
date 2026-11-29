@@ -5,6 +5,11 @@
 //!
 //! Intentional difference: a character in `ignore` that is not in the conversion
 //! table is skipped (jaconv raises `KeyError`).
+//!
+//! `text` is taken as `&str`: with abi3 >= 3.10, PyO3 borrows the UTF-8 form that
+//! CPython keeps inside the str object (`PyUnicode_AsUTF8AndSize`) instead of copying
+//! it into a Rust `String`. CPython builds that UTF-8 form on first use, except for
+//! ASCII-only strings, whose data already is UTF-8.
 
 use jaconv::{NormalizeMode, Width};
 use pyo3::exceptions::{PyUserWarning, PyValueError};
@@ -44,8 +49,8 @@ impl<'a, 'py> FromPyObject<'a, 'py> for Flag {
 /// `ignore` that is not in the conversion table is skipped instead of raising KeyError.
 #[pyfunction]
 #[pyo3(signature = (text, ignore = None), text_signature = "(text, ignore='')")]
-fn hira2kata(text: String, ignore: Option<&Bound<'_, PyAny>>) -> PyResult<String> {
-    Ok(jaconv::hira2kata(&text, &ignore_chars(ignore)?))
+fn hira2kata(text: &str, ignore: Option<&Bound<'_, PyAny>>) -> PyResult<String> {
+    Ok(jaconv::hira2kata(text, &ignore_chars(ignore)?))
 }
 
 /// Convert Hiragana to half-width Katakana.
@@ -54,8 +59,8 @@ fn hira2kata(text: String, ignore: Option<&Bound<'_, PyAny>>) -> PyResult<String
 /// `ignore` that is not in the conversion table is skipped instead of raising KeyError.
 #[pyfunction]
 #[pyo3(signature = (text, ignore = None), text_signature = "(text, ignore='')")]
-fn hira2hkata(text: String, ignore: Option<&Bound<'_, PyAny>>) -> PyResult<String> {
-    Ok(jaconv::hira2hkata(&text, &ignore_chars(ignore)?))
+fn hira2hkata(text: &str, ignore: Option<&Bound<'_, PyAny>>) -> PyResult<String> {
+    Ok(jaconv::hira2hkata(text, &ignore_chars(ignore)?))
 }
 
 /// Convert full-width Katakana to Hiragana.
@@ -64,8 +69,8 @@ fn hira2hkata(text: String, ignore: Option<&Bound<'_, PyAny>>) -> PyResult<Strin
 /// `ignore` that is not in the conversion table is skipped instead of raising KeyError.
 #[pyfunction]
 #[pyo3(signature = (text, ignore = None), text_signature = "(text, ignore='')")]
-fn kata2hira(text: String, ignore: Option<&Bound<'_, PyAny>>) -> PyResult<String> {
-    Ok(jaconv::kata2hira(&text, &ignore_chars(ignore)?))
+fn kata2hira(text: &str, ignore: Option<&Bound<'_, PyAny>>) -> PyResult<String> {
+    Ok(jaconv::kata2hira(text, &ignore_chars(ignore)?))
 }
 
 /// Convert small kana to normal-size kana (ゃ -> や, ッ -> ツ, ヶ -> ケ).
@@ -74,14 +79,14 @@ fn kata2hira(text: String, ignore: Option<&Bound<'_, PyAny>>) -> PyResult<String
 /// `ignore` that is not in the conversion table is skipped instead of raising KeyError.
 #[pyfunction]
 #[pyo3(signature = (text, ignore = None), text_signature = "(text, ignore='')")]
-fn enlarge_smallkana(text: String, ignore: Option<&Bound<'_, PyAny>>) -> PyResult<String> {
-    Ok(jaconv::enlarge_smallkana(&text, &ignore_chars(ignore)?))
+fn enlarge_smallkana(text: &str, ignore: Option<&Bound<'_, PyAny>>) -> PyResult<String> {
+    Ok(jaconv::enlarge_smallkana(text, &ignore_chars(ignore)?))
 }
 
 /// Deprecated alias of `enlarge_smallkana`; emits a UserWarning like jaconv.
 #[pyfunction]
 #[pyo3(signature = (text, ignore = None), text_signature = "(text, ignore='')")]
-fn enlargesmallkana(py: Python<'_>, text: String, ignore: Option<&Bound<'_, PyAny>>) -> PyResult<String> {
+fn enlargesmallkana(py: Python<'_>, text: &str, ignore: Option<&Bound<'_, PyAny>>) -> PyResult<String> {
     PyErr::warn(
         py,
         &py.get_type::<PyUserWarning>(),
@@ -104,14 +109,14 @@ macro_rules! width_fn {
             text_signature = "(text, ignore='', kana=True, ascii=False, digit=False)"
         )]
         fn $name(
-            text: String,
+            text: &str,
             ignore: Option<&Bound<'_, PyAny>>,
             kana: Flag,
             ascii: Flag,
             digit: Flag,
         ) -> PyResult<String> {
             let opts = Width { kana: kana.0, ascii: ascii.0, digit: digit.0 };
-            Ok($core(&text, &ignore_chars(ignore)?, opts))
+            Ok($core(text, &ignore_chars(ignore)?, opts))
         }
     };
 }
@@ -128,7 +133,7 @@ width_fn!(zenkaku2hankaku, jaconv::z2h, "Alias of `z2h`.");
 /// `mode` is one of "NFC", "NFD", "NFKC", "NFKD"; anything else raises ValueError.
 #[pyfunction]
 #[pyo3(signature = (text, mode = "NFKC"))]
-fn normalize(text: String, mode: &str) -> PyResult<String> {
+fn normalize(text: &str, mode: &str) -> PyResult<String> {
     let mode = match mode {
         "NFC" => NormalizeMode::Nfc,
         "NFD" => NormalizeMode::Nfd,
@@ -136,37 +141,37 @@ fn normalize(text: String, mode: &str) -> PyResult<String> {
         "NFKD" => NormalizeMode::Nfkd,
         _ => return Err(PyValueError::new_err("invalid normalization form")),
     };
-    Ok(jaconv::normalize(&text, mode))
+    Ok(jaconv::normalize(text, mode))
 }
 
 /// Convert Hiragana to Roman-input-style alphabet ("まみさん" -> "mamisan").
 #[pyfunction]
-fn kana2alphabet(text: String) -> String {
-    jaconv::kana2alphabet(&text)
+fn kana2alphabet(text: &str) -> String {
+    jaconv::kana2alphabet(text)
 }
 
 /// Convert Katakana to Roman-input-style alphabet ("マミサン" -> "mamisan").
 #[pyfunction]
-fn kata2alphabet(text: String) -> String {
-    jaconv::kata2alphabet(&text)
+fn kata2alphabet(text: &str) -> String {
+    jaconv::kata2alphabet(text)
 }
 
 /// Convert Roman-input-style alphabet to Hiragana ("mamisan" -> "まみさん").
 #[pyfunction]
-fn alphabet2kana(text: String) -> String {
-    jaconv::alphabet2kana(&text)
+fn alphabet2kana(text: &str) -> String {
+    jaconv::alphabet2kana(text)
 }
 
 /// Convert Roman-input-style alphabet to Katakana ("mamisan" -> "マミサン").
 #[pyfunction]
-fn alphabet2kata(text: String) -> String {
-    jaconv::alphabet2kata(&text)
+fn alphabet2kata(text: &str) -> String {
+    jaconv::alphabet2kata(text)
 }
 
 /// Convert Hiragana to Julius's phoneme format ("てんき" -> "t e N k i").
 #[pyfunction]
-fn hiragana2julius(text: String) -> String {
-    jaconv::hiragana2julius(&text)
+fn hiragana2julius(text: &str) -> String {
+    jaconv::hiragana2julius(text)
 }
 
 /// Same order as jaconv 0.5.0 `__all__`.

@@ -15,7 +15,8 @@ assert_eq!(jaconv::hira2kata("ともえまみ", ""), "トモエマミ");
 
 Python bindings (PyO3) live in [`bindings/python`](bindings/python). The API matches jaconv
 0.5.0, so existing code works with `import jaconv_rs as jaconv`. See
-[bindings/python/README.md](bindings/python/README.md).
+[bindings/python/README.md](bindings/python/README.md). Requires Python 3.11 or later
+(abi3 wheels).
 
 ## Differences from jaconv
 
