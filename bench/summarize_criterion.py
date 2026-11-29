@@ -1,6 +1,6 @@
 """Print a markdown table of criterion results (median time per call).
 
-Usage: python3 -I bench/summarize_criterion.py [CRITERION_DIR]   (default: target/criterion)
+Usage: python3 -I bench/summarize_criterion.py [CRITERION_DIR]   (default: bench/criterion/target/criterion)
 """
 
 import json
@@ -25,7 +25,7 @@ def fmt_time(ns):
 
 
 def main():
-    root = sys.argv[1] if len(sys.argv) > 1 else os.path.join("target", "criterion")
+    root = sys.argv[1] if len(sys.argv) > 1 else os.path.join("bench", "criterion", "target", "criterion")
     inputs = os.path.join("target", "bench-inputs")
     print("| function | short | medium | long | long ÷ medium (bytes ratio ≈ 1024) | throughput (long) |")
     print("|---|---:|---:|---:|---:|---:|")

@@ -1,7 +1,7 @@
 //! criterion benchmarks for the 12 core functions on short / medium / long inputs.
 //!
-//! Inputs are read from target/bench-inputs (generate them first with
-//! `python3 -I bench/gen_inputs.py`). See bench/README.md.
+//! Inputs are read from target/bench-inputs at the repository root (generate them
+//! first with `python3 -I bench/gen_inputs.py`). See bench/README.md.
 
 use std::time::Duration;
 
@@ -11,7 +11,7 @@ use jaconv::*;
 const SIZES: [&str; 3] = ["short", "medium", "long"];
 
 fn input(name: &str, size: &str) -> String {
-    let path = format!("{}/target/bench-inputs/{name}-{size}.txt", env!("CARGO_MANIFEST_DIR"));
+    let path = format!("{}/../../target/bench-inputs/{name}-{size}.txt", env!("CARGO_MANIFEST_DIR"));
     std::fs::read_to_string(&path)
         .unwrap_or_else(|e| panic!("{path}: {e}\nrun `python3 -I bench/gen_inputs.py` first"))
 }

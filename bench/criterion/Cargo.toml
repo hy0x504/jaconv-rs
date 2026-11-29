@@ -1,0 +1,21 @@
+# criterion benchmarks for the core crate. A standalone crate (its own workspace),
+# so the published crate and the Python sdist do not reference benchmark files or
+# criterion. Run from the repository root:
+#   cargo bench --manifest-path bench/criterion/Cargo.toml
+[package]
+name = "jaconv-bench"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[workspace]
+
+[dependencies]
+jaconv-rs = { path = "../.." }
+
+[dev-dependencies]
+criterion = "0.8.2"
+
+[[bench]]
+name = "convert"
+harness = false
