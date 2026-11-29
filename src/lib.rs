@@ -9,6 +9,11 @@
 
 mod tables;
 
+/// Compiles and runs the Rust examples in README.md as doctests.
+#[cfg(doctest)]
+#[doc = include_str!("../README.md")]
+struct ReadmeDoctests;
+
 use tables::*;
 
 // ---------------------------------------------------------------------------
