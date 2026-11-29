@@ -6,6 +6,10 @@ How to reproduce: [bench/README.md](README.md).
 - Sections 1–3: the baseline of the straight port, before any optimization (PR #3).
 - Section 4: after the optimizations in PR #4. Each change and its own before/after
   numbers are in [OPTIMIZE.md](OPTIMIZE.md).
+- Section 5: the current numbers. The Python bindings require Python ≥ 3.11 (abi3-py311),
+  and the Python benchmark passes a fresh str object to every call. **Use section 5 for
+  Python-level comparisons;** sections 1 and 4 used the earlier method (one str object
+  reused).
 
 ## Environment
 
@@ -266,3 +270,119 @@ After optimization (full table):
 `kana2alphabet` and `kata2alphabet` no longer grow faster than the input: long ÷
 medium is 1,670x and 1,421x, against 5,600x and 5,915x before. A size sweep is in
 OPTIMIZE.md, change 1.
+
+## 5. Python ≥ 3.11 build, and a fresh str object per call (current)
+
+Same machine, settings and inputs as above. CPython 3.15.2 runs both libraries.
+
+**What changed in the build.** The bindings target abi3-py311, and take `text` as `&str`.
+With abi3 ≥ 3.10, PyO3 borrows the UTF-8 form that CPython keeps inside the str object
+(`PyUnicode_AsUTF8AndSize`), instead of copying it into a Rust `String`. CPython still
+builds that UTF-8 form the first time a str object is converted, except for ASCII-only
+strings.
+
+**What changed in the measurement, and why.** `bench/python/bench.py` now passes a fresh
+str object with the same content to every call. The objects are built before the timed
+loop. Before, every call reused one str object. With the new build, a reused object keeps
+its cached UTF-8 form, so every call after the first skips the conversion. That would
+favour jaconv_rs over real code, which usually converts each text once. Column (4) below
+shows the size of that effect. `--same-object` keeps the old method available.
+
+The full run checked again that jaconv and jaconv_rs return identical output for all 36
+inputs.
+
+### Python level: speedup over jaconv, section 4 → now
+
+Section 4 used abi3-py39 and one reused str object. "Now" uses abi3-py311 `&str` and a
+fresh str object per call.
+
+| function | short | medium | long |
+|---|---:|---:|---:|
+| hira2kata | 2.07x → **2.40x** | 2.85x → **2.88x** | 2.59x → **2.59x** |
+| hira2hkata | 1.86x → **2.21x** | 3.38x → **3.44x** | 2.50x → **2.47x** |
+| kata2hira | 1.99x → **2.27x** | 2.77x → **2.81x** | 2.51x → **2.52x** |
+| enlarge_smallkana | 1.63x → **1.99x** | 2.62x → **2.69x** | 2.33x → **2.28x** |
+| h2z | 3.32x → **3.74x** | 4.83x → **4.86x** | 5.46x → **5.43x** |
+| z2h | 1.85x → **2.10x** | 3.37x → **3.36x** | 2.44x → **2.41x** |
+| normalize | 2.51x → **2.68x** | 2.62x → **2.62x** | 1.99x → **2.04x** |
+| kana2alphabet | 7.12x → **7.61x** | 17.14x → **17.10x** | 6643.66x → **6697.58x** |
+| kata2alphabet | 5.12x → **7.72x** | 12.09x → **11.18x** | 5831.32x → **5837.47x** |
+| alphabet2kana | 8.68x → **9.18x** | 8.23x → **8.35x** | 9.86x → **9.89x** |
+| alphabet2kata | 8.55x → **8.66x** | 8.23x → **7.56x** | 9.48x → **9.52x** |
+| hiragana2julius | 4.68x → **4.94x** | 4.72x → **4.61x** | 4.26x → **4.15x** |
+
+jaconv_rs is faster than jaconv in all 36 cases. The smallest speedup is 1.99x
+(`enlarge_smallkana`, short).
+
+Some cells moved for reasons unrelated to the build or the method:
+
+- **`kata2alphabet` short (5.12x → 7.72x):** section 4's jaconv_rs time (0.93 µs) was an
+  outlier. Both runs here gave 0.61–0.63 µs, and criterion gives 0.54 µs.
+- **`enlarge_smallkana` medium:** jaconv itself measured 6.2 µs in some runs and 7.4 µs in
+  one. Python-level times of a few µs vary by about ±5–20% between runs.
+
+### Where the difference comes from (jaconv_rs time per call)
+
+- (1) is section 4.
+- (2) is the old build measured with the new method.
+- (3) is the current build.
+- (4) is the current build measured with the old method.
+
+| function / size | (1) abi3-py39, same str | (2) abi3-py39, fresh str | (3) abi3-py311 `&str`, fresh str | (4) abi3-py311 `&str`, same str |
+|---|---:|---:|---:|---:|
+| hira2kata / short | 239 ns | 236 ns | 201 ns (1.18x vs 2) | 159 ns (1.27x vs 3) |
+| hira2kata / medium | 2.64 µs | 2.63 µs | 2.61 µs (1.01x vs 2) | 2.15 µs (1.21x vs 3) |
+| hira2kata / long | 2.91 ms | 2.89 ms | 2.90 ms (0.99x vs 2) | 2.33 ms (1.25x vs 3) |
+| hira2hkata / short | 288 ns | 280 ns | 255 ns (1.09x vs 2) | 200 ns (1.27x vs 3) |
+| hira2hkata / medium | 2.80 µs | 2.80 µs | 2.79 µs (1.00x vs 2) | 2.32 µs (1.20x vs 3) |
+| hira2hkata / long | 3.98 ms | 3.99 ms | 4.06 ms (0.98x vs 2) | 3.44 ms (1.18x vs 3) |
+| kata2hira / short | 247 ns | 241 ns | 215 ns (1.12x vs 2) | 166 ns (1.30x vs 3) |
+| kata2hira / medium | 2.60 µs | 2.60 µs | 2.58 µs (1.01x vs 2) | 2.11 µs (1.22x vs 3) |
+| kata2hira / long | 2.90 ms | 2.89 ms | 2.92 ms (0.99x vs 2) | 2.33 ms (1.25x vs 3) |
+| enlarge_smallkana / short | 235 ns | 232 ns | 198 ns (1.17x vs 2) | 149 ns (1.33x vs 3) |
+| enlarge_smallkana / medium | 2.35 µs | 2.41 µs | 2.30 µs (1.05x vs 2) | 1.83 µs (1.26x vs 3) |
+| enlarge_smallkana / long | 3.94 ms | 4.22 ms | 3.98 ms (1.06x vs 2) | 3.28 ms (1.21x vs 3) |
+| h2z / short | 314 ns | 313 ns | 277 ns (1.13x vs 2) | 235 ns (1.18x vs 3) |
+| h2z / medium | 3.89 µs | 4.22 µs | 3.88 µs (1.09x vs 2) | 3.41 µs (1.14x vs 3) |
+| h2z / long | 5.09 ms | 5.31 ms | 5.11 ms (1.04x vs 2) | 4.49 ms (1.14x vs 3) |
+| z2h / short | 278 ns | 280 ns | 240 ns (1.17x vs 2) | 194 ns (1.24x vs 3) |
+| z2h / medium | 2.84 µs | 2.83 µs | 2.82 µs (1.00x vs 2) | 2.33 µs (1.21x vs 3) |
+| z2h / long | 3.98 ms | 4.01 ms | 4.04 ms (0.99x vs 2) | 3.41 ms (1.18x vs 3) |
+| normalize / short | 543 ns | 538 ns | 501 ns (1.07x vs 2) | 454 ns (1.10x vs 3) |
+| normalize / medium | 9.47 µs | 9.60 µs | 9.56 µs (1.00x vs 2) | 8.92 µs (1.07x vs 3) |
+| normalize / long | 13.35 ms | 13.54 ms | 13.22 ms (1.02x vs 2) | 12.41 ms (1.06x vs 3) |
+| kana2alphabet / short | 498 ns | 501 ns | 473 ns (1.06x vs 2) | 434 ns (1.09x vs 3) |
+| kana2alphabet / medium | 6.08 µs | 6.34 µs | 6.07 µs (1.04x vs 2) | 5.56 µs (1.09x vs 3) |
+| kana2alphabet / long | 9.18 ms | 9.26 ms | 9.21 ms (1.01x vs 2) | 8.85 ms (1.04x vs 3) |
+| kata2alphabet / short | 926 ns | 626 ns | 608 ns (1.03x vs 2) | 557 ns (1.09x vs 3) |
+| kata2alphabet / medium | 7.42 µs | 7.54 µs | 7.50 µs (1.01x vs 2) | 7.00 µs (1.07x vs 3) |
+| kata2alphabet / long | 10.62 ms | 10.66 ms | 10.56 ms (1.01x vs 2) | 10.19 ms (1.04x vs 3) |
+| alphabet2kana / short | 968 ns | 953 ns | 897 ns (1.06x vs 2) | 931 ns (0.96x vs 3) |
+| alphabet2kana / medium | 35.21 µs | 35.40 µs | 34.99 µs (1.01x vs 2) | 35.39 µs (0.99x vs 3) |
+| alphabet2kana / long | 42.68 ms | 43.40 ms | 42.55 ms (1.02x vs 2) | 42.79 ms (0.99x vs 3) |
+| alphabet2kata / short | 1.14 µs | 1.18 µs | 1.12 µs (1.05x vs 2) | 1.11 µs (1.01x vs 3) |
+| alphabet2kata / medium | 37.69 µs | 38.10 µs | 40.80 µs (0.93x vs 2) | 37.83 µs (1.08x vs 3) |
+| alphabet2kata / long | 45.59 ms | 45.75 ms | 45.45 ms (1.01x vs 2) | 45.48 ms (1.00x vs 3) |
+| hiragana2julius / short | 3.00 µs | 2.66 µs | 2.67 µs (0.99x vs 2) | 2.65 µs (1.01x vs 3) |
+| hiragana2julius / medium | 39.69 µs | 39.56 µs | 40.69 µs (0.97x vs 2) | 40.29 µs (1.01x vs 3) |
+| hiragana2julius / long | 46.84 ms | 46.84 ms | 47.68 ms (0.98x vs 2) | 47.36 ms (1.01x vs 3) |
+
+- **New method on the old build ((1) → (2)):** no systematic change. Without abi3 ≥ 3.10,
+  every call converts the str anyway, so reusing the object gave no advantage.
+- **New build, fresh str objects ((2) → (3)):** 1.03–1.18x faster on short inputs, except
+  `hiragana2julius` (0.99x). The bytes object and the copy into a `String` are gone. Medium and long inputs show no
+  change beyond noise: the str still has to be converted to UTF-8 once, and building the
+  result str is unchanged.
+- **New build, reused str object ((3) → (4)):** the cached UTF-8 form is reused, so the
+  per-character functions (including `h2z`) are 1.14–1.33x faster. `kana2alphabet`,
+  `kata2alphabet` and `normalize` are 1.04–1.10x faster. The old method would have
+  reported these gains, which is why the method changed.
+- **No difference in (3) → (4):** `alphabet2kana` / `alphabet2kata` take ASCII input,
+  which needs no conversion even when fresh. `hiragana2julius` spends almost all of its
+  time converting.
+
+Raw results:
+- `bench/results/python-py311-fresh.json`: the current build, fresh str (3)
+- `bench/results/python-py39-fresh.json`: abi3-py39, fresh str (2)
+- `bench/results/python-py311-same-object.json`: the current build, reused str (4).
+  jaconv_rs only; its jaconv times are copied from (3).

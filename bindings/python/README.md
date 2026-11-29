@@ -32,7 +32,7 @@ Functions: `hira2kata`, `hira2hkata`, `kata2hira`, `enlarge_smallkana`, `h2z`, `
 `hiragana2julius`. Aliases: `han2zen`, `hankaku2zenkaku`, `zen2han`, `zenkaku2hankaku`,
 and the deprecated `enlargesmallkana` (emits `UserWarning`, as in jaconv).
 
-Requires Python 3.9 or later (abi3 wheels). Type hints are included.
+Requires Python 3.11 or later (abi3 wheels). Type hints are included.
 
 ## Differences from jaconv
 
