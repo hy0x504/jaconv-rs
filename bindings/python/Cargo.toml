@@ -1,0 +1,17 @@
+[package]
+name = "jaconv-rs-python"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Python bindings for jaconv-rs (PyPI: jaconv-rs, import: jaconv_rs)"
+license = "MIT"
+repository = "https://github.com/hy0x504/jaconv-rs"
+publish = false
+
+[lib]
+name = "_jaconv_rs"
+crate-type = ["cdylib"]
+
+[dependencies]
+jaconv-rs = { path = "../.." }
+pyo3 = { version = "0.30.1", features = ["abi3-py39"] }

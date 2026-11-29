@@ -16,6 +16,9 @@ include = ["src/**/*.rs", "Cargo.toml", "README.md", "LICENSE"]
 [lib]
 name = "jaconv"
 
+[workspace]
+members = ["bindings/python"]
+
 [dependencies]
 unicode-normalization = "0.1.26"
 
