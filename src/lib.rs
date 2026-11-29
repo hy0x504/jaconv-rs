@@ -188,22 +188,36 @@ const NORMALIZE_REPLACE: &[(&str, &str)] = &[
 /// Applies upstream's ordered replacement chain, then handles っ: it is replaced by the
 /// character that follows it, or becomes "xtsu" at the start, at the end, or before another っ.
 pub fn kana2alphabet(text: &str) -> String {
-    let mut text = translate(&replace_all(text, KANA2ALPHABET_REPLACE), "", KANA2HEP);
-    // Resolve っ one at a time, always the first remaining one, as upstream does.
-    while let Some(pos) = text.find('っ') {
-        let after = pos + 'っ'.len_utf8();
-        match text[after..].chars().next() {
-            // Last char: upstream returns immediately.
-            None => {
-                text.replace_range(pos.., "xtsu");
-                return text;
+    let text = translate(&replace_all(text, KANA2ALPHABET_REPLACE), "", KANA2HEP);
+    resolve_sokuon(&text)
+}
+
+/// Upstream resolves っ in a loop: take the first remaining っ, and replace it with
+/// "xtsu" if it is the last char, the first char, or followed by another っ;
+/// otherwise with a copy of the following char.
+///
+/// Everything before the first remaining っ is already resolved, and everything
+/// after it is still the original text, so the same result comes from one
+/// left-to-right pass that looks at the original next char. This is O(n), where
+/// upstream's loop (and a direct port of it) is O(number of っ × n).
+fn resolve_sokuon(text: &str) -> String {
+    let mut out = String::with_capacity(text.len() + text.len() / 4);
+    let mut chars = text.chars().peekable();
+    let mut first = true;
+    while let Some(c) = chars.next() {
+        if c != 'っ' {
+            out.push(c);
+        } else {
+            match chars.peek() {
+                None => out.push_str("xtsu"),
+                Some(_) if first => out.push_str("xtsu"),
+                Some('っ') => out.push_str("xtsu"),
+                Some(&next) => out.push(next),
             }
-            Some(_) if pos == 0 => text.replace_range(pos..after, "xtsu"),
-            Some('っ') => text.replace_range(pos..after, "xtsu"),
-            Some(next) => text.replace_range(pos..after, next.encode_utf8(&mut [0; 4])),
         }
+        first = false;
     }
-    text
+    out
 }
 
 /// Upstream `kana2alphabet` replace chain, in the same order
