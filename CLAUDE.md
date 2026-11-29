@@ -13,6 +13,17 @@ Rust port of Python jaconv 0.5.0. Output must be **byte-for-byte identical** to 
 - `cargo test --test parity` — all parity tests
 - `cargo test --test parity <fn>` — one function (e.g. `kata2hira`)
 - `cargo package --list` — check what ships to crates.io
+- Python bindings (`bindings/python`, Python >= 3.11; needs `maturin>=1.9.4,<2` and `pytest`):
+  - `maturin build --release -m bindings/python/Cargo.toml --out dist`
+  - `pip install --no-index --find-links dist jaconv-rs`
+  - `pytest bindings/python/tests` — fixture parity, API compatibility, and upstream's
+    `test_jaconv.py` (set `JACONV_UPSTREAM` to a jaconv checkout; default `../jaconv`)
+- Benchmarks (`bench/`; details in `bench/README.md`). Don't run the Python and Rust ones at the same time:
+  - `python3 -I bench/gen_inputs.py` — inputs into `target/bench-inputs`
+  - `python bench/python/bench.py` — jaconv vs jaconv_rs from Python (both installed);
+    `--rs-only` reuses jaconv times from `bench/results/`
+  - `cargo bench --manifest-path bench/criterion/Cargo.toml` then
+    `python3 -I bench/summarize_criterion.py` — criterion, a standalone crate
 
 ## Rules
 

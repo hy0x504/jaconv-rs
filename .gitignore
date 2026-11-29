@@ -3,3 +3,4 @@ NOTES.md
 .claude/
 __pycache__/
 .venv-bench/
+/bench/criterion/target

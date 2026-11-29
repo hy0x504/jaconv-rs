@@ -6,8 +6,8 @@ Results: [RESULTS.md](RESULTS.md).
 |---|---|
 | `gen_inputs.py` | Writes seeded, synthetic inputs to `target/bench-inputs/<function>-<size>.txt`. |
 | `python/bench.py` | Compares jaconv 0.5.0 and jaconv_rs from Python, on the same inputs. |
-| `../benches/convert.rs` | criterion benchmark of the core Rust crate on the same inputs. |
-| `summarize_criterion.py` | Prints a markdown table from `target/criterion`. |
+| `criterion/` | criterion benchmark of the core Rust crate on the same inputs (a standalone crate, not part of the published package). |
+| `summarize_criterion.py` | Prints a markdown table from `bench/criterion/target/criterion`. |
 
 Sizes: short = 20 characters, medium ≈ 1 KB, long ≈ 1 MB of UTF-8.
 Every function is called with its default arguments.
@@ -32,7 +32,7 @@ python3 -m venv .venv-bench
 #    on the long input (about 1 minute per call). Use --only <function ...> to run a subset.
 
 # 3. Rust level (criterion; about 7 minutes)
-cargo bench --bench convert
+cargo bench --manifest-path bench/criterion/Cargo.toml
 python3 -I bench/summarize_criterion.py
 ```
 

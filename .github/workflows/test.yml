@@ -13,18 +13,18 @@ jobs:
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
       - run: cargo test
+      - run: cargo bench --manifest-path bench/criterion/Cargo.toml --no-run --locked
 
   msrv:
-    # Must match `rust-version` in Cargo.toml.
-    # Build only: `cargo test` also builds the dev-dependencies, and criterion 0.8.2
-    # (used only by benches/) requires rustc 1.86.
-    name: msrv (Rust 1.85, core crate build)
+    # Must match `rust-version` in Cargo.toml. The criterion benchmarks live in the
+    # standalone bench/criterion crate, so the core crate's tests also run on 1.85.
+    name: msrv (Rust 1.85, core crate tests)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@1.85
       - uses: Swatinem/rust-cache@v2
-      - run: cargo build -p jaconv-rs --locked
+      - run: cargo test -p jaconv-rs --locked
 
   python:
     name: python (${{ matrix.os }}, py${{ matrix.python }})
