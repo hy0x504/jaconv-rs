@@ -6,13 +6,20 @@ Usage (see bench/README.md):
 Both packages must be installed in the running interpreter. Inputs come from
 bench/gen_inputs.py. Every function is called with its default arguments.
 
-Method (timeit, median of repeats, with warm-up):
+Method (median of repeats, with warm-up):
   1. Check that both libraries return the same output for the input.
   2. Warm up: one call of each library.
   3. Pick `number` with timeit.Timer.autorange() (total >= 0.2 s per repeat),
      separately for each library.
   4. Run `repeat` repeats (7 for short/medium, 5 for long; 3 if one call takes
      longer than 10 s) and report the median time per call.
+
+Every call gets a fresh str object with the same content (built before the timed
+loop, so building it is not timed). Reusing one str object for every call would
+favour jaconv_rs now that it is built for abi3 >= 3.11: CPython caches the UTF-8
+form inside the str object after the first call, so later calls on the same object
+skip the conversion. Real code usually converts each text once. --same-object
+restores the earlier method (one str object reused), for comparison.
 
 --rs-only times jaconv_rs only and takes the jaconv times from --jaconv-json
 (a previous --json output, e.g. bench/results/python-baseline.json). jaconv's
@@ -38,18 +45,34 @@ FUNCTIONS = [
 SIZES = ["short", "medium", "long"]
 
 
-def measure(fn, text, size):
-    fn(text)  # warm-up
-    timer = timeit.Timer(lambda: fn(text))
+def fresh(text):
+    """A new str object with the same content (no cached UTF-8 form yet)."""
+    h = len(text) // 2
+    s = text[:h] + text[h:]
+    assert s == text and (s is not text or len(text) < 2)
+    return s
+
+
+def measure(fn, text, size, same_object=False):
+    make = (lambda: text) if same_object else (lambda: fresh(text))
+    fn(make())  # warm-up
+    arg = make()
     start = time.perf_counter()
-    fn(text)
+    fn(arg)
     one = time.perf_counter() - start
     if one > 10:
         number, repeat = 1, 3
     else:
-        number, _ = timer.autorange()
+        number, _ = timeit.Timer(lambda: fn(text)).autorange()  # only picks the count
         repeat = 5 if size == "long" else 7
-    times = [t / number for t in timer.repeat(repeat=repeat, number=number)]
+    times = []
+    for _ in range(repeat):
+        args = [make() for _ in range(number)]
+        start = time.perf_counter()
+        for a in args:
+            fn(a)
+        times.append((time.perf_counter() - start) / number)
+        del args
     return statistics.median(times), number, repeat
 
 
@@ -71,6 +94,7 @@ def main():
     ap.add_argument("--rs-only", action="store_true", help="time jaconv_rs only (see module docstring)")
     ap.add_argument("--jaconv-json", default=os.path.join("bench", "results", "python-baseline.json"))
     ap.add_argument("--no-check", action="store_true", help="skip the output comparison with jaconv")
+    ap.add_argument("--same-object", action="store_true", help="reuse one str object (the earlier method)")
     args = ap.parse_args()
     prev = {}
     if args.rs_only:
@@ -90,8 +114,8 @@ def main():
                 p = prev[(name, size)]
                 t_up, (n_up, r_up) = p["jaconv_s"], p["jaconv_runs"].split("x")
             else:
-                t_up, n_up, r_up = measure(up, text, size)
-            t_rs, n_rs, r_rs = measure(rs, text, size)
+                t_up, n_up, r_up = measure(up, text, size, args.same_object)
+            t_rs, n_rs, r_rs = measure(rs, text, size, args.same_object)
             row = {
                 "function": name, "size": size, "chars": len(text), "bytes": len(text.encode("utf-8")),
                 "jaconv_s": t_up, "jaconv_rs_s": t_rs, "speedup": t_up / t_rs,
@@ -108,6 +132,7 @@ def main():
         "machine": platform.machine(),
         "jaconv": jaconv.__version__,
         "jaconv_rs": jaconv_rs.__version__,
+        "method": "same str object" if args.same_object else "fresh str object per call",
     }
     print()
     print("| function | size | jaconv | jaconv_rs | speedup (jaconv ÷ jaconv_rs) |")
