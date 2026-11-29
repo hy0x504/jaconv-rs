@@ -197,6 +197,11 @@ chain. Beyond the parity tests, 360,000 random h2z calls (all 8 flag combination
 | normalize/medium | 11.35 µs → 8.35 µs (1.36x) | 12.75 µs → 9.63 µs (1.32x) | 1.95x → 2.58x |
 | normalize/long | 16.31 ms → 10.95 ms (1.49x) | 18.77 ms → 13.23 ms (1.42x) | 1.42x → 2.02x |
 
+**Regression found later:** this change also moved `translate`'s loop body into a shared
+`translate_char` helper, so that h2z could reuse it. That made the other per-character
+functions about 1.45x slower, but only h2z and normalize were measured for this
+change, so it went unnoticed until the final full run. Fixed in change 6.
+
 Tried and not adopted: the first version of the normalize map searched the 23 rules
 in order for every char at or above U+02D7, which covers all kana and kanji. It was
 slower than the 23-pass chain on short and medium inputs: 0.88x and 0.86x in
@@ -271,3 +276,42 @@ than upstream jaconv:
 
 Bucketing by the first **char** (direct index over the same three blocks as `Lut`)
 fixed it before committing.
+
+## 6. Fix: restore the inline `translate` loop (regression from change 4)
+
+The final full run showed the per-character functions slower than right after change 3.
+For example, `hira2kata` long took 2.41 ms in criterion, against 1.63 ms. Measuring each
+commit located the cause:
+
+| commit | hira2kata medium | hira2kata long | z2h long |
+|---|---:|---:|---:|
+| change 3 (3d15443) | 1.56 µs | 1.64 ms | 2.56 ms |
+| change 4 (be9d9c3) | 2.32 µs | 2.42 ms | 3.35 ms |
+| change 5 (81b41ee) | 2.22 µs | 2.37 ms | 3.30 ms |
+
+Change 4 routed `translate`'s hot loop through the shared `translate_char` helper.
+`translate` now has its own loop body again, and only h2z uses the helper.
+
+| function / size | criterion before → after | Python (jaconv_rs) before → after | speedup vs jaconv before → after |
+|---|---:|---:|---:|
+| hira2kata/short | 113 ns → 90 ns (1.26x) | 266 ns → 241 ns (1.10x) | 1.88x → 2.07x |
+| hira2kata/medium | 2.24 µs → 1.55 µs (1.45x) | 3.19 µs → 2.64 µs (1.21x) | 2.36x → 2.86x |
+| hira2kata/long | 2.40 ms → 1.65 ms (1.46x) | 3.66 ms → 2.91 ms (1.26x) | 2.06x → 2.59x |
+| hira2hkata/short | 147 ns → 123 ns (1.19x) | 302 ns → 287 ns (1.05x) | 1.79x → 1.88x |
+| hira2hkata/medium | 2.12 µs → 1.63 µs (1.31x) | 3.16 µs → 2.81 µs (1.13x) | 3.01x → 3.39x |
+| hira2hkata/long | 3.32 ms → 2.58 ms (1.29x) | 4.71 ms → 4.02 ms (1.17x) | 2.12x → 2.49x |
+| kata2hira/short | 115 ns → 95 ns (1.21x) | 265 ns → 246 ns (1.08x) | 1.87x → 2.01x |
+| kata2hira/medium | 2.14 µs → 1.53 µs (1.40x) | 3.09 µs → 2.60 µs (1.19x) | 2.35x → 2.79x |
+| kata2hira/long | 2.41 ms → 1.65 ms (1.46x) | 3.69 ms → 2.91 ms (1.27x) | 1.98x → 2.51x |
+| enlarge_smallkana/short | 113 ns → 76 ns (1.48x) | 272 ns → 233 ns (1.17x) | 1.44x → 1.69x |
+| enlarge_smallkana/medium | 2.16 µs → 1.23 µs (1.76x) | 3.02 µs → 2.34 µs (1.29x) | 2.04x → 2.64x |
+| enlarge_smallkana/long | 3.94 ms → 2.43 ms (1.62x) | 5.28 ms → 3.98 ms (1.33x) | 1.67x → 2.22x |
+| z2h/short | 145 ns → 117 ns (1.23x) | 306 ns → 282 ns (1.09x) | 1.73x → 1.88x |
+| z2h/medium | 2.20 µs → 1.65 µs (1.33x) | 3.25 µs → 2.84 µs (1.15x) | 2.93x → 3.35x |
+| z2h/long | 3.30 ms → 2.57 ms (1.28x) | 4.72 ms → 3.98 ms (1.19x) | 2.06x → 2.45x |
+| h2z/short | 165 ns → 166 ns (0.99x) | 319 ns → 320 ns (1.00x) | 3.29x → 3.29x |
+| h2z/medium | 2.88 µs → 2.94 µs (0.98x) | 3.96 µs → 3.86 µs (1.03x) | 4.75x → 4.88x |
+| h2z/long | 4.00 ms → 3.98 ms (1.01x) | 5.18 ms → 5.10 ms (1.01x) | 5.37x → 5.44x |
+
+Lesson: a change to shared code (`translate`, `replace_all`, `Lut`) must be measured on
+every function that uses that code, not only on the function it targets.

@@ -96,9 +96,20 @@ fn width_index(opts: Width) -> usize {
 
 /// Equivalent of Python's `str.translate(table)`, leaving chars in `ignore` unchanged.
 fn translate(text: &str, ignore: &str, lut: &Lut) -> String {
+    // Same logic as `translate_char`, written out: routing this hot loop through the
+    // shared helper made the per-character functions about 1.45x slower (see
+    // bench/OPTIMIZE.md, change 6).
     let mut out = String::with_capacity(text.len());
     for c in text.chars() {
-        translate_char(&mut out, c, ignore, lut);
+        // Linear scan; `ignore` is expected to be short.
+        if !ignore.is_empty() && ignore.contains(c) {
+            out.push(c);
+            continue;
+        }
+        match lut.get(c) {
+            Some(s) => out.push_str(s),
+            None => out.push(c),
+        }
     }
     out
 }
