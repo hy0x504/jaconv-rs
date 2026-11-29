@@ -1,6 +1,31 @@
 # Optimization log
 
-Baseline: [RESULTS.md](RESULTS.md) (PR #3). Same machine and settings.
+Baseline: [RESULTS.md](RESULTS.md) (PR #3). Same machine and settings. Final
+before/after tables: RESULTS.md, section 4.
+
+## Summary
+
+Adopted:
+
+| # | change | main effect (criterion, long input) |
+|---|---|---|
+| 1 | Resolve っ in one pass (O(n)) | kana2alphabet 214 → 65 ms; the quadratic growth is gone |
+| 3 | Compile-time direct-index tables in `translate` | per-character functions 2.0–3.4x faster |
+| 4 | One pass for the h2z dakuten merge and the normalize prefix | h2z 19.3 → 4.0 ms; normalize 16.3 → 10.9 ms |
+| 5 | Merge independent replace pairs into single passes | kana2alphabet 62 → 9.6 ms, alphabet2kana 100 → 44 ms, hiragana2julius 123 → 45 ms |
+| 6 | Fix: restore the inline `translate` loop | undoes a 1.3–1.8x regression that change 4 caused |
+
+Tried and not adopted:
+
+- **2a: `PyBackedStr` for `text` (abi3-py39).** No measurable gain.
+- **2b: abi3-py310.** Measured only, and left for the owner to decide. It gives about
+  10% for `hira2kata` medium/long when the same str object is passed again, and
+  nothing with fresh str objects.
+- **4: linear rule search in normalize.** Slower than the 23-pass chain on short and
+  medium inputs. Replaced by a sorted index before committing.
+- **5: bucketing group sources by first byte.** Every kana starts with byte 0xE3, so the
+  kana chains got slower, and `hiragana2julius` became slower than jaconv. Replaced by
+  first-char buckets before committing.
 
 Every change keeps all parity tests passing: Rust `cargo test`, and Python
 `bindings/python/tests` (fixture parity, API, and upstream's test_jaconv.py).
