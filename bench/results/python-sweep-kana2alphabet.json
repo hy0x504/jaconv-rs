@@ -9,9 +9,9 @@
   "function": "kana2alphabet",
   "method": "fresh str object per call; median of 5 repeats (3 if one call > 10 s)",
   "load_average_at_end": [
-   4.08740234375,
-   5.275390625,
-   5.5224609375
+   2.62744140625,
+   3.0322265625,
+   4.1533203125
   ]
  },
  "rows": [
@@ -20,55 +20,55 @@
    "chars": 22310,
    "bytes": 65552,
    "sokuon": 756,
-   "jaconv_rs_s": 0.0005431656660512089,
+   "jaconv_rs_s": 0.00047280533402226864,
    "jaconv_rs_runs": "500x5",
-   "jaconv_s": 0.2596957499627024,
+   "jaconv_s": 0.24760287499520928,
    "jaconv_runs": "1x5",
-   "speedup": 478.11517957436325
+   "speedup": 523.6888359291383
   },
   {
    "prefix": "1/8",
    "chars": 44621,
    "bytes": 131073,
    "sokuon": 1448,
-   "jaconv_rs_s": 0.0010956766651361249,
-   "jaconv_rs_runs": "200x5",
-   "jaconv_s": 1.0384537919890136,
+   "jaconv_rs_s": 0.0010015065839979798,
+   "jaconv_rs_runs": "500x5",
+   "jaconv_s": 0.9669342910056002,
    "jaconv_runs": "1x5",
-   "speedup": 947.7739419229102
+   "speedup": 965.4797147170334
   },
   {
    "prefix": "1/4",
    "chars": 89242,
    "bytes": 262220,
    "sokuon": 2835,
-   "jaconv_rs_s": 0.0022548245801590383,
-   "jaconv_rs_runs": "100x5",
-   "jaconv_s": 3.9564767080009915,
+   "jaconv_rs_s": 0.0020860875002108514,
+   "jaconv_rs_runs": "200x5",
+   "jaconv_s": 3.830411832954269,
    "jaconv_runs": "1x5",
-   "speedup": 1754.6716240435571
+   "speedup": 1836.170262545128
   },
   {
    "prefix": "1/2",
    "chars": 178484,
    "bytes": 524324,
    "sokuon": 5555,
-   "jaconv_rs_s": 0.004679818321019411,
+   "jaconv_rs_s": 0.00460184249910526,
    "jaconv_rs_runs": "50x5",
-   "jaconv_s": 16.262545124976896,
+   "jaconv_s": 15.04905641701771,
    "jaconv_runs": "1x3",
-   "speedup": 3475.0377064711356
+   "speedup": 3270.2241373849083
   },
   {
    "prefix": "1/1",
    "chars": 356969,
    "bytes": 1048575,
    "sokuon": 11081,
-   "jaconv_rs_s": 0.009354630840243771,
+   "jaconv_rs_s": 0.009188534159911797,
    "jaconv_rs_runs": "50x5",
-   "jaconv_s": 62.31360720802331,
+   "jaconv_s": 60.29541845800122,
    "jaconv_runs": "1x3",
-   "speedup": 6661.257752678938
+   "speedup": 6562.0280023620235
   }
  ]
 }

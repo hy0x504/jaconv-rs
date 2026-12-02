@@ -9,9 +9,9 @@
   "function": "kana2alphabet",
   "method": "fresh str object per call; median of 5 repeats (3 if one call > 10 s)",
   "load_average_at_end": [
-   4.724609375,
-   5.06494140625,
-   5.408203125
+   2.48681640625,
+   2.90869140625,
+   3.9931640625
   ]
  },
  "rows": [
@@ -20,7 +20,7 @@
    "chars": 22310,
    "bytes": 65552,
    "sokuon": 756,
-   "jaconv_rs_s": 0.004301849999465048,
+   "jaconv_rs_s": 0.004236867500003428,
    "jaconv_rs_runs": "50x5"
   },
   {
@@ -28,15 +28,15 @@
    "chars": 44621,
    "bytes": 131073,
    "sokuon": 1448,
-   "jaconv_rs_s": 0.009752814599778503,
-   "jaconv_rs_runs": "20x5"
+   "jaconv_rs_s": 0.009811378340236843,
+   "jaconv_rs_runs": "50x5"
   },
   {
    "prefix": "1/4",
    "chars": 89242,
    "bytes": 262220,
    "sokuon": 2835,
-   "jaconv_rs_s": 0.02563608330092393,
+   "jaconv_rs_s": 0.025309841701528057,
    "jaconv_rs_runs": "10x5"
   },
   {
@@ -44,7 +44,7 @@
    "chars": 178484,
    "bytes": 524324,
    "sokuon": 5555,
-   "jaconv_rs_s": 0.07097892500460148,
+   "jaconv_rs_s": 0.06849742499180138,
    "jaconv_rs_runs": "5x5"
   },
   {
@@ -52,7 +52,7 @@
    "chars": 356969,
    "bytes": 1048575,
    "sokuon": 11081,
-   "jaconv_rs_s": 0.2129529999801889,
+   "jaconv_rs_s": 0.20924295904114842,
    "jaconv_rs_runs": "1x5"
   }
  ]
