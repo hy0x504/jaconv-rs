@@ -1,0 +1,4 @@
+input=target/bench-inputs/alphabet2kana-long.txt bytes=1048575 runs=7 pairs=305 hits=134 misses=171
+chain (untimed stages) 91508.8 µs; staged: hit 83917.8 µs, miss 7520.7 µs, total 91438.5 µs
+input=target/bench-inputs/alphabet2kana-medium.txt bytes=1024 runs=2001 pairs=305 hits=97 misses=208
+chain (untimed stages) 53.5 µs; staged: hit 44.3 µs, miss 8.8 µs, total 53.2 µs

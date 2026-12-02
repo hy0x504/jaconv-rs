@@ -1,0 +1,110 @@
+{
+ "env": {
+  "python": "3.15.2",
+  "platform": "macOS-26.6.1-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "jaconv": "0.5.0",
+  "method": "fresh str object per call; whole: as bench.py; staged: median per stage over runs",
+  "load_average_at_end": [
+   2.205078125,
+   2.80419921875,
+   3.9169921875
+  ]
+ },
+ "kana2alphabet": [
+  {
+   "size": "short",
+   "chars": 20,
+   "sokuon": 0,
+   "whole_s": 3.5574250004719944e-06,
+   "before_loop_s": 3.5547425004187973e-06,
+   "loop_share": 0.0007540566710025325,
+   "runs": "100000x7 / 100000x7"
+  },
+  {
+   "size": "medium",
+   "chars": 349,
+   "sokuon": 12,
+   "whole_s": 0.00010402985400287435,
+   "before_loop_s": 4.467616659821942e-05,
+   "loop_share": 0.5705447534610111,
+   "runs": "2000x7 / 5000x7"
+  }
+ ],
+ "alphabet2kana": [
+  {
+   "size": "medium",
+   "chars": 1024,
+   "whole_s": 0.0002875708329956979,
+   "whole_runs": "1000x7",
+   "staged_total_s": 0.0002975116949528456,
+   "staged_runs": 201,
+   "replace_calls": 305,
+   "replace_hits": 97,
+   "replace_misses": 208,
+   "bytes_per_char_before_each_replace": [
+    1,
+    2
+   ],
+   "bytes_per_char_from_replace_2_on": [
+    2
+   ],
+   "stages_s": {
+    "lower": 3.7497375160455704e-07,
+    "replace_hit": 0.0001170908217318356,
+    "replace_miss": 0.00014546193415299058,
+    "translate": 8.791976142674685e-06,
+    "loop": 2.579198917374015e-05
+   },
+   "stages_share": {
+    "lower": 0.0012603664258105515,
+    "replace_hit": 0.39356712263157934,
+    "replace_miss": 0.4889284576730529,
+    "translate": 0.029551699283848917,
+    "loop": 0.08669235398570828
+   },
+   "miss_scan_by_width": {
+    "one_byte_s": 0.00015012500807642937,
+    "two_byte_s": 0.00015183299547061324,
+    "pairs": 205
+   }
+  },
+  {
+   "size": "long",
+   "chars": 1048575,
+   "whole_s": 0.4135574579704553,
+   "whole_runs": "1x5",
+   "staged_total_s": 0.4116182569414377,
+   "staged_runs": 7,
+   "replace_calls": 305,
+   "replace_hits": 134,
+   "replace_misses": 171,
+   "bytes_per_char_before_each_replace": [
+    1,
+    2
+   ],
+   "bytes_per_char_from_replace_2_on": [
+    2
+   ],
+   "stages_s": {
+    "lower": 0.00027891702484339476,
+    "replace_hit": 0.23125467082718387,
+    "replace_miss": 0.14057287707692012,
+    "translate": 0.011058208008762449,
+    "loop": 0.028453584003727883
+   },
+   "stages_share": {
+    "lower": 0.000677610917737007,
+    "replace_hit": 0.5618183035551925,
+    "replace_miss": 0.34151273590597775,
+    "translate": 0.026865202945397383,
+    "loop": 0.06912614667569536
+   },
+   "miss_scan_by_width": {
+    "one_byte_s": 0.1578809169586748,
+    "two_byte_s": 0.15711149998242036,
+    "pairs": 168
+   }
+  }
+ ]
+}

@@ -4,3 +4,4 @@ NOTES.md
 __pycache__/
 .venv-bench/
 /bench/criterion/target
+/bench/replace-chain/target

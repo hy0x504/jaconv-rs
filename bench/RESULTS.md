@@ -12,6 +12,8 @@ How to reproduce: [bench/README.md](README.md).
   reused).
 - Section 6: how `kana2alphabet`'s time grows with the input size, for jaconv, the
   straight port and the current build (measured on 2026-12-02).
+- Section 7: where upstream jaconv spends its time in `kana2alphabet` and
+  `alphabet2kana`, and the same replace chain in Rust (measured on 2026-12-02).
 
 ## Environment
 
@@ -431,3 +433,74 @@ Raw results:
 - `bench/results/python-sweep-kana2alphabet.json`: jaconv and the current build
 - `bench/results/python-sweep-kana2alphabet-before-optimization.json`: the straight port
   (its jaconv run was only the output check, not timed)
+
+## 7. Where upstream spends its time: `kana2alphabet`, `alphabet2kana` (2026-12-02)
+
+Same machine and settings as above. Other desktop apps were closed, on AC power, and the
+run was kept awake with `caffeinate -i` (load average 2–3 during the run, from background
+system services). Why did the straight port gain 1.2–1.5x on some functions and
+4–5x on `alphabet2kana`? This section splits upstream's time by stage.
+
+How (`bench/python/profile_upstream.py`, `bench/replace-chain`):
+- **kana2alphabet:** timed whole, and again cut just before its final
+  `while 'っ' in text:` loop (built from upstream's own source, cut at that line).
+  The difference is the loop's share.
+- **alphabet2kana:** run stage by stage: `lower()`, the 305 `str.replace` calls
+  (read from upstream's source with `ast`, in order), `str.translate`, and the final
+  per-character loop. The staged version is checked against `jaconv.alphabet2kana`.
+  Each replace call is timed on its own and counted as a **hit** (it changed the
+  text) or a **miss** (it did not). Median per stage over 201 runs (medium) or 7 (long).
+- **The same chain in Rust:** `bench/replace-chain` runs the 305 pairs the way the
+  straight port's `replace_all` did (150ba4d: `contains`, then `replace` on a match),
+  on the same lowercased input, timed the same way. Median over 2,001 runs (medium) or 7 (long).
+
+### `kana2alphabet`: the っ loop
+
+| input | っ | whole | before the loop | loop's share |
+|---|---:|---:|---:|---:|
+| short (20 chars) | 0 | 3.56 µs | 3.55 µs | none (no っ) |
+| medium (1 KB) | 12 | 104.03 µs | 44.68 µs | **57%** |
+
+The long input is left out: one call takes about a minute (section 6).
+
+### `alphabet2kana`: by stage
+
+| stage | medium | share | long | share |
+|---|---:|---:|---:|---:|
+| `lower()` | 0.37 µs | 0.1% | 0.28 ms | 0.1% |
+| replace, hits | 117.09 µs | 39.4% | 231.25 ms | 56.2% |
+| replace, misses | 145.46 µs | 48.9% | 140.57 ms | 34.2% |
+| `str.translate` | 8.79 µs | 3.0% | 11.06 ms | 2.7% |
+| per-character loop (Python) | 25.79 µs | **8.7%** | 28.45 ms | **6.9%** |
+| staged total | 297.51 µs | | 411.62 ms | |
+| whole function (as bench.py) | 287.57 µs | | 413.56 ms | |
+
+Hits / misses: 97 / 208 (medium), 134 / 171 (long).
+
+- The replace chain (C) is 88–90% of the time. The Python loop is 7–9%.
+- After the first replace (`tch` → `っch`) the text holds kana, so CPython stores it
+  with 2 bytes per character for the other 304 calls. This is **not** what makes the
+  misses slow: the missed pairs take about the same time on a 1-byte str and on a
+  2-byte str of the same text (medium 150.13 µs vs 151.83 µs over 205 pairs; long
+  157.88 ms vs 157.11 ms over 168 pairs).
+
+### The same chain: CPython `str.replace` vs Rust (straight port)
+
+| | CPython: hits | Rust: hits | ratio | CPython: misses | Rust: misses | ratio | CPython: chain | Rust: chain | ratio |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| medium | 117.09 µs | 44.3 µs | 2.6x | 145.46 µs | 8.8 µs | **16.5x** | 262.55 µs | 53.2 µs | 4.9x |
+| long | 231.25 ms | 83.92 ms | 2.8x | 140.57 ms | 7.52 ms | **18.7x** | 371.83 ms | 91.44 ms | 4.1x |
+
+- Doing the same 305 passes, Rust was 4.1–4.9x faster than CPython's `str.replace`.
+  This matches the straight port's 4.2–4.9x on `alphabet2kana` (section 1).
+- The largest gap is in the misses (16.5–18.7x): a pass that finds nothing still scans the
+  whole string, and the Rust scan was much faster on this input. Why the search itself
+  is faster (the algorithms inside CPython and Rust's std) was not examined.
+- So the straight port's 4–5x on `alphabet2kana` came from the C replace chain running
+  faster in Rust, not from replacing Python-level loops (7–9% of the time).
+- For comparison, `kana2alphabet`'s Python っ loop is 57% of its time on medium input
+  (above), and the straight port gained 2.72x there (section 1).
+
+Raw results:
+- `bench/results/python-profile-upstream.json`
+- `bench/results/rust-replace-chain-alphabet2kana.txt`
