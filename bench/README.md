@@ -7,6 +7,8 @@ Results: [RESULTS.md](RESULTS.md).
 | `gen_inputs.py` | Writes seeded, synthetic inputs to `target/bench-inputs/<function>-<size>.txt`. |
 | `python/bench.py` | Compares jaconv 0.5.0 and jaconv_rs from Python, on the same inputs. |
 | `python/sweep.py` | Times one function (default `kana2alphabet`) on prefixes of its long input, to show how the time grows with the size. |
+| `python/profile_upstream.py` | Splits upstream jaconv's time by stage for `kana2alphabet` (the っ loop) and `alphabet2kana` (replace chain, translate, per-character loop). `--pairs-out` writes the replace pairs for `replace-chain/`. |
+| `replace-chain/` | Runs upstream `alphabet2kana`'s replace chain in Rust, the way the straight port did, and times hits and misses (a standalone crate). |
 | `criterion/` | criterion benchmark of the core Rust crate on the same inputs (a standalone crate, not part of the published package). |
 | `summarize_criterion.py` | Prints a markdown table from `bench/criterion/target/criterion`. |
 
@@ -35,6 +37,16 @@ python3 -m venv .venv-bench
 # 3. Rust level (criterion; about 7 minutes)
 cargo bench --manifest-path bench/criterion/Cargo.toml
 python3 -I bench/summarize_criterion.py
+```
+
+```sh
+# 4. Where upstream spends its time (RESULTS.md section 7)
+.venv-bench/bin/python bench/python/profile_upstream.py \
+    --json target/profile-upstream.json --pairs-out target/replace-pairs.tsv
+cargo run --release --manifest-path bench/replace-chain/Cargo.toml -- \
+    target/bench-inputs/alphabet2kana-long.txt target/replace-pairs.tsv 7
+cargo run --release --manifest-path bench/replace-chain/Cargo.toml -- \
+    target/bench-inputs/alphabet2kana-medium.txt target/replace-pairs.tsv 2001
 ```
 
 `bench.py` checks that both libraries return the same output for every input

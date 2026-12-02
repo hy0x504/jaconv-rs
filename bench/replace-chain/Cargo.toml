@@ -1,0 +1,13 @@
+# Times upstream alphabet2kana's replace chain the way the straight port ran it.
+# A standalone crate (its own workspace), like bench/criterion. Run from the
+# repository root:
+#   cargo run --release --manifest-path bench/replace-chain/Cargo.toml -- INPUT PAIRS.tsv [RUNS]
+[package]
+name = "jaconv-replace-chain"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[workspace]
+
+[dependencies]
