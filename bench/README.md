@@ -6,6 +6,7 @@ Results: [RESULTS.md](RESULTS.md).
 |---|---|
 | `gen_inputs.py` | Writes seeded, synthetic inputs to `target/bench-inputs/<function>-<size>.txt`. |
 | `python/bench.py` | Compares jaconv 0.5.0 and jaconv_rs from Python, on the same inputs. |
+| `python/sweep.py` | Times one function (default `kana2alphabet`) on prefixes of its long input, to show how the time grows with the size. |
 | `criterion/` | criterion benchmark of the core Rust crate on the same inputs (a standalone crate, not part of the published package). |
 | `summarize_criterion.py` | Prints a markdown table from `bench/criterion/target/criterion`. |
 
