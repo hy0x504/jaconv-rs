@@ -10,6 +10,8 @@ How to reproduce: [bench/README.md](README.md).
   and the Python benchmark passes a fresh str object to every call. **Use section 5 for
   Python-level comparisons;** sections 1 and 4 used the earlier method (one str object
   reused).
+- Section 6: how `kana2alphabet`'s time grows with the input size, for jaconv, the
+  straight port and the current build (measured on 2026-12-02).
 
 ## Environment
 
@@ -386,3 +388,45 @@ Raw results:
 - `bench/results/python-py39-fresh.json`: abi3-py39, fresh str (2)
 - `bench/results/python-py311-same-object.json`: the current build, reused str (4).
   jaconv_rs only; its jaconv times are copied from (3).
+
+## 6. `kana2alphabet` by input size (2026-12-02)
+
+Same machine and settings as above. Other desktop apps were running (load average
+4–12 during the run). As a drift check, jaconv's 1 MB time (62.31 s) is within 0.4% of
+section 1 (62.56 s), and the straight port's (212.95 ms) within 0.6% (214.19 ms).
+
+Inputs are prefixes of `kana2alphabet-long.txt` (1/16 … 1/1 of its characters, the same
+prefixes as OPTIMIZE.md, change 1). Every call gets a fresh str object. Median of 5 repeats,
+or of 3 when one call takes over 10 s. `bench/python/sweep.py` checks that jaconv and
+jaconv_rs return the same output for every prefix before timing it.
+
+- **jaconv:** jaconv 0.5.0 from PyPI.
+- **straight port:** jaconv_rs built from 150ba4d (PR #3, before any optimization; abi3-py39).
+- **current:** jaconv_rs 0.1.0 as released (v0.1.0; abi3-py311).
+
+| prefix | chars | bytes | っ | jaconv | straight port | current | jaconv ÷ current |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 1/16 | 22,310 | 65,552 | 756 | 259.70 ms | 4.30 ms | 543 µs | 478x |
+| 1/8 | 44,621 | 131,073 | 1,448 | 1.04 s | 9.75 ms | 1.10 ms | 948x |
+| 1/4 | 89,242 | 262,220 | 2,835 | 3.96 s | 25.64 ms | 2.25 ms | 1,755x |
+| 1/2 | 178,484 | 524,324 | 5,555 | 16.26 s | 70.98 ms | 4.68 ms | 3,475x |
+| 1/1 | 356,969 | 1,048,575 | 11,081 | 62.31 s | 212.95 ms | 9.35 ms | 6,661x |
+
+Growth per doubling of the input (linear growth is 2.0x):
+
+| step | jaconv | straight port | current |
+|---|---:|---:|---:|
+| 1/16 → 1/8 | 4.00x | 2.27x | 2.02x |
+| 1/8 → 1/4 | 3.81x | 2.63x | 2.06x |
+| 1/4 → 1/2 | 4.11x | 2.77x | 2.08x |
+| 1/2 → 1/1 | 3.83x | 3.00x | 2.00x |
+
+- **jaconv** grows about 4x per doubling: quadratic (jaconv#55).
+- **The straight port** grows 2.3x → 3.0x per doubling. It kept upstream's loop, so it is
+  quadratic too, with a smaller constant.
+- **The current build** grows 2.00–2.08x per doubling: linear.
+
+Raw results:
+- `bench/results/python-sweep-kana2alphabet.json`: jaconv and the current build
+- `bench/results/python-sweep-kana2alphabet-before-optimization.json`: the straight port
+  (its jaconv run was only the output check, not timed)
