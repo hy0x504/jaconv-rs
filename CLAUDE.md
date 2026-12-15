@@ -34,6 +34,9 @@ Rust port of Python jaconv 0.5.0. Output must be **byte-for-byte identical** to 
   `npm trust` either. Keep `Cargo.toml`, `bindings/python/Cargo.toml`, `bindings/node/Cargo.toml`
   and `bindings/node/package.json` at the same version. First npm release:
   `docs/npm-first-release.ja.md`.
+- GitHub rulesets (no bypass, the owner included): `main` and `dev` can't be deleted or
+  force-pushed; `v*` tags can't be deleted or moved. So undo a bad commit with a revert, and fix a
+  bad release with a new version, never by re-tagging.
 
 ## Rules
 
