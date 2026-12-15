@@ -102,6 +102,10 @@ The output is identical, with these intentional differences:
 - **Python only, strings with lone surrogates** (such as `"\ud800"`): raise
   `UnicodeEncodeError`, because Rust strings must be valid UTF-8. jaconv passes them through.
 
+The Node.js bindings in [`bindings/node`](bindings/node) (not published to npm yet) differ in how
+options are passed and in which errors they throw. See
+[their README](bindings/node/README.md#differences-from-jaconv).
+
 ## How parity with jaconv is checked
 
 - **Expected outputs:** `tools/gen_fixtures.py` runs jaconv 0.5.0 and writes the expected
@@ -112,6 +116,8 @@ The output is identical, with these intentional differences:
 - **Python:** `bindings/python/tests` checks the bindings against the same fixtures and
   checks API compatibility (signatures, aliases, warnings). It also runs jaconv's own
   `test_jaconv.py` with `import jaconv` replaced by `import jaconv_rs as jaconv`.
+- **Node.js:** `bindings/node/tests` checks the Node.js bindings against the same fixtures, and
+  checks the API, the errors and the TypeScript types.
 - **CI:** all of the above runs on every push and pull request.
 
 ## Benchmarks

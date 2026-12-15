@@ -1,0 +1,23 @@
+[package]
+name = "jaconv-rs-node"
+version = "0.1.0"
+edition = "2024"
+# napi-rs needs 1.88. The core crate stays at 1.85.
+rust-version = "1.88"
+description = "Node.js bindings for jaconv-rs (npm: jaconv-rs)"
+license = "MIT"
+repository = "https://github.com/hy0x504/jaconv-rs"
+publish = false
+
+[lib]
+name = "jaconv_rs_node"
+crate-type = ["cdylib"]
+
+[dependencies]
+jaconv-rs = { path = "../.." }
+# Node-API 8 is available in every Node.js version we support, so one binary works on all.
+napi = { version = "3.17.0", default-features = false, features = ["napi8", "dyn-symbols"] }
+napi-derive = "3.8.0"
+
+[build-dependencies]
+napi-build = "2.7.0"

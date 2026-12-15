@@ -99,6 +99,10 @@ jaconv.hiragana2julius("てんき")                        # 't e N k i'
 - **Python のみ、孤立したサロゲート（`"\ud800"` など）を含む文字列:** `UnicodeEncodeError` に
   なります。Rust の文字列は正しい UTF-8 でなければならないためです。jaconv はそのまま通します。
 
+Node.js バインディング（[`bindings/node`](bindings/node)、npm には未公開）は、オプションの渡し方と
+エラーの種類も異なります。[バインディングの README](bindings/node/README.md#differences-from-jaconv)
+（英語）を参照してください。
+
 ## jaconv と出力が一致することの確認方法
 
 - **期待値:** `tools/gen_fixtures.py` が jaconv 0.5.0 を実行し、期待される出力を
@@ -109,6 +113,8 @@ jaconv.hiragana2julius("てんき")                        # 't e N k i'
 - **Python:** `bindings/python/tests` が、同じケースでバインディングを照合し、API の互換性
   （シグネチャ、別名、警告）も確かめます。本家の `test_jaconv.py` も、`import jaconv` を
   `import jaconv_rs as jaconv` に置き換えて実行します。
+- **Node.js:** `bindings/node/tests` が、同じケースで Node.js バインディングを照合し、API・エラー・
+  TypeScript の型も確かめます。
 - **CI:** 以上のすべてを、push と pull request のたびに実行します。
 
 ## ベンチマーク
