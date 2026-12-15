@@ -3,12 +3,12 @@
 [English](README.md) | 日本語
 
 Yukino Ikegami さんによる日本語文字変換ライブラリ [jaconv](https://github.com/ikegami-yukino/jaconv) を
-Rust に移植したもので、Python からも使えます。ひらがな・カタカナ・半角・全角・ローマ字の相互変換と、
+Rust に移植したもので、Python と Node.js からも使えます。ひらがな・カタカナ・半角・全角・ローマ字の相互変換と、
 テキストの正規化ができます。
 
 - **出力は jaconv 0.5.0 と同じ。** 元のライブラリを実行して作った約 5 万件のケースで照合しています。
 - **jaconv の 12 関数すべてに対応。** 関数名とオプションも同じです。
-- **Rust と Python の両方から使えます。** Python では `import jaconv_rs as jaconv` と書き換えるだけで
+- **Rust・Python・Node.js から使えます。** Python では `import jaconv_rs as jaconv` と書き換えるだけで
   置き換えられます。
 - **速い:** Python から使った場合、ベンチマークの入力で jaconv の 2〜10 倍速く動きます。
   [ベンチマーク](#ベンチマーク)を参照してください。
@@ -26,6 +26,14 @@ Python（3.11 以上。Linux・macOS・Windows 向けの abi3 wheel を配布）
 ```sh
 pip install jaconv-rs
 ```
+
+Node.js（22 以上。Linux・macOS・Windows 向けのビルド済みバイナリと型定義を同梱）:
+
+```sh
+npm install jaconv-rs
+```
+
+npm の [`jaconv`](https://www.npmjs.com/package/jaconv) は、API の異なる別の JavaScript ライブラリです。
 
 ## 使い方
 
@@ -69,6 +77,23 @@ jaconv.alphabet2kana("mamisan")                        # 'まみさん'
 jaconv.hiragana2julius("てんき")                        # 't e N k i'
 ```
 
+### Node.js
+
+関数名は同じです。`ignore`・`kana`・`ascii`・`digit` はオブジェクトにまとめて渡します。
+
+```js
+import { alphabet2kana, h2z, hira2kata, normalize, z2h } from "jaconv-rs";
+
+hira2kata("ともえまみ");                                    // 'トモエマミ'
+hira2kata("ともえまみ", { ignore: "み" });                  // 'トモエマみ'
+h2z("ﾃｨﾛﾌｨﾅｰﾚ");                                            // 'ティロフィナーレ'
+z2h("ＡＢＣ１２３アイウ", { ascii: true, digit: true });    // 'ABC123ｱｲｳ'
+normalize("ﾃｨﾛ･フィナ〜レ", "NFKC");                         // 'ティロ・フィナーレ'
+alphabet2kana("mamisan");                                   // 'まみさん'
+```
+
+詳しくは [bindings/node/README.md](bindings/node/README.md)（英語）を参照してください。
+
 ### 関数一覧
 
 | 関数 | 変換内容 |
@@ -87,6 +112,8 @@ jaconv.hiragana2julius("てんき")                        # 't e N k i'
 
 - Rust 1.85 以上（`Cargo.toml` の `rust-version`。CI でビルドを確認）
 - Python 3.11 以上（abi3 wheel。CI で Linux・macOS・Windows × Python 3.11 と最新版をテスト）
+- Node.js 22 以上（CI で Linux・macOS・Windows × Node.js 22・24・26 をテスト）。ビルド済みバイナリは
+  Linux x64 / arm64（glibc と musl）、macOS x64 / arm64、Windows x64
 
 ## jaconv との違い
 
@@ -99,8 +126,7 @@ jaconv.hiragana2julius("てんき")                        # 't e N k i'
 - **Python のみ、孤立したサロゲート（`"\ud800"` など）を含む文字列:** `UnicodeEncodeError` に
   なります。Rust の文字列は正しい UTF-8 でなければならないためです。jaconv はそのまま通します。
 
-Node.js バインディング（[`bindings/node`](bindings/node)、npm には未公開）は、オプションの渡し方と
-エラーの種類も異なります。[バインディングの README](bindings/node/README.md#differences-from-jaconv)
+Node.js バインディングは、オプションの渡し方とエラーの種類も異なります。[バインディングの README](bindings/node/README.md#differences-from-jaconv)
 （英語）を参照してください。
 
 ## jaconv と出力が一致することの確認方法
@@ -133,14 +159,18 @@ Python から jaconv 0.5.0 と jaconv_rs を比べた結果です（Apple M3、C
 
 `vX.Y.Z` のタグを push すると、`.github/workflows/release.yml` が公開します。
 
-1. `Cargo.toml` と `bindings/python/Cargo.toml` のバージョンを同じ値にし、`CHANGELOG.md` の
+1. `Cargo.toml`・`bindings/python/Cargo.toml`・`bindings/node/Cargo.toml`・
+   `bindings/node/package.json`（とロックファイル）のバージョンを同じ値にし、`CHANGELOG.md` の
    `Unreleased` の内容を新しいバージョンの見出しの下に移します。
 2. `main` にマージしたら、そのコミットにタグを付けて push します:
    `git tag -a vX.Y.Z -m vX.Y.Z && git push origin vX.Y.Z`
-3. ワークフローが wheel と sdist をビルドして PyPI に公開し（environment `pypi`）、それが成功したら
-   crates.io にクレートを公開します（environment `crates-io`）。どちらも Trusted Publishing なので、
-   API トークンは保存していません。それぞれの公開ジョブは、最初にタグとパッケージのバージョンが
-   一致することを確かめます。
+3. ワークフローがすべてをビルドしてテストし、タグとパッケージのバージョンが一致することを確かめます。
+   そのあと PyPI（environment `pypi`）、crates.io（`crates-io`）、npm（`npm`）の順に公開します。
+   前の公開が成功したときだけ、次に進みます。3 つとも Trusted Publishing なので、API トークンは
+   保存していません。
+
+npm への初回の公開だけは、追加の手順が必要です。npm の Trusted Publishing は、すでに存在する
+パッケージにしか設定できないためです: [docs/npm-first-release.ja.md](docs/npm-first-release.ja.md)
 
 ## 関連プロジェクト
 
@@ -151,7 +181,7 @@ panther-king さんの [kelp](https://github.com/panther-king/kelp) は、2017 �
 jaconv-rs は、それとは別の範囲を扱います。
 - `normalize`、ローマ字変換、`hiragana2julius` を含む jaconv の 12 関数すべてに対応しています。
 - 出力を jaconv 本体と照合しています。
-- Python バインディングを同梱しています。
+- Python と Node.js のバインディングを提供しています。
 
 ## ライセンス
 
