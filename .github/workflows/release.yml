@@ -120,11 +120,14 @@ jobs:
           npm test
       - name: Build and test (Alpine)
         if: endsWith(matrix.platform, '-musl')
+        # On arm64 the napi CLI assumes a cross compiler (aarch64-linux-musl-gcc). This is a
+        # native build, so use Alpine's own gcc.
         run: |
           docker run --rm -v "$GITHUB_WORKSPACE:/work" -w /work/bindings/node node:24-alpine sh -ec '
             apk add --no-cache build-base rustup
             rustup-init -y --profile minimal
             . "$HOME/.cargo/env"
+            export CARGO_TARGET_AARCH64_UNKNOWN_LINUX_MUSL_LINKER=gcc
             npm ci
             npm run build -- --strip
             npm test
