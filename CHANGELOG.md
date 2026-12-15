@@ -6,17 +6,28 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-16
+
+The Rust crate, the Python package and the new npm package are all version 0.2.0. The
+conversion code is unchanged since 0.1.0, and so is the Rust and Python API.
+
 ### Added
 
-- **Node.js bindings (napi-rs, Node.js 22+)** in `bindings/node`, not published to npm yet.
-  Same function names as jaconv, with options in an object and TypeScript types included.
-  Checked against the same fixtures as the Rust and Python versions.
+- **Node.js bindings (napi-rs, Node.js 22+),** published to npm as `jaconv-rs`. Same function
+  names as jaconv, with options in an object and TypeScript types included. Prebuilt binaries
+  for Linux x64 / arm64 (glibc and musl), macOS x64 / arm64 and Windows x64. Checked against
+  the same fixtures as the Rust and Python versions.
+  - Passing a string or an array as the options, a wrongly typed option, or a string with lone
+    surrogates throws a `TypeError`. An invalid `normalize` mode throws a `RangeError`.
+  - The deprecated `enlargesmallkana` is not included.
 
 ### Changed
 
 - **Releases publish to crates.io automatically.** Pushing a `vX.Y.Z` tag now publishes the
   crate to crates.io with Trusted Publishing, after the PyPI release succeeds. The Python
   package is published to PyPI as before. 0.1.0 was published to crates.io by hand.
+- **The release workflow publishes to npm too,** after crates.io. PyPI now waits until every
+  build, including the npm package, has succeeded.
 
 ## [0.1.0] - 2026-11-30
 
@@ -49,5 +60,6 @@ version 0.1.0.
 - Python only: strings with lone surrogates raise `UnicodeEncodeError`. jaconv passes
   them through.
 
-[Unreleased]: https://github.com/hy0x504/jaconv-rs/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/hy0x504/jaconv-rs/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/hy0x504/jaconv-rs/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/hy0x504/jaconv-rs/releases/tag/v0.1.0

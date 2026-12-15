@@ -10,7 +10,9 @@ the original library.
 This is not the npm package [`jaconv`](https://www.npmjs.com/package/jaconv), a separate
 JavaScript library with a different API.
 
-> Not published to npm yet. See [Development](#development) to build it.
+```sh
+npm install jaconv-rs
+```
 
 ## Usage
 
@@ -38,7 +40,8 @@ hiragana2julius("てんき");                               // 't e N k i'
 | `normalize` | `'NFC'`, `'NFD'`, `'NFKC'` (default) or `'NFKD'` |
 | `kana2alphabet`, `kata2alphabet`, `alphabet2kana`, `alphabet2kata`, `hiragana2julius` | none |
 
-Requires Node.js 22 or later.
+Requires Node.js 22 or later. Prebuilt binaries are included for Linux x64 / arm64 (glibc and
+musl), macOS x64 / arm64 and Windows x64. There is no install script.
 
 ## Differences from jaconv
 

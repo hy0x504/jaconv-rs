@@ -29,9 +29,14 @@ Rust port of Python jaconv 0.5.0. Output must be **byte-for-byte identical** to 
   - `cargo bench --manifest-path bench/criterion/Cargo.toml` then
     `python3 -I bench/summarize_criterion.py` — criterion, a standalone crate
 - Release: pushing a `vX.Y.Z` tag runs `.github/workflows/release.yml`, which publishes to PyPI, then
-  to crates.io (Trusted Publishing). The owner creates and pushes tags; never push tags, run
-  `cargo publish`, or upload to PyPI yourself. Keep `Cargo.toml` and `bindings/python/Cargo.toml`
-  at the same version.
+  crates.io, then npm (Trusted Publishing). The owner creates and pushes tags; never push tags, run
+  `cargo publish`, or upload to PyPI yourself. Never run `npm publish`, `npm deprecate` or
+  `npm trust` either. Keep `Cargo.toml`, `bindings/python/Cargo.toml`, `bindings/node/Cargo.toml`
+  and `bindings/node/package.json` at the same version. First npm release:
+  `docs/npm-first-release.ja.md`.
+- GitHub rulesets (no bypass, the owner included): `main` and `dev` can't be deleted or
+  force-pushed; `v*` tags can't be deleted or moved. So undo a bad commit with a revert, and fix a
+  bad release with a new version, never by re-tagging.
 
 ## Rules
 
