@@ -18,6 +18,10 @@ Rust port of Python jaconv 0.5.0. Output must be **byte-for-byte identical** to 
   - `pip install --no-index --find-links dist jaconv-rs`
   - `pytest bindings/python/tests` — fixture parity, API compatibility, and upstream's
     `test_jaconv.py` (set `JACONV_UPSTREAM` to a jaconv checkout; default `../jaconv`)
+- Node bindings (`bindings/node`, Node.js >= 22, Rust >= 1.88; the core crate stays at 1.85).
+  Run in `bindings/node`:
+  - `npm ci && npm run build` — writes `index.js`, `index.d.ts` and `*.node` (generated, not committed)
+  - `npm test` — fixture parity, API and type tests
 - Benchmarks (`bench/`; details in `bench/README.md`). Don't run the Python and Rust ones at the same time:
   - `python3 -I bench/gen_inputs.py` — inputs into `target/bench-inputs`
   - `python bench/python/bench.py` — jaconv vs jaconv_rs from Python (both installed);

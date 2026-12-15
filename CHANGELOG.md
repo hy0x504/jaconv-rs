@@ -6,6 +6,12 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+### Added
+
+- **Node.js bindings (napi-rs, Node.js 22+)** in `bindings/node`, not published to npm yet.
+  Same function names as jaconv, with options in an object and TypeScript types included.
+  Checked against the same fixtures as the Rust and Python versions.
+
 ### Changed
 
 - **Releases publish to crates.io automatically.** Pushing a `vX.Y.Z` tag now publishes the
