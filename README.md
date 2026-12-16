@@ -145,7 +145,9 @@ The Node.js bindings also differ in how options are passed and in which errors t
   `test_jaconv.py` with `import jaconv` replaced by `import jaconv_rs as jaconv`.
 - **Node.js:** `bindings/node/tests` checks the Node.js bindings against the same fixtures, and
   checks the API, the errors and the TypeScript types.
-- **CI:** all of the above runs on every push and pull request.
+- **CI:** all of the above runs on every push to `dev`. Pull requests run the same tests with
+  fewer macOS jobs. For changes to documents only, just the
+  examples in this README are tested, if it changed.
 
 ## Benchmarks
 
@@ -166,8 +168,11 @@ Releases are published by `.github/workflows/release.yml` when a `vX.Y.Z` tag is
 1. Set the same version in `Cargo.toml`, `bindings/python/Cargo.toml`,
    `bindings/node/Cargo.toml` and `bindings/node/package.json` (and the lock files), and move
    the `Unreleased` entries in `CHANGELOG.md` under the new version.
-2. Merge to `main`, then tag that commit and push the tag:
-   `git tag -a vX.Y.Z -m vX.Y.Z && git push origin vX.Y.Z`.
+2. Merge to `dev` and fast-forward `main` to it. Check that the tests of the commit to tag, which
+   ran on `dev`, ended in `success`:
+   `gh run list --workflow test --branch dev --commit "$(git rev-parse main)"`.
+   Then tag that commit and push the tag:
+   `git tag -a vX.Y.Z -m vX.Y.Z main && git push origin vX.Y.Z`.
 3. The workflow builds and tests everything, and checks that the tag matches the package
    versions. Then it publishes to PyPI (environment `pypi`), crates.io (`crates-io`) and npm
    (`npm`), in that order; each starts only if the one before succeeded. All three use Trusted
