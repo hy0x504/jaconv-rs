@@ -1,0 +1,22 @@
+name: readme
+
+# The Rust examples in README.md are doctests (see src/lib.rs). test.yml skips changes to
+# documents only, so run them here when README.md changes.
+on:
+  push:
+    branches: [main, dev]
+    paths: ["README.md", ".github/workflows/readme.yml"]
+  pull_request:
+    paths: ["README.md", ".github/workflows/readme.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  doctest:
+    name: README examples
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - run: cargo test --doc -p jaconv-rs --locked
