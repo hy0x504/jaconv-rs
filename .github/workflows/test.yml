@@ -2,9 +2,13 @@ name: test
 
 # Changes to documents only don't run the tests. The examples in README.md are doctests, so
 # readme.yml runs those when README.md changes.
+#
+# Pushes to dev run everything. Pull requests run one macOS job per language, because GitHub
+# often has no macOS runner free and the job then fails without starting. main is only ever
+# fast-forwarded to dev, so its commits are already tested.
 on:
   push:
-    branches: [main, dev]
+    branches: [dev]
     paths-ignore: ["**/*.md", "docs/**"]
   pull_request:
     paths-ignore: ["**/*.md", "docs/**"]
@@ -38,6 +42,7 @@ jobs:
       matrix:
         os: [ubuntu-latest, macos-latest, windows-latest]
         python: ["3.11", "3.x"]
+        exclude: ${{ fromJSON(github.event_name == 'pull_request' && '[{"os":"macos-latest","python":"3.11"}]' || '[]') }}
     defaults:
       run:
         shell: bash
@@ -69,6 +74,7 @@ jobs:
       matrix:
         os: [ubuntu-latest, macos-latest, windows-latest]
         node: ["22", "24", "26"]
+        exclude: ${{ fromJSON(github.event_name == 'pull_request' && '[{"os":"macos-latest","node":"24"},{"os":"macos-latest","node":"26"}]' || '[]') }}
     defaults:
       run:
         shell: bash

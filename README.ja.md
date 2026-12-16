@@ -141,7 +141,9 @@ Node.js バインディングは、オプションの渡し方とエラーの種
   `import jaconv_rs as jaconv` に置き換えて実行します。
 - **Node.js:** `bindings/node/tests` が、同じケースで Node.js バインディングを照合し、API・エラー・
   TypeScript の型も確かめます。
-- **CI:** 以上のすべてを、push と pull request のたびに実行します。
+- **CI:** 以上のすべてを、`dev` への push のたびに実行します。pull request では、macOS のジョブだけを
+  減らして同じテストを実行します。文書だけの変更では、README.md が
+  変わったときに、そのコード例だけを確かめます。
 
 ## ベンチマーク
 
@@ -162,8 +164,11 @@ Python から jaconv 0.5.0 と jaconv_rs を比べた結果です（Apple M3、C
 1. `Cargo.toml`・`bindings/python/Cargo.toml`・`bindings/node/Cargo.toml`・
    `bindings/node/package.json`（とロックファイル）のバージョンを同じ値にし、`CHANGELOG.md` の
    `Unreleased` の内容を新しいバージョンの見出しの下に移します。
-2. `main` にマージしたら、そのコミットにタグを付けて push します:
-   `git tag -a vX.Y.Z -m vX.Y.Z && git push origin vX.Y.Z`
+2. `dev` にマージし、`main` を `dev` まで早送りします。タグを付けるコミットのテスト（`dev` で動いたもの）が
+   `success` であることを確かめます:
+   `gh run list --workflow test --branch dev --commit "$(git rev-parse main)"`
+   そのあと、そのコミットにタグを付けて push します:
+   `git tag -a vX.Y.Z -m vX.Y.Z main && git push origin vX.Y.Z`
 3. ワークフローがすべてをビルドしてテストし、タグとパッケージのバージョンが一致することを確かめます。
    そのあと PyPI（environment `pypi`）、crates.io（`crates-io`）、npm（`npm`）の順に公開します。
    前の公開が成功したときだけ、次に進みます。3 つとも Trusted Publishing なので、API トークンは
