@@ -32,8 +32,8 @@ Rust port of Python jaconv 0.5.0. Output must be **byte-for-byte identical** to 
   crates.io, then npm (Trusted Publishing). The owner creates and pushes tags; never push tags, run
   `cargo publish`, or upload to PyPI yourself. Never run `npm publish`, `npm deprecate` or
   `npm trust` either. Keep `Cargo.toml`, `bindings/python/Cargo.toml`, `bindings/node/Cargo.toml`
-  and `bindings/node/package.json` at the same version. First npm release:
-  `docs/npm-first-release.ja.md`.
+  and `bindings/node/package.json` at the same version. Trusted Publishing
+  settings: "Releasing" in `README.md`.
 - GitHub rulesets (no bypass, the owner included): `main` and `dev` can't be deleted or
   force-pushed; `v*` tags can't be deleted or moved. So undo a bad commit with a revert, and fix a
   bad release with a new version, never by re-tagging.
@@ -47,4 +47,6 @@ Rust port of Python jaconv 0.5.0. Output must be **byte-for-byte identical** to 
   - `python3 -I tools/gen_fixtures.py ../jaconv tests/fixtures`
 - Intentional difference: unknown chars in `ignore` are skipped (upstream raises KeyError);
   fixture cases marked `"error"` are skipped by the tests.
+- Docs for users and contributors (such as the release steps) live in the repository. The owner's
+  personal work notes and drafts go in gitignored places such as `NOTES.md`; never commit them.
 - No new runtime dependencies without asking. Keep the public API close to jaconv's names.

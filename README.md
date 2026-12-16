@@ -173,9 +173,17 @@ Releases are published by `.github/workflows/release.yml` when a `vX.Y.Z` tag is
    (`npm`), in that order; each starts only if the one before succeeded. All three use Trusted
    Publishing, so no API tokens are stored.
 
-The first npm release needs extra steps, because npm's Trusted Publishing can only be set up
-for a package that already exists: [docs/npm-first-release.ja.md](docs/npm-first-release.ja.md)
-(Japanese).
+Each registry has this repository registered as a trusted publisher:
+
+| Registry | Repository | Workflow | Environment |
+|---|---|---|---|
+| PyPI | `hy0x504/jaconv-rs` | `release.yml` | `pypi` |
+| crates.io | `hy0x504/jaconv-rs` | `release.yml` | `crates-io` |
+| npm | `hy0x504/jaconv-rs` | `release.yml` | `npm` |
+
+The three GitHub environments accept only `v*` tags and have a required reviewer, so each
+publish job waits for approval. Renaming the workflow file or an environment breaks publishing
+until the registry settings are updated to match.
 
 ## Related project
 
