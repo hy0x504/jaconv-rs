@@ -169,8 +169,17 @@ Python から jaconv 0.5.0 と jaconv_rs を比べた結果です（Apple M3、C
    前の公開が成功したときだけ、次に進みます。3 つとも Trusted Publishing なので、API トークンは
    保存していません。
 
-npm への初回の公開だけは、追加の手順が必要です。npm の Trusted Publishing は、すでに存在する
-パッケージにしか設定できないためです: [docs/npm-first-release.ja.md](docs/npm-first-release.ja.md)
+各レジストリには、このリポジトリを Trusted Publisher として次のように登録しています。
+
+| レジストリ | リポジトリ | ワークフロー | environment |
+|---|---|---|---|
+| PyPI | `hy0x504/jaconv-rs` | `release.yml` | `pypi` |
+| crates.io | `hy0x504/jaconv-rs` | `release.yml` | `crates-io` |
+| npm | `hy0x504/jaconv-rs` | `release.yml` | `npm` |
+
+GitHub の 3 つの environment は `v*` タグだけを受け付け、承認者を設定しています。そのため、公開の
+ジョブはそれぞれ承認を待ちます。ワークフローのファイル名や environment の名前を変えるときは、
+レジストリ側の設定も合わせて変えないと、公開できなくなります。
 
 ## 関連プロジェクト
 
