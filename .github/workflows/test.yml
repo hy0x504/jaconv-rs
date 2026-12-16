@@ -1,9 +1,13 @@
 name: test
 
+# Changes to documents only don't run the tests. The examples in README.md are doctests, so
+# readme.yml runs those when README.md changes.
 on:
   push:
     branches: [main, dev]
+    paths-ignore: ["**/*.md", "docs/**"]
   pull_request:
+    paths-ignore: ["**/*.md", "docs/**"]
 
 jobs:
   test:
