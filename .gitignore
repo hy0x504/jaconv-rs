@@ -1,10 +1,9 @@
-/target
+# Build output, wherever a crate is built
+target/
 NOTES.md
 .claude/
 __pycache__/
 .venv-bench/
-/bench/criterion/target
-/bench/replace-chain/target
 # Node bindings: build outputs of `npm run build`
 /bindings/node/node_modules
 /bindings/node/index.js
