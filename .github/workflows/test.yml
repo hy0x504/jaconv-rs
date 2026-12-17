@@ -6,6 +6,10 @@ name: test
 # Pushes to dev run everything. Pull requests run one macOS job per language, because GitHub
 # often has no macOS runner free and the job then fails without starting. main is only ever
 # fast-forwarded to dev, so its commits are already tested.
+#
+# macos-15 is arm64, like macos-latest (now macos-26). Labels:
+# https://docs.github.com/en/actions/reference/runners/github-hosted-runners
+# GitHub retires macos-15 on 2027-11-29: https://github.com/actions/runner-images/issues/15456
 on:
   push:
     branches: [dev]
@@ -40,9 +44,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest, windows-latest]
+        os: [ubuntu-latest, macos-15, windows-latest]
         python: ["3.11", "3.x"]
-        exclude: ${{ fromJSON(github.event_name == 'pull_request' && '[{"os":"macos-latest","python":"3.11"}]' || '[]') }}
+        exclude: ${{ fromJSON(github.event_name == 'pull_request' && '[{"os":"macos-15","python":"3.11"}]' || '[]') }}
     defaults:
       run:
         shell: bash
@@ -72,9 +76,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest, windows-latest]
+        os: [ubuntu-latest, macos-15, windows-latest]
         node: ["22", "24", "26"]
-        exclude: ${{ fromJSON(github.event_name == 'pull_request' && '[{"os":"macos-latest","node":"24"},{"os":"macos-latest","node":"26"}]' || '[]') }}
+        exclude: ${{ fromJSON(github.event_name == 'pull_request' && '[{"os":"macos-15","node":"24"},{"os":"macos-15","node":"26"}]' || '[]') }}
     defaults:
       run:
         shell: bash
